@@ -39,7 +39,7 @@ Many other paths are different. Business, sales, marketing, operations, media pr
 
 ## What will the full four years really cost?
 
-Sticker price is only the starting point, but it is a useful one. According to the College Board's [Trends in College Pricing 2026](https://research.collegeboard.org/trends/college-pricing/highlights), average published tuition and fees for 2026-27 are $12,290 a year at public four-year schools for in-state students, $32,730 for out-of-state students and $46,350 at private nonprofit four-year schools. Housing, food, books and transportation come on top of that.
+Sticker price is only the starting point, but it is a useful one. According to the College Board's [Trends in College Pricing 2026](https://research.collegeboard.org/trends/college-pricing/highlights), average published tuition and fees for 2026 to 2027 are $12,290 a year at public four-year schools for in-state students, $32,730 for out-of-state students and $46,350 at private nonprofit four-year schools. Housing, food, books and transportation come on top of that.
 
 Most families pay less than sticker price after grants and scholarships, so ask each school for its net price, then multiply by four (or five). Add up:
 

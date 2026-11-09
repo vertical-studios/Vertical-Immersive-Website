@@ -11,7 +11,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },
@@ -100,7 +100,7 @@
         },
         {
           "question": "Who is Vertical Immersive for?",
-          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Many of our students come from homeschool families, and plenty come from public and private schools too."
+          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Homeschool, public school and private school grads are all welcome."
         },
         {
           "question": "Can I interview virtually?",
@@ -124,13 +124,18 @@
       ]
     },
     {
+      "_template": "postList",
+      "heading": "Still deciding? Start here",
+      "limit": 3
+    },
+    {
       "_template": "ctaBanner",
       "heading": "Your first step is a tour",
       "body": "Meet the staff, see the space and find out if this is your place.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },

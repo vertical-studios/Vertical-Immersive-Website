@@ -1,6 +1,6 @@
 {
   "title": "Schedule a Campus Tour | Vertical Immersive",
-  "description": "Book a 45-minute tour, usually Thursdays from 10 to 2. Meet the staff, see the space and get your questions answered.",
+  "description": "Book a 45-minute campus tour near Carmel, IN, usually Thursdays from 10 to 2. Meet the staff, see the space and get your questions answered.",
   "noindex": false,
   "blocks": [
     {
@@ -19,6 +19,11 @@
       "body": "Don't see a time that works? Email explore@thevertical.life or use our contact form."
     },
     {
+      "_template": "postList",
+      "heading": "Still deciding? Start here",
+      "limit": 3
+    },
+    {
       "_template": "steps",
       "heading": "Getting started takes three steps",
       "items": [
@@ -28,17 +33,17 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply Today",
+          "label": "Apply today",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         },
         {
-          "label": "College Visit Days",
+          "label": "Visit Days",
           "href": "/visitday",
           "style": "secondary"
         }

@@ -9,7 +9,7 @@
       "body": "Use this form to request information, ask about a virtual admissions interview, or request a tour time outside our regular schedule.",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },
@@ -32,7 +32,7 @@
       "kind": "booking",
       "widgetId": "bRSECyBy5dQQeP0EULtF",
       "height": 900,
-      "body": "Tours are 45 minutes and generally available Thursdays between 10am and 2pm. You'll meet with Brian Wheeler (Chief Visionary Officer), Kaitlyn Smith (Chief Operating Officer), or Shelby Cadwell (Homeschool Ambassador)."
+      "body": "Tours are 45 minutes and generally available Thursdays between 10am and 2pm. You'll meet with Brian Wheeler (Chief Vision Officer), Kaitlyn Smith (Chief Operations Officer) or Shelby Cadwell (Ambassador of Homeschool)."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "title": "Student Life: Community, Field Trips and Missions | Vertical Immersive",
-  "description": "What life looks like at Vertical Immersive: real client work, field trips, student committees, mission trips and a tight-knit Christian community near Carmel, IN.",
+  "title": "Student Life: Community and Missions | Vertical Immersive",
+  "description": "Life at Vertical Immersive: real client work, field trips, student committees, mission trips and a tight-knit Christian community near Carmel, IN.",
   "noindex": false,
   "blocks": [
     {
@@ -11,7 +11,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/4901fe66-438a-46db-bc2d-4bc5f23efcd6/03+%281%29.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         }
@@ -43,7 +43,7 @@
     },
     {
       "_template": "verse",
-      "text": "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community. They are each other's cheerleaders.",
+      "text": "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community.",
       "reference": "Kaitlyn Smith, COO"
     },
     {
@@ -94,7 +94,7 @@
           "style": "primary"
         },
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "secondary"
         }

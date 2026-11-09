@@ -11,7 +11,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/be76f4b1-0b6f-4099-95d9-33ce59f54404/PXL_20251107_165728087.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         }
@@ -70,7 +70,7 @@
       "items": [
         {
           "name": "Lydia",
-          "caption": "Fractional COO",
+          "caption": "Operations Leadership",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c3ae2cae-9cef-4d35-a97b-975eb5e33311/lydia.png"
         },
         {
@@ -151,7 +151,7 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },

@@ -13,8 +13,8 @@ faqs:
     answer: "According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement. The school your student attends must also participate in federal aid programs, so ask each school directly."
   - question: "What if my homeschooler isn't ready for college yet?"
     answer: "That is common and nothing to worry about. A year of work, a structured program that includes mentoring and paid work, or a focused gap year can help a student build independence and clarity first. The key is having a plan, not drifting."
-  - question: "Do many homeschool families choose Vertical Immersive?"
-    answer: "Yes, many homeschool families are drawn to the small classes, discipleship focus, flexible schedules and personalized five-year plans. Vertical Immersive is a two-year, Christ-centered college alternative near Carmel, Indiana. It is not a degree program, so students who need a degree for their career plan for that as a later step."
+  - question: "Is Vertical Immersive a good fit for homeschool graduates?"
+    answer: "For many, yes. Homeschool families tend to appreciate the small classes, discipleship focus, flexible schedules and personalized five-year plans. Vertical Immersive is a two-year, Christ-centered college alternative near Carmel, Indiana. It is not a degree program, so students who need a degree for their career plan for that as a later step."
 ---
 
 After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and readiness, not on how they were schooled. Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
@@ -78,7 +78,7 @@ The risk is drift. A year of work with no goal can turn into three. If you are w
 
 Between college and a gap year sits a growing group of structured programs that combine classes, mentoring, community and real work. They tend to fit students who want more direction than a gap year offers, but are not ready to commit to a four-year degree or a major.
 
-Vertical Immersive is one of these programs, and many homeschool families choose it. It is a two-year, Christ-centered college alternative near Carmel, Indiana, and here is what homeschool parents tend to notice:
+Vertical Immersive is one of these programs, and it was built with families like yours in mind. It is a two-year, Christ-centered college alternative near Carmel, Indiana, and here is what homeschool parents tend to notice:
 
 - **Small classes and personal attention**, with an 11:1 student-to-facilitator ratio
 - **Discipleship woven through everything**, including classes like Know What You Believe and Discipleship Training
@@ -97,7 +97,7 @@ Lydia was homeschooled and came to Vertical Immersive without a clear plan. In h
 
 > "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive."
 
-Today she works as a Fractional COO. Her story is not a promise of a specific outcome, but it shows what can happen when a student who is unsure gets structure, real work and mentors who invest in them.
+Today she works in operations leadership and teaches Personal Branding at Vertical Immersive. Her story is not a promise of a specific outcome, but it shows what can happen when a student who is unsure gets structure, real work and mentors who invest in them.
 
 ## How do we choose between these options?
 

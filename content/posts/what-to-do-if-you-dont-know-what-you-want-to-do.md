@@ -119,7 +119,7 @@ If you want structure around this process, that is exactly what [Vertical Immers
 
 It is a two-year, Christ-centered college alternative near Carmel, Indiana. It is not a degree program, and some graduates go on to further school when their path requires it.
 
-Lydia, a graduate who now works as a Fractional COO, described where she started: "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable."
+Lydia, a graduate who now works in operations leadership, described where she started: "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable."
 
 You can see the kinds of paths students explore on the [career paths page](/career-paths), and what it costs on the [tuition page](/tuition).
 

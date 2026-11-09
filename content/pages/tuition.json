@@ -16,7 +16,7 @@
           "style": "primary"
         },
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "secondary"
         }
@@ -97,7 +97,7 @@
         },
         {
           "question": "Can I use federal student loans or FAFSA?",
-          "answer": "Vertical Immersive is not a degree-granting college, so don't assume federal aid works the way it does at a university. Ask us on a [15-minute call](/call) and we'll walk you through payment options and scholarships."
+          "answer": "Vertical Immersive is not a degree program, so don't assume federal aid works the way it does at a university. Ask us on a [15-minute call](/call) and we'll walk you through payment options and scholarships."
         },
         {
           "question": "How much is housing?",
@@ -130,7 +130,7 @@
           "style": "primary"
         },
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "secondary"
         }

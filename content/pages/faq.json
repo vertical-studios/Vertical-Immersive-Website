@@ -1,6 +1,6 @@
 {
   "title": "Frequently Asked Questions | Vertical Immersive",
-  "description": "Answers about Vertical Immersive: cost, schedule, paid apprenticeships, faith, housing, admissions and what graduates do next. Everything students and parents ask.",
+  "description": "Answers about Vertical Immersive: cost, schedule, paid apprenticeships, faith, housing, admissions and what graduates do next.",
   "noindex": false,
   "blocks": [
     {
@@ -15,7 +15,7 @@
           "style": "primary"
         },
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "secondary"
         }
@@ -74,11 +74,11 @@
         },
         {
           "question": "Is Vertical Immersive a college degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
         {
           "question": "Is it accredited?",
-          "answer": "Vertical Immersive is not a degree-granting college, so it does not work like an accredited university. If credit transfer or accreditation matters for your plans, ask us on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
+          "answer": "Vertical Immersive awards a Foundations Certificate, not a degree, so don't plan on it working like credits from an accredited university. If accreditation or transfer credit matters for your plans, ask us directly on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
         },
         {
           "question": "What does a typical week look like?",
@@ -132,7 +132,7 @@
         },
         {
           "question": "Do I have to be a Christian to attend?",
-          "answer": "The program is built on Christian discipleship, and students should expect faith to be part of every class and conversation. If you're curious where you stand, come on a tour and ask us directly. That honest conversation is part of the interview."
+          "answer": "The program is built on Christian discipleship, and students should expect faith to be part of every class and conversation. If you're still figuring out where you stand, come on a tour and ask us directly. We'd rather have that honest conversation up front."
         },
         {
           "question": "What does \"work is worship\" mean?",
@@ -151,11 +151,11 @@
         },
         {
           "question": "Who is the program for?",
-          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Many of our students come from homeschool families, and plenty come from public and private schools too."
+          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Homeschool, public school and private school grads are all welcome."
         },
         {
           "question": "How do tours work?",
-          "answer": "Tours are 45 minutes with one or more of our staff, generally Thursdays between 10am and 2pm, at our campus at 10330 N Meridian St, just off I-465 in Carmel. [Book a tour](/tour), or email explore@thevertical.life if none of the times work."
+          "answer": "Tours are 45 minutes with one or more of our staff, generally Thursdays between 10am and 2pm, at our campus at 10330 N Meridian St, just off I-465 and Meridian St on the Carmel side of north Indianapolis. [Book a tour](/tour), or email explore@thevertical.life if none of the times work."
         },
         {
           "question": "What is Visit Day?",
@@ -186,7 +186,7 @@
         },
         {
           "question": "Do I need a car?",
-          "answer": "Our houses are less than a 15-minute drive from campus, and apprenticeships are with employers around the area, so most students plan on reliable transportation. Ask us about your situation on a call."
+          "answer": "Plan on it. Our houses are less than a 15-minute drive from campus, and transportation is one of the costs families budget for. If that's a hurdle, ask us about your situation on a call."
         },
         {
           "question": "What do students do outside class?",

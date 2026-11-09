@@ -1,6 +1,6 @@
 {
   "title": "Visit Day | Vertical Immersive",
-  "description": "Spend a day at Vertical Immersive: sit in on classes, meet students and have lunch on us. RSVP for the next Visit Day.",
+  "description": "Spend a day at Vertical Immersive near Carmel, IN: meet current students and staff, see the program up close and RSVP for the next Visit Day.",
   "noindex": false,
   "blocks": [
     {
@@ -11,7 +11,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "buttons": [
         {
-          "label": "RSVP Now",
+          "label": "RSVP now",
           "href": "#rsvp",
           "style": "primary"
         }
@@ -67,12 +67,12 @@
       "heading": "Don't want to wait to learn more?",
       "buttons": [
         {
-          "label": "Schedule an Info Call",
+          "label": "Book a 15-minute call",
           "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Book a Tour",
+          "label": "Book a tour",
           "href": "/tour",
           "style": "secondary"
         }

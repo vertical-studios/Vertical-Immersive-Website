@@ -6,12 +6,12 @@
     {
       "_template": "hero",
       "headline": "The people who'll invest in you",
-      "body": "From your first contact to graduation and beyond, you'll be supported, challenged and empowered by a team with one goal: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
+      "body": "From your first contact to graduation and beyond, you'll be supported and challenged by a team with one goal: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
       "eyebrow": "Our team",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         }
@@ -134,7 +134,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },

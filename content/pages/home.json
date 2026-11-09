@@ -1,5 +1,5 @@
 {
-  "title": "Vertical Immersive | Christ-Centered College Alternative in Carmel, IN",
+  "title": "Christian College Alternative in Carmel, IN | Vertical Immersive",
   "description": "A two-year, Christ-centered college alternative near Carmel, IN. Do paid, real-world work, test-drive careers and graduate debt free.",
   "noindex": false,
   "blocks": [
@@ -11,7 +11,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },
@@ -88,7 +88,7 @@
         },
         {
           "title": "Launch",
-          "body": "An advanced paid apprenticeship, our business incubator or our ministry program, with coaching from our team the whole way.",
+          "body": "An advanced paid apprenticeship, a spot in our business incubator or our ministry program. Pick the pathway that fits: entrepreneurship, business or ministry.",
           "eyebrow": "Optional year 3"
         }
       ],
@@ -241,7 +241,7 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },
@@ -258,7 +258,7 @@
       "items": [
         {
           "question": "Is Vertical Immersive a college degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
         {
           "question": "How much does it cost?",
@@ -273,7 +273,7 @@
           "answer": "In year one, classes run Tuesday through Friday during the fall and spring semesters. That leaves room to work (up to 25 hours a week), volunteer, worship and rest. In year two, students work a 32-hour-a-week paid apprenticeship and come in for classes on Fridays."
         },
         {
-          "question": "Do students live on campus?",
+          "question": "Is there student housing?",
           "answer": "Yes. We have separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
         }
       ],
@@ -302,7 +302,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },

@@ -23,7 +23,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/a6881a26-85fe-4ae6-b542-33855454ce98/1W3A7773.jpg",
       "imageAlt": "Inside a Vertical Immersive student house",
       "imageSide": "right",
-      "body": "First- and second-year students share responsibility for caring for their house, so the people skills they learn in class get daily practice at home. Living together builds the kind of fellowship that lasts well past graduation.",
+      "body": "First- and second-year students share responsibility for caring for their house, so the people skills they learn in class get daily practice at home. Living together is where a lot of the friendships start.",
       "bullets": [
         "Separate men's and women's houses",
         "Less than a 15-minute drive to campus",
@@ -60,7 +60,7 @@
       "items": [
         {
           "question": "Is housing required?",
-          "answer": "No. Students are encouraged to live in our houses, but it's optional. Local students often live at home."
+          "answer": "Students are encouraged to rent space in our men's and women's houses. If you're local and thinking about living at home, ask us how that works on a [15-minute call](/call)."
         },
         {
           "question": "How much does housing cost?",
@@ -68,7 +68,7 @@
         },
         {
           "question": "Do I need a car?",
-          "answer": "Our houses are less than a 15-minute drive from campus, and apprenticeships are with employers around the area, so most students plan on reliable transportation. Ask us about your situation on a call."
+          "answer": "Plan on it. Our houses are less than a 15-minute drive from campus, and transportation is one of the costs families budget for. If that's a hurdle, ask us about your situation on a call."
         }
       ]
     },
@@ -79,7 +79,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },

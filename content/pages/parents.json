@@ -1,6 +1,6 @@
 {
-  "title": "For Parents: Straight Answers on Cost, Faith and Outcomes | Vertical Immersive",
-  "description": "Wondering if a college alternative is right for your student? Honest answers for parents on cost, faith, safety, outcomes and what comes after Vertical Immersive.",
+  "title": "For Parents: Cost, Faith and Outcomes | Vertical Immersive",
+  "description": "Is a college alternative right for your student? Honest answers for parents on cost, faith, safety, outcomes and life after Vertical Immersive.",
   "noindex": false,
   "blocks": [
     {
@@ -16,7 +16,7 @@
           "style": "primary"
         },
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "secondary"
         }
@@ -29,7 +29,7 @@
       "items": [
         {
           "title": "Is it legit?",
-          "body": "A two-year program running since 2013, taught by working professionals with an 11:1 student-to-facilitator ratio. It's not a degree, and we say so up front. Graduates earn our Foundations Certificate and, more importantly, a resume of paid, real-world work.",
+          "body": "A two-year program built on a mission that dates to 2013, taught by working professionals with an 11:1 student-to-facilitator ratio. It's not a degree, and we say so up front. Graduates earn our Foundations Certificate and, more importantly, a resume of paid, real-world work.",
           "linkLabel": "How the program works",
           "linkHref": "/vertical-immersive-program"
         },
@@ -59,7 +59,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
       "imageAlt": "Families visiting Vertical Immersive during a Visit Day",
       "imageSide": "left",
-      "body": "Many of our students come from homeschool families, and it's easy to see why. Small classes, discipleship at the center, a flexible schedule, and a personalized five-year plan instead of a crowded lecture hall. Shelby Cadwell, our Ambassador of Homeschool, is often the first person families meet.",
+      "body": "Homeschool families tend to feel at home here, and it's easy to see why. Small classes, discipleship at the center, a flexible schedule, and a personalized five-year plan instead of a crowded lecture hall. Shelby Cadwell, our Ambassador of Homeschool, is here for homeschool families' questions.",
       "bullets": [
         "Real-world application from the first semester",
         "Character built through real ownership",
@@ -80,11 +80,11 @@
       "items": [
         {
           "question": "Is Vertical Immersive a degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
         {
           "question": "Is it accredited? Will credits transfer?",
-          "answer": "Vertical Immersive is not a degree-granting college, so it does not work like an accredited university. If credit transfer or accreditation matters for your plans, ask us on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
+          "answer": "Vertical Immersive awards a Foundations Certificate, not a degree, so don't plan on it working like credits from an accredited university. If accreditation or transfer credit matters for your plans, ask us directly on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
         },
         {
           "question": "How much will this cost our family?",
@@ -96,11 +96,11 @@
         },
         {
           "question": "How Christian is it?",
-          "answer": "Yes, and it's the foundation, not an add-on. Students take discipleship training and classes like Know What You Believe, grow in community with peers, and can join mission trips. We teach that work is worship, whatever your career."
+          "answer": "Very. Faith is the foundation, not an add-on. Students take discipleship training and classes like Know What You Believe, grow in community with peers, and can join mission trips. We teach that work is worship, whatever your career."
         },
         {
           "question": "Where will my student live?",
-          "answer": "Yes. We have separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
+          "answer": "Students are encouraged to rent space in our separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
         },
         {
           "question": "What happens after graduation?",
@@ -108,7 +108,7 @@
         },
         {
           "question": "How involved can parents be?",
-          "answer": "Parents are welcome on tours and calls, and we expect you to have hard questions. Carinne Terry, our executive assistant, stays in touch with families through the application process and beyond. Start with our [page for parents](/parents)."
+          "answer": "Parents are welcome on tours and calls, and we expect you to have hard questions. Carinne Terry, our executive assistant, stays in touch with students and parents during the application process and throughout their time here. Have a question? Book a [15-minute call](/call)."
         }
       ],
       "buttons": [

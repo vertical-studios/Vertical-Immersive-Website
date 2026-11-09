@@ -19,7 +19,7 @@ faqs:
 
 To find your calling as a Christian, start with what God has already made clear in Scripture, then take faithful next steps: serve where you are, use the gifts you have, and treat your work as worship. Calling is rarely a single bolt of lightning. For most believers, it comes into focus over time, through obedience, real-world experience and the counsel of people who know you well.
 
-If you are 17 or 19 and feel pressure to know your exact purpose right now, take a breath. That pressure usually doesn't come from God. Here is a more freeing way to think about it.
+If you are 17 or 18 and feel pressure to know your exact purpose right now, take a breath. That pressure usually doesn't come from God. Here is a more freeing way to think about it.
 
 *Scripture quotations in this article are from the New International Version (NIV).*
 

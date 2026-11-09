@@ -1,6 +1,6 @@
 {
-  "title": "The Program: Two Years of Real Work and Faith | Vertical Immersive",
-  "description": "How Vertical Immersive works: real client projects in year one, a 32-hour paid apprenticeship in year two, and an optional third year. Classes, schedule and outcomes.",
+  "title": "The Program: Two Years of Real Work | Vertical Immersive",
+  "description": "How Vertical Immersive works: client projects in year one, a 32-hour paid apprenticeship in year two and an optional third year. Classes and outcomes.",
   "noindex": false,
   "blocks": [
     {
@@ -11,7 +11,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },
@@ -39,7 +39,7 @@
         },
         {
           "title": "Pathways",
-          "body": "Choose one of three pathways for a year of paid, real-world experience.\n\n* **Entrepreneur:** launch and grow a real company in our incubator\n* **Business:** apprentice at Vertical Studios or an outside business\n* **Ministry:** apprentice at a church or in a business-as-mission setting",
+          "body": "Choose one of three pathways for a year of real-world experience.\n\n* **Entrepreneur:** launch and grow a real company in our incubator\n* **Business:** apprentice at Vertical Studios or an outside business\n* **Ministry:** apprentice at a church or in a business-as-mission setting",
           "eyebrow": "Optional year 3"
         }
       ]
@@ -78,10 +78,10 @@
         },
         {
           "title": "Leadership",
-          "body": "The soft skills employers can't find.\n\n* Self awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
+          "body": "The people skills that make you easy to hire and promote.\n\n* Self awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
         }
       ],
-      "body": "These are woven through every class and event, and reinforced with one-on-one coaching. Instructors are working professionals in the fields they teach."
+      "body": "These are woven through every class and reinforced with one-on-one coaching. Instructors are working professionals in the fields they teach."
     },
     {
       "_template": "richText",
@@ -133,7 +133,7 @@
         },
         {
           "question": "Is it a degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
         {
           "question": "How big are classes?",
@@ -158,7 +158,7 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a Tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
         },

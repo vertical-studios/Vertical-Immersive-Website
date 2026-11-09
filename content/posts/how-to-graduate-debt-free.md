@@ -14,7 +14,7 @@ faqs:
   - question: "How does Vertical Immersive help students avoid debt?"
     answer: "Year two includes a 32-hour-per-week paid apprenticeship with estimated take-home pay of $12,000 to $19,000, and first-year students can work up to 25 hours a week outside programming. According to our [tuition page](/tuition), 99% of students graduate debt free and the average net cost is about $4,500 a year."
   - question: "Is community college a good way to save money?"
-    answer: "Often, yes. Average published tuition at public two-year colleges is a fraction of four-year tuition. Confirm in writing which credits will transfer to the four-year school your student is aiming for, so savings are not lost to repeated courses."
+    answer: "Often, yes. The [College Board](https://research.collegeboard.org/trends/college-pricing/highlights) puts average published tuition and fees for 2026 to 2027 at $4,210 for public two-year colleges (in-district), compared with $12,290 at public four-year schools (in-state). Confirm in writing which credits will transfer to the four-year school your student is aiming for, so savings are not lost to repeated courses."
 ---
 
 To graduate debt free, most families need four things working together: a lower total price, free money (scholarships and grants), steady income while the student learns, and low living costs. No single trick does it. The families who pull it off usually start planning in the junior or senior year of high school and treat school costs like any other big purchase: budgeted, cash-flowed and negotiated.
@@ -25,7 +25,7 @@ Here is a realistic plan, piece by piece.
 
 Debt is just the gap between what school costs and what your family can pay as you go. Shrink the gap from both sides.
 
-For context, the College Board's [Trends in College Pricing 2026](https://research.collegeboard.org/trends/college-pricing/highlights) puts average published tuition and fees for 2026-27 at $4,210 for public two-year colleges (in-district), $12,290 for public four-year schools (in-state) and $46,350 for private nonprofit four-year schools. That is before housing, food, books and transportation.
+For context, the College Board's [Trends in College Pricing 2026](https://research.collegeboard.org/trends/college-pricing/highlights) puts average published tuition and fees for 2026 to 2027 at $4,210 for public two-year colleges (in-district), $12,290 for public four-year schools (in-state) and $46,350 for private nonprofit four-year schools. That is before housing, food, books and transportation.
 
 Those averages hide a wide range, and most students pay less than sticker price after grants. So for every option on your list, get the net price in writing and estimate the full cost for every year your student will attend.
 
@@ -80,7 +80,7 @@ Cash-flowing means paying tuition month by month or semester by semester from cu
 3. Set up automatic transfers so the money is there before the bill is due.
 4. Revisit the plan every semester as scholarships and earnings change.
 
-Students who see their own paycheck going toward tuition tend to take school more seriously. That is a feature, not a side effect.
+There is a bonus: a student whose own paycheck goes toward tuition has real skin in the game.
 
 ## How does a paid-apprenticeship model change the math?
 

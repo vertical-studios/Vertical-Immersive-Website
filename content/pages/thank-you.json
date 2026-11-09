@@ -15,7 +15,7 @@
           "style": "primary"
         },
         {
-          "label": "Back to Home",
+          "label": "Back to home",
           "href": "/",
           "style": "secondary"
         }

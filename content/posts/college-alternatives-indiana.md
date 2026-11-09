@@ -10,7 +10,7 @@ faqs:
   - question: "What are the best college alternatives in Indiana?"
     answer: "The main options are community college through Ivy Tech, trade school, registered apprenticeships, the military, a structured gap year, going straight to work, and immersive programs like Vertical Immersive. The best one depends on whether you already know your field, how you learn, and whether you need a specific credential."
   - question: "Is Ivy Tech cheaper than a four-year college?"
-    answer: "Usually, yes. Ivy Tech lists in-state, full-time tuition at $2,577.11 per semester and has frozen that rate through the 2026 to 2027 school year. The College Board puts average in-state sticker tuition at public four-year schools at $11,950 for 2025 to 2026."
+    answer: "Usually, yes. [Ivy Tech](https://www.ivytech.edu/tuition-aid/) lists in-state, full-time tuition at $2,577.11 per semester and has frozen that rate through the 2026 to 2027 school year. The [College Board](https://research.collegeboard.org/trends/college-pricing/highlights) puts average in-state tuition and fees at public four-year schools at $12,290 for 2026 to 2027."
   - question: "Does Vertical Immersive give you a degree?"
     answer: "No. Vertical Immersive is a two-year, Christ-centered college alternative, not a degree program. Students build skills, a resume and paid work experience, and some go on to further school later when their chosen field requires it, such as nursing or engineering."
   - question: "Can you get paid while training after high school in Indiana?"
@@ -27,7 +27,7 @@ Here is the short version before we go option by option.
 
 | Option | Typical length | What it costs | What you leave with | Paid while you learn? |
 |---|---|---|---|---|
-| Four-year college | 4+ years | Average in-state public sticker tuition of $11,950 a year ([College Board, 2025 to 2026](https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2025-final_1.pdf)), plus housing and food | Bachelor's degree | Only through a side job |
+| Four-year college | 4+ years | Average in-state public tuition and fees of $12,290 a year ([College Board, 2026 to 2027](https://research.collegeboard.org/trends/college-pricing/highlights)), plus housing and food | Bachelor's degree | Only through a side job |
 | Ivy Tech community college | Months to 2 years | $2,577.11 per semester full-time, in-state ([Ivy Tech](https://www.ivytech.edu/tuition-aid/)) | Certificate or associate degree | Only through a side job |
 | Registered apprenticeship | Varies by trade | Varies; you are an employee | Industry credential and experience | Yes |
 | Military | Set by your enlistment contract | Paid by the service | Training, experience, education benefits | Yes |
@@ -39,7 +39,7 @@ Here is the short version before we go option by option.
 
 For some careers, yes, and it is not close. If you want to be a doctor, a licensed engineer, a teacher or a nurse, you will need a degree. A four-year school also gives you time, structure and a wide menu of classes.
 
-The trade-offs are cost and timing. The College Board reports the average total budget for an in-state student at a public four-year school at $30,990 for 2025 to 2026 once housing, food and other costs are included. That price makes the most sense when you know why you are going.
+The trade-offs are cost and timing. The [College Board reports](https://research.collegeboard.org/media/pdf/trends-in-college-pricing-and-student-aid-2026.pdf) the average total budget for an in-state student at a public four-year school at $32,030 for 2026 to 2027 once housing, food and other costs are included. That price makes the most sense when you know why you are going.
 
 **Who it fits:** students headed into a field that requires a degree, and students who learn well in a classroom and have a plan for paying.
 
