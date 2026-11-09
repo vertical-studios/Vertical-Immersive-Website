@@ -21,7 +21,7 @@ The main difference between a paid apprenticeship and an internship is purpose. 
 
 If your student is weighing a paid apprenticeship vs internship, the details below will help you compare offers and spot the good ones.
 
-## What is an apprenticeship?
+## What's an apprenticeship?
 
 An apprenticeship is paid, structured, on-the-job training. The apprentice works alongside experienced people, takes on more responsibility as skills grow, and usually combines work with some form of classroom learning.
 
@@ -40,11 +40,11 @@ The Department of Labor also reports that [over 93% of registered apprenticeship
 
 Many other programs use the word "apprenticeship" without being registered. That doesn't make them bad. Plenty of informal or program-based apprenticeships offer excellent pay, mentoring and experience. It just means they don't carry the formal registration or the national credential, so you should ask directly what a given program includes.
 
-## What is an internship?
+## What's an internship?
 
 An internship is a temporary work experience, often over a summer or a single semester, that lets a student try out a field or company. Interns may help with projects, shadow staff, or do entry-level tasks.
 
-Internships are great for exploration and networking. They are often shorter and less structured than apprenticeships, and the quality varies a lot from one employer to the next.
+Internships are great for exploration and networking. They're often shorter and less structured than apprenticeships, and the quality varies a lot from one employer to the next.
 
 ### Do internships have to be paid?
 
@@ -104,8 +104,8 @@ Watch for these warning signs:
 - Vague descriptions like "help out where needed" with no defined projects
 - No named supervisor or mentor
 - Pressure to commit before you understand pay and hours
-- Claims of credentials or certifications the program cannot explain or document
-- A program that says it's registered but cannot tell you with whom
+- Claims of credentials or certifications the program can't explain or document
+- A program that says it's registered but can't tell you with whom
 
 ## How does the Vertical Immersive apprenticeship fit?
 

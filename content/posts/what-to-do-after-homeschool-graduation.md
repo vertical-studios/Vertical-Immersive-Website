@@ -19,7 +19,7 @@ faqs:
 
 After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and readiness, not on how they were schooled. Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
 
-Homeschool families tend to think carefully about what comes next. You have spent years shaping your student's education around who they are. It makes sense to bring that same intentionality to the step after graduation.
+Homeschool families tend to think carefully about what comes next. You have spent years shaping your student's education around who they're. It makes sense to bring that same intentionality to the step after graduation.
 
 ## Start with the paperwork: transcripts and records
 
@@ -34,11 +34,11 @@ Put together:
 - **Records of outside courses**, such as co-op classes, online courses or dual credit
 - **An activities and work list** covering jobs, volunteering, ministry, sports and projects
 
-Check your state's homeschool laws for anything you need to keep on file. Keep digital and paper copies. You will be surprised how often someone asks for them.
+Check your state's homeschool laws for anything you need to keep on file. Keep digital and paper copies. You'll be surprised how often someone asks for them.
 
 ## Is college the right next step after homeschool?
 
-For many homeschoolers it is, particularly if they are aiming at a career that requires a degree, such as nursing, engineering, teaching or law. Colleges admit homeschool graduates all the time, and many have specific guidance for them.
+For many homeschoolers it's, particularly if they're aiming at a career that requires a degree, such as nursing, engineering, teaching or law. Colleges admit homeschool graduates all the time, and many have specific guidance for them.
 
 ### How college admissions work for homeschoolers
 
@@ -63,14 +63,14 @@ Both can save money and help a student test the waters of college-level work. Th
 
 ## Should my homeschooler work for a year first?
 
-Working full time for a year is a legitimate choice, not a failure to launch. It builds responsibility, a resume and savings. It also answers questions a classroom cannot, like "do I actually enjoy this kind of work?"
+Working full time for a year is a legitimate choice, not a failure to launch. It builds responsibility, a resume and savings. It also answers questions a classroom can't, like "do I actually enjoy this kind of work?"
 
 To make a work year count:
 
 - Set a savings goal and a timeline
 - Pick work that connects to a possible career when you can
 - Find a mentor at work or church who will check in regularly
-- Decide in advance when you will revisit the plan
+- Decide in advance when you'll revisit the plan
 
 The risk is drift. A year of work with no goal can turn into three. If you're weighing this option, our comparison of [a gap year vs. a structured program](/blog/gap-year-vs-college-alternative) may help.
 
@@ -89,7 +89,7 @@ Vertical Immersive is one of these programs, and it was built with families like
 
 Students don't choose a major. They test-drive careers in fields like business, ministry, technology, healthcare, education and the arts, then build a personalized five-year plan. Most start working in their chosen field during year two.
 
-The honest trade-off: Vertical Immersive isn't a degree program. If your student's path requires a degree, they will still need one. Some graduates go on to further schooling, like nursing or engineering, and arrive with more maturity and a clearer reason for being there.
+The honest trade-off: Vertical Immersive isn't a degree program. If your student's path requires a degree, they'll still need one. Some graduates go on to further schooling, like nursing or engineering, and arrive with more maturity and a clearer reason for being there.
 
 ### One homeschool graduate's story
 
@@ -103,7 +103,7 @@ Today she works in operations leadership and teaches the Personal Brand class at
 
 Sit down with your graduate and work through a few questions together:
 
-1. **Does the career they are considering require a degree?** If yes, plan the most affordable route to it.
+1. **Does the career they're considering require a degree?** If yes, plan the most affordable route to it.
 2. **How much real work have they seen up close?** If not much, let them test careers before making expensive commitments.
 3. **Where will they be stretched most?** Some students grow best in a classroom. Others grow fastest with real responsibility, deadlines and a supervisor counting on them.
 4. **What will each option cost, and how will you pay for it?** Our guide on [how to graduate debt free](/blog/how-to-graduate-debt-free) covers practical strategies.
