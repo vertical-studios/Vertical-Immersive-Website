@@ -65,6 +65,10 @@ const uid = Math.random().toString(36).slice(2, 8);
 </script>
 
 <style>
+  /* Hidden popups still take up layout space; keep them from widening the
+     page. Open popups are clamped on screen by the script, so nothing is cut. */
+  .week { overflow-x: clip; }
+  @supports not (overflow: clip) { .week { overflow-x: hidden; } }
   .lede { max-width: 60ch; }
   .grid { margin-top: 36px; display: grid; gap: 8px; }
   .row { display: grid; grid-template-columns: minmax(110px, 180px) repeat(5, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
@@ -93,6 +97,7 @@ const uid = Math.random().toString(36).slice(2, 8);
     width: min(300px, calc(100vw - 32px)); padding: 16px 18px; text-align: left;
     translate: calc(-50% + var(--tip-x, 0px)) 0;
     background: var(--black); color: var(--white); border-top: 4px solid var(--green); border-radius: var(--radius);
+    outline: 3px solid var(--white); /* keeps it distinct from black cells */
     font: 400 0.95rem/1.5 var(--font-body); hyphens: manual; overflow-wrap: normal;
     opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(6px);
     transition: opacity 0.15s ease, transform 0.15s ease, visibility 0s linear 0.15s;

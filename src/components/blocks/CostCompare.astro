@@ -87,6 +87,9 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
   .tip-below .tip { bottom: auto; top: calc(100% + 10px); transform: translateY(-6px); }
   .tip-below .tip::before { top: auto; bottom: 100%; }
   .light .tip { background: var(--black); color: var(--white); }
+  /* A ring in the section color keeps the popup distinct from same-colored bars. */
+  .tip { outline: 3px solid var(--black); }
+  .light .tip { outline-color: var(--white); }
   .tip b { display: block; margin-bottom: 4px; }
   .row.has:focus-visible .tip, .row.is-open .tip {
     opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.15s ease, transform 0.15s ease;

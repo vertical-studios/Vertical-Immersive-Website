@@ -6,6 +6,11 @@ import { defineConfig, type Template } from "tinacms";
 // words, images and links inside each block, but cannot break the layout.
 // To add a new block: add a template here, add a matching component in
 // src/components/blocks/, and register it in src/components/BlockRenderer.astro
+//
+// All blocks share one GraphQL union, so a field name must have the same type
+// in every block (Tina's build fails otherwise). Where a block needs a
+// different type under the same JSON key, give it a unique `name` and keep
+// the key with `nameOverride` (e.g. rich-text "richBody" saved as "body").
 // ---------------------------------------------------------------------------
 
 const button = {
@@ -58,7 +63,7 @@ const imageText: Template = {
   label: "Image + Text",
   fields: [
     { type: "string", name: "heading", label: "Heading" },
-    { type: "rich-text", name: "body", label: "Body" },
+    { type: "rich-text", name: "richBody", nameOverride: "body", label: "Body" },
     { type: "string", name: "bullets", label: "Bullet points", list: true },
     { type: "image", name: "image", label: "Image" },
     { type: "string", name: "imageAlt", label: "Image description (for SEO + screen readers)" },
@@ -99,7 +104,7 @@ const steps: Template = {
   label: "Numbered steps",
   fields: [
     { type: "string", name: "heading", label: "Heading" },
-    { type: "string", name: "items", label: "Steps (in order)", list: true },
+    { type: "string", name: "stepItems", nameOverride: "items", label: "Steps (in order)", list: true },
     button,
   ],
 };
@@ -146,7 +151,7 @@ const richText: Template = {
   label: "Text section",
   fields: [
     { type: "string", name: "heading", label: "Heading" },
-    { type: "rich-text", name: "body", label: "Body" },
+    { type: "rich-text", name: "richBody", nameOverride: "body", label: "Body" },
     {
       type: "string",
       name: "tone",
@@ -278,12 +283,12 @@ const costCompare: Template = {
       name: "items",
       label: "Bars",
       list: true,
-      ui: { itemProps: (i: any) => ({ label: i?.label || "Bar" }) },
+      ui: { itemProps: (i: any) => ({ label: i?.barLabel || "Bar" }) },
       fields: [
-        { type: "string", name: "label", label: "Label", required: true },
+        { type: "string", name: "barLabel", nameOverride: "label", label: "Label", required: true },
         { type: "string", name: "sublabel", label: "Popup headline (shown on hover or tap)" },
         { type: "string", name: "note", label: "Popup detail, e.g. source (shown on hover or tap)", ui: { component: "textarea" } },
-        { type: "number", name: "value", label: "Value (number, e.g. 24000)", required: true },
+        { type: "number", name: "amount", nameOverride: "value", label: "Value (number, e.g. 24000)", required: true },
         { type: "number", name: "valueMax", label: "Upper end of a range (optional, e.g. 120000)" },
         { type: "string", name: "display", label: "Text shown when finished (e.g. $80,000 to $120,000+)", required: true },
         { type: "string", name: "prefix", label: "Count-up prefix (optional, default $)" },
