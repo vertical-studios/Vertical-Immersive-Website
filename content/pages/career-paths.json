@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Don't just pick a major. Uncover your calling.",
-      "body": "Students here test-drive careers through real projects and paid apprenticeships, then build a personalized five-year plan. Most start working in their chosen field during year two.",
+      "body": "You don't have to know yet. Here you'll test-drive careers through real projects and paid apprenticeships, then build a personalized five-year plan. Most of our students start working in their chosen field during year two.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/be76f4b1-0b6f-4099-95d9-33ce59f54404/PXL_20251107_165728087.jpg",
       "buttons": [
         {
@@ -61,7 +61,7 @@
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/9796b71e-c505-4b47-973c-8db262700c05/lukas.png"
         }
       ],
-      "body": "Business, ministry, the arts, technology, healthcare, education and entrepreneurship. Here's a sample of what students are trying out right now."
+      "body": "Business, ministry, the arts, technology, healthcare, education and entrepreneurship. Here's a sample of what our students are trying out right now, and yes, some of them are trying three things at once."
     },
     {
       "_template": "people",
@@ -112,7 +112,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Real work, real success",
-      "body": "Lydia was a homeschooler from Cincinnati with no idea what she wanted to do. Three apprenticeships later, she found operations. Read how.",
+      "body": "Lydia was a homeschooler from Cincinnati with no idea what she wanted to do. Three apprenticeships later, she'd found operations. Here's how she got there.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/877ec4ec-be25-4d96-aa93-f12a224ded80/at%2Bpeak%2Bof%2Bthe%2Bmountain%2C%2Banother%2Bmountain%2Brange%2Bvisible%2Bin%2Bsoft%2Bfocus%2Bbackground.jpeg",
       "buttons": [
         {
@@ -128,15 +128,15 @@
       "items": [
         {
           "question": "Do I have to know what I want to do?",
-          "answer": "No. Plenty of students arrive with no idea, and that's exactly what the first year is for. You'll explore careers through client projects, field trips and networking, then choose an apprenticeship for year two."
+          "answer": "No. Plenty of students arrive with no idea, and that's exactly what the first year is for. You'll explore careers through client projects, field trips and networking, then go after an apprenticeship for year two."
         },
         {
           "question": "Will I get a job after graduation?",
-          "answer": "Most students start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Graduates work in roles like marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+          "answer": "We can't promise you a job, and we won't. What we can tell you is that most students start working in their chosen field during year two, and that often leads to a full-time job at graduation or a business of their own. Our graduates work in marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
         },
         {
           "question": "What if my career needs a degree?",
-          "answer": "Some paths, like nursing or engineering, require further school. Graduates who go that route start with work experience, a clear plan and the maturity to make the most of it."
+          "answer": "Some paths, like nursing or engineering, do require further school. If that's you, you'll start it with work experience, a clear plan and the maturity to make the most of it."
         }
       ]
     },

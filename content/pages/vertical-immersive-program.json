@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Two years that work like a head start",
-      "body": "Go beyond a degree and get the experience employers want. Two years: immersive classes and real client work, then the opportunity to secure a paid apprenticeship. Graduate debt free, in half the time of a traditional degree.",
+      "body": "Go beyond a degree. You'll spend year one in immersive classes doing real client work, then you'll have the opportunity to secure a paid apprenticeship in year two. You graduate debt free, in half the time of a traditional degree, with the experience employers want.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
@@ -28,12 +28,12 @@
       "items": [
         {
           "title": "Climbers",
-          "body": "Immersive classes **Tuesday through Friday**, fall and spring semesters.\n\n* Real projects for real clients\n* Career exploration and networking\n* Prepare and apply for year-two apprenticeships\n* Room to work part time, up to 25 hours a week",
+          "body": "You're in immersive classes **Tuesday through Friday**, fall and spring semesters.\n\n* Real projects for real clients\n* Career exploration and networking\n* Prep for year-two apprenticeships, and apply\n* Room to work part time, up to 25 hours a week, so you're earning too",
           "eyebrow": "Year 1"
         },
         {
           "title": "Scalers",
-          "body": "The opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000\n* Coaching and development continue",
+          "body": "You'll have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000 if you secure one\n* Coaching continues",
           "eyebrow": "Year 2"
         }
       ]
@@ -80,7 +80,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students collaborating on a client project",
       "imageSide": "right",
-      "body": "Students run meetings, manage work, collaborate on teams that cross disciplines, and learn to pivot when something unexpected comes up. The projects are student led, with facilitators who tie it all back to leadership, storytelling, business development, marketing and visual communication.",
+      "body": "You won't sit and watch. You'll run meetings, manage the work, collaborate on teams that cross disciplines and learn to pivot when something unexpected comes up. The projects are student led. Our facilitators tie it all back to leadership, storytelling, business development, marketing and visual communication.",
       "buttons": [
         {
           "label": "Student life",
@@ -111,12 +111,12 @@
           "body": "The people skills that make you easy to hire and promote.\n\n* Self awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
         }
       ],
-      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. Instructors are working professionals in the fields they teach."
+      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. Your instructors are working professionals in the fields they teach, so you're learning from people who do it every day."
     },
     {
       "_template": "richText",
       "heading": "What you leave with",
-      "body": "* **A resume of real, paid work.** Most students start working in their chosen field during year two, which often leads to a full-time job at graduation.\n* **A portfolio** of client projects to prove what you can do.\n* **A professional network** built through apprenticeships, field trips and events.\n* **A personalized five-year plan** for what comes next.\n* **Our Foundations Certificate** for completing the two-year program.\n\n**One honest note:** this is not a degree program. If your career path requires a degree (nursing or engineering, for example), you can still start here. Graduates who go on to further school do it with a clear plan and real maturity.",
+      "body": "* **A resume of real, paid work.** Most students start working in their chosen field during year two, and that often leads to a full-time job at graduation.\n* **A portfolio** of client projects that proves what you can do.\n* **A professional network** you built through apprenticeships, field trips and events.\n* **A personalized five-year plan** for what comes next.\n* **Our Foundations Certificate** for completing the two-year program.\n\n**One honest note:** this isn't a degree program. If your career path requires a degree (nursing or engineering, for example), you can still start here. Graduates who go on to further school get there with a clear plan and real maturity.",
       "tone": "light",
       "buttons": [
         {
@@ -160,19 +160,19 @@
       "items": [
         {
           "question": "What does a typical week look like?",
-          "answer": "In year one, classes run Tuesday through Friday during the fall and spring semesters. That leaves room to work (up to 25 hours a week), volunteer, worship and rest. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship and come in for classes on Fridays."
+          "answer": "In year one, your classes run Tuesday through Friday during the fall and spring semesters. That leaves you room to work (up to 25 hours a week), volunteer, worship and rest. In year two, you'll have the opportunity to secure a 32-hour-a-week paid apprenticeship, and you'll come in for classes on Fridays."
         },
         {
           "question": "Do I have to pick a major?",
-          "answer": "No major required. Students test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, and build a personalized five-year plan. Most start working in their chosen field during year two. See [career paths](/career-paths)."
+          "answer": "No. You don't need a major here. You'll test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, then build a personalized five-year plan. Most students start working in their chosen field during year two. See [career paths](/career-paths)."
         },
         {
           "question": "Is it a degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
+          "answer": "No. We're not a degree program, and we'd rather you hear that from us up front. When you complete the two years, you'll earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
         {
           "question": "How big are classes?",
-          "answer": "Classes are small, with an 11:1 student-to-facilitator ratio. Instructors are working professionals in the fields they teach, and students get one-on-one coaching along the way."
+          "answer": "They're small, with an 11:1 student-to-facilitator ratio. Your instructors are working professionals in the fields they teach, and you'll get one-on-one coaching along the way."
         }
       ],
       "buttons": [
