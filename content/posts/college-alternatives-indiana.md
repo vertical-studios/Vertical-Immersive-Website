@@ -1,6 +1,6 @@
 ---
-title: "College alternatives in Indiana: an honest guide for 2027 grads"
-description: "Searching college alternatives in Indiana? Compare four-year schools, Ivy Tech, apprenticeships, the military, work and immersive programs, and who each fits."
+title: "Options after high school in Indiana: an honest 2027 guide"
+description: "Weighing your options after high school in Indiana? Compare four-year schools, Ivy Tech, apprenticeships, the military, work and immersive programs."
 date: 2026-11-04
 author: "Vertical Immersive"
 category: "For Students"

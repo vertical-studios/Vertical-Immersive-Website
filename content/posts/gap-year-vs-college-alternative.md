@@ -1,6 +1,6 @@
 ---
 title: "Gap year vs a structured program: how to choose your next step"
-description: "Weighing a gap year vs a college alternative? Compare structure, cost, momentum, credentials and community, and see which next step fits your goals."
+description: "Weighing a gap year vs a structured program? Compare structure, cost, momentum, credentials and community, and see which next step fits your goals."
 date: 2026-10-28
 author: "Vertical Immersive"
 category: "For Students"
@@ -106,7 +106,7 @@ If you plan to take a year first, ask the programs you're considering how timing
 
 ## How do you decide?
 
-If you're leaning toward a gap year, write a one-page plan: what you'll do, what you want to learn and the date you'll decide your next step. If you're leaning toward a structured program, visit at least one in person and ask hard questions. For a wider look at every path, read our guide to [college alternatives in Indiana](/blog/college-alternatives-indiana).
+If you're leaning toward a gap year, write a one-page plan: what you'll do, what you want to learn and the date you'll decide your next step. If you're leaning toward a structured program, visit at least one in person and ask hard questions. For a wider look at every path, read our guide to [options after high school in Indiana](/blog/college-alternatives-indiana).
 
 ## See one up close
 
