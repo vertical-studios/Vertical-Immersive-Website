@@ -1,0 +1,166 @@
+{
+  "title": "Career Paths and Graduate Outcomes | Vertical Immersive",
+  "description": "Don't pick a major. Test-drive careers in business, ministry, tech, the arts and more, then see where Vertical Immersive graduates work today.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Don't just pick a major. Uncover your calling.",
+      "body": "Students here test-drive careers through real projects and paid apprenticeships, then build a personalized five-year plan. Most start working in their chosen field during year two.",
+      "eyebrow": "Career paths",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/be76f4b1-0b6f-4099-95d9-33ce59f54404/PXL_20251107_165728087.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "people",
+      "heading": "What current students are exploring",
+      "items": [
+        {
+          "name": "Alea",
+          "caption": "Digital Marketing, Web Design, Venue Management",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d2b014db-83bd-4214-90f7-afd3eb97b216/alea.png"
+        },
+        {
+          "name": "Shiloh",
+          "caption": "Accounting, Finance",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c7fa2530-f984-43d1-9422-cdcf701a8d4a/shiloh.png"
+        },
+        {
+          "name": "Emmy",
+          "caption": "Worship Ministry, Mission Work, EMT",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/e4971269-ca93-41cf-b8c2-727c884d618c/emmy.png"
+        },
+        {
+          "name": "Andy",
+          "caption": "Cybersecurity, Game Design, Programming",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/efa4b769-800a-4384-80dd-35fab7ba9d6f/andy.png"
+        },
+        {
+          "name": "Sawyer",
+          "caption": "Ministry, Church Planting, Nonprofit Leadership",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b4f95c69-8e9d-4e5a-bf1e-7d0a7be65fa2/sawyer.png"
+        },
+        {
+          "name": "Maddy",
+          "caption": "Photography, Video Editing, Social Media",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1504d190-48e1-4217-bf36-7af9e6f7a726/maddy.png"
+        },
+        {
+          "name": "Victoria",
+          "caption": "Costume Design",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8f13b527-dd4b-427a-aa39-074f2752d3c2/victoria.png"
+        },
+        {
+          "name": "Lukas",
+          "caption": "Social Media, User Generated Content",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/9796b71e-c505-4b47-973c-8db262700c05/lukas.png"
+        }
+      ],
+      "body": "Business, ministry, the arts, technology, healthcare, education and entrepreneurship. Here's a sample of what students are trying out right now."
+    },
+    {
+      "_template": "people",
+      "heading": "Where graduates work now",
+      "items": [
+        {
+          "name": "Lydia",
+          "caption": "Fractional COO",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c3ae2cae-9cef-4d35-a97b-975eb5e33311/lydia.png"
+        },
+        {
+          "name": "Matthew",
+          "caption": "IT Support",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ddd8ac17-a761-42f4-8fca-ca6fca57c3f0/matthew.png"
+        },
+        {
+          "name": "Austin",
+          "caption": "Marketing",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/5c20fc01-106f-4064-9adc-6e48b62eda03/austin.png"
+        },
+        {
+          "name": "Will",
+          "caption": "Office Administration",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c7b84ab6-ef97-4702-84b8-90ebd6359bc9/will.png"
+        },
+        {
+          "name": "Chaya",
+          "caption": "Customer Experience Coordinator",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/15c082a4-5b1a-4afb-b8d8-b25b97a0de09/chaya.png"
+        },
+        {
+          "name": "Sophia",
+          "caption": "Museum Exhibit Design",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6c9ae522-ae71-4916-8918-d5dc7a8bedec/sophia.png"
+        },
+        {
+          "name": "Noah",
+          "caption": "Video Production",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c56ee21a-fdb2-4441-b732-224565c747c1/noah.png"
+        },
+        {
+          "name": "Langdon",
+          "caption": "Marketing",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/00239a10-dba7-48bf-b07c-5fbd3e56ce69/langdon.png"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Real work, real success",
+      "body": "Lydia was a homeschooler from Cincinnati with no idea what she wanted to do. Three apprenticeships later, she found operations. Read how.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/877ec4ec-be25-4d96-aa93-f12a224ded80/at%2Bpeak%2Bof%2Bthe%2Bmountain%2C%2Banother%2Bmountain%2Brange%2Bvisible%2Bin%2Bsoft%2Bfocus%2Bbackground.jpeg",
+      "buttons": [
+        {
+          "label": "Read Lydia's story",
+          "href": "/lydias-story",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Career questions",
+      "items": [
+        {
+          "question": "Do I have to know what I want to do?",
+          "answer": "No. Plenty of students arrive with no idea, and that's exactly what the first year is for. You'll explore careers through client projects, field trips and networking, then choose an apprenticeship for year two."
+        },
+        {
+          "question": "Will I get a job after graduation?",
+          "answer": "Most students start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Graduates work in roles like marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+        },
+        {
+          "question": "What if my career needs a degree?",
+          "answer": "Some paths, like nursing or engineering, require further school. Graduates who go that route start with work experience, a clear plan and the maturity to make the most of it."
+        }
+      ]
+    },
+    {
+      "_template": "steps",
+      "heading": "Getting started takes three steps",
+      "items": [
+        "Tour and interview (in person or virtual)",
+        "Fill out an application",
+        "Enroll for classes"
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "How admissions works",
+          "href": "/admissions-process",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

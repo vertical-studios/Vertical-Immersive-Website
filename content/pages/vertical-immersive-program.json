@@ -1,0 +1,173 @@
+{
+  "title": "The Program: Two Years of Real Work and Faith | Vertical Immersive",
+  "description": "How Vertical Immersive works: real client projects in year one, a 32-hour paid apprenticeship in year two, and an optional third year. Classes, schedule and outcomes.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Two years that work like a head start",
+      "body": "Go beyond a degree and get the experience employers want. The core program takes two years, with an optional third year of full-time paid apprenticeship.",
+      "eyebrow": "The program",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "See what it costs",
+          "href": "/tuition",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Year by year",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Climbers",
+          "body": "Immersive classes **Tuesday through Friday**, fall and spring semesters.\n\n* Real projects for real clients\n* Career exploration and networking\n* Prepare for and secure your apprenticeship\n* Room to work part time, up to 25 hours a week",
+          "eyebrow": "Year 1"
+        },
+        {
+          "title": "Scalers",
+          "body": "A **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000\n* Coaching and development continue",
+          "eyebrow": "Year 2"
+        },
+        {
+          "title": "Pathways",
+          "body": "Choose one of three pathways for a year of paid, real-world experience.\n\n* **Entrepreneur:** launch and grow a real company in our incubator\n* **Business:** apprentice at Vertical Studios or an outside business\n* **Ministry:** apprentice at a church or in a business-as-mission setting",
+          "eyebrow": "Optional year 3"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Real clients from your first semester",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
+      "imageAlt": "Vertical Immersive students collaborating on a client project",
+      "imageSide": "right",
+      "body": "Students run meetings, manage work, collaborate on teams that cross disciplines, and learn to pivot when something unexpected comes up. The projects are student led, with facilitators who tie it all back to leadership, storytelling, business development, marketing and visual communication.",
+      "buttons": [
+        {
+          "label": "Student life",
+          "href": "/student-life",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Four areas you'll grow in",
+      "tone": "light",
+      "items": [
+        {
+          "title": "Faith and life skills",
+          "body": "Know who you are and your role in God's Kingdom.\n\n* Know What You Believe\n* Discipleship Training\n* Financial Peace University\n* Life Applications: Community and Global\n* You Were Born for This"
+        },
+        {
+          "title": "Workforce skills",
+          "body": "The foundations every career needs.\n\n* Content Creation and Storytelling\n* Visual Communications\n* Fundamentals of Business and Marketing\n* Business Communications\n* A/V Media Production\n* Sales and Business Development\n* Tech Tools and UX Design"
+        },
+        {
+          "title": "Business application",
+          "body": "Put it to work on real projects.\n\n* Project Management\n* Business Exploration and Networking\n* Career Exploration\n* Vertical Studio Experience\n* AI Integration\n* Applied Business Ethics"
+        },
+        {
+          "title": "Leadership",
+          "body": "The soft skills employers can't find.\n\n* Self awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
+        }
+      ],
+      "body": "These are woven through every class and event, and reinforced with one-on-one coaching. Instructors are working professionals in the fields they teach."
+    },
+    {
+      "_template": "richText",
+      "heading": "What you leave with",
+      "body": "* **A resume of real, paid work.** Most students start working in their chosen field during year two, which often leads to a full-time job at graduation.\n* **A portfolio** of client projects to prove what you can do.\n* **A professional network** built through apprenticeships, field trips and events.\n* **A personalized five-year plan** for what comes next.\n* **Our Foundations Certificate** for completing the two-year program.\n\n**One honest note:** this is not a degree program. If your career path requires a degree (nursing or engineering, for example), you can still start here. Graduates who go on to further school do it with a clear plan and real maturity.",
+      "tone": "light",
+      "buttons": [
+        {
+          "label": "Career paths and outcomes",
+          "href": "/career-paths",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "verse",
+      "text": "Everything is intentional, integrated and wholistic. It's designed so each student will individually and collectively grow into their strengths, recognize their gifting from God and learn to step out of the boat of comfort and into a purpose filled life with God.",
+      "reference": "Brian Wheeler, Chief Vision Officer"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "What graduates say",
+      "items": [
+        {
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
+        },
+        {
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
+          "name": "Nolan"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Program questions",
+      "items": [
+        {
+          "question": "What does a typical week look like?",
+          "answer": "In year one, classes run Tuesday through Friday during the fall and spring semesters. That leaves room to work (up to 25 hours a week), volunteer, worship and rest. In year two, students work a 32-hour-a-week paid apprenticeship and come in for classes on Fridays."
+        },
+        {
+          "question": "Do I have to pick a major?",
+          "answer": "No major required. Students test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, and build a personalized five-year plan. Most start working in their chosen field during year two. See [career paths](/career-paths)."
+        },
+        {
+          "question": "Is it a degree?",
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+        },
+        {
+          "question": "How big are classes?",
+          "answer": "Classes are small, with an 11:1 student-to-facilitator ratio. Instructors are working professionals in the fields they teach, and students get one-on-one coaching along the way."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "All FAQs",
+          "href": "/faq",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "steps",
+      "heading": "Getting started takes three steps",
+      "items": [
+        "Tour and interview (in person or virtual)",
+        "Fill out an application",
+        "Enroll for classes"
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "How admissions works",
+          "href": "/admissions-process",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

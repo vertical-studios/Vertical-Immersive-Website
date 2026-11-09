@@ -1,5 +1,7 @@
 ---
 const { settings } = Astro.props;
+const here = Astro.url.pathname.replace(/\.html$/, "");
+const isCurrent = (href: string) => href !== "/" && (here === href || here.startsWith(href + "/"));
 const logo =
   "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w";
 ---
@@ -13,18 +15,22 @@ const logo =
     </button>
     <nav id="site-nav" aria-label="Main">
       <ul class="menu">
-        {settings.nav.map((group: any) => (
-          <li class="group">
-            <button class="group-btn" aria-expanded="false">{group.label}</button>
-            <ul class="drop">
-              {group.links.map((l: any) => (
-                <li><a href={l.href}>{l.label}</a></li>
-              ))}
-            </ul>
-          </li>
-        ))}
+        {settings.nav.map((group: any) =>
+          group.links && group.links.length > 0 ? (
+            <li class="group">
+              <button class="group-btn" aria-expanded="false">{group.label}</button>
+              <ul class="drop">
+                {group.links.map((l: any) => (
+                  <li><a href={l.href} aria-current={isCurrent(l.href) ? "page" : undefined}>{l.label}</a></li>
+                ))}
+              </ul>
+            </li>
+          ) : (
+            <li><a class="top-link" href={group.href} aria-current={isCurrent(group.href) ? "page" : undefined}>{group.label}</a></li>
+          )
+        )}
       </ul>
-      <a class="btn btn-primary nav-cta" href="/call">Book an Info Call</a>
+      <a class="btn btn-primary nav-cta" href={settings.navCta?.href || "/tour"}>{settings.navCta?.label || "Schedule a Tour"}</a>
     </nav>
   </div>
 </header>
@@ -62,12 +68,14 @@ const logo =
   nav { display: flex; align-items: center; gap: 20px; }
   .menu { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; }
   .group { position: relative; }
-  .group-btn {
-    background: none; border: 0; color: inherit; cursor: pointer;
-    font: 500 0.78rem/1 var(--font-body); letter-spacing: 0.07em; text-transform: uppercase;
-    padding: 12px 8px; white-space: nowrap;
+  .group-btn, .top-link {
+    background: none; border: 0; color: inherit; cursor: pointer; text-decoration: none;
+    font: 500 0.95rem/1 var(--font-body);
+    padding: 12px 10px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px;
   }
-  .group-btn:hover, .group-btn[aria-expanded="true"] { color: var(--yellow); }
+  .group-btn::after { content: ""; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); opacity: 0.7; }
+  .group-btn:hover, .group-btn[aria-expanded="true"], .top-link:hover, .top-link[aria-current="page"] { color: var(--yellow); }
+  .drop a[aria-current="page"] { color: var(--yellow); }
   .drop {
     list-style: none; margin: 0; padding: 10px 0;
     position: absolute; top: 100%; left: 0; min-width: 250px;
@@ -76,7 +84,7 @@ const logo =
     display: none;
   }
   .group-btn[aria-expanded="true"] + .drop { display: block; }
-  @media (hover: hover) and (min-width: 1281px) {
+  @media (hover: hover) and (min-width: 1061px) {
     .group:hover .drop { display: block; }
   }
   .drop a { display: block; padding: 9px 20px; text-decoration: none; font-size: 0.95rem; }
@@ -90,7 +98,7 @@ const logo =
   .burger::after { position: absolute; top: 8px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
-  @media (max-width: 1280px) {
+  @media (max-width: 1060px) {
     .menu-toggle { display: block; }
     nav {
       position: fixed; inset: 75px 0 0 0; background: var(--ink);
@@ -100,7 +108,7 @@ const logo =
     }
     nav.open { transform: none; }
     .menu { flex-direction: column; }
-    .group-btn { width: 100%; text-align: left; font-size: 1rem; padding: 16px 0; border-bottom: 1px solid #2a2a2a; }
+    .group-btn, .top-link { width: 100%; text-align: left; font-size: 1.05rem; padding: 16px 0; border-bottom: 1px solid #2a2a2a; justify-content: space-between; }
     .drop { position: static; box-shadow: none; border: 0; background: transparent; padding: 4px 0 12px 12px; }
     .nav-cta { margin-top: 24px; justify-content: center; }
   }

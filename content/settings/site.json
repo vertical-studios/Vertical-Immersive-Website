@@ -5,81 +5,171 @@
   "newsletterUrl": "https://api.leadconnectorhq.com/widget/form/v8XGWLWlQ08sNrgX4sIn",
   "nav": [
     {
+      "label": "Program",
+      "links": [
+        {
+          "label": "How it works",
+          "href": "/vertical-immersive-program"
+        },
+        {
+          "label": "Career paths",
+          "href": "/career-paths"
+        },
+        {
+          "label": "Student life",
+          "href": "/student-life"
+        },
+        {
+          "label": "Faith and values",
+          "href": "/values"
+        },
+        {
+          "label": "Housing",
+          "href": "/housing"
+        }
+      ]
+    },
+    {
+      "label": "Cost",
+      "href": "/tuition",
+      "links": []
+    },
+    {
+      "label": "Admissions",
+      "links": [
+        {
+          "label": "How to apply",
+          "href": "/admissions-process"
+        },
+        {
+          "label": "Schedule a tour",
+          "href": "/tour"
+        },
+        {
+          "label": "Visit Day",
+          "href": "/visitday"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call"
+        }
+      ]
+    },
+    {
+      "label": "Parents",
+      "href": "/parents",
+      "links": []
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq",
+      "links": []
+    },
+    {
+      "label": "Blog",
+      "href": "/blog",
+      "links": []
+    },
+    {
       "label": "About",
       "links": [
-        { "label": "Vertical Values", "href": "/values" },
-        { "label": "Liberal Arts, STEM, or BEACON?", "href": "/beacon" },
-        { "label": "Career Paths", "href": "/career-paths" },
-        { "label": "Staff & Facilitators", "href": "/staff" },
-        { "label": "Admissions Process", "href": "/admissions-process" },
-        { "label": "Tuition", "href": "/tuition" },
-        { "label": "Housing", "href": "/housing" },
-        { "label": "Join Our Team", "href": "/join-our-team" }
-      ]
-    },
-    {
-      "label": "Programs",
-      "links": [
-        { "label": "What is BEACON Education?", "href": "/beacon" },
-        { "label": "Vertical Immersive Program", "href": "/vertical-immersive-program" },
-        { "label": "Makers Market", "href": "/makers-market" },
-        { "label": "High School Classes", "href": "/high-school" }
-      ]
-    },
-    {
-      "label": "Student Experience",
-      "links": [
-        { "label": "Student Life", "href": "/student-life" },
-        { "label": "Student Work", "href": "/student-work" },
-        { "label": "Career Paths", "href": "/career-paths" },
-        { "label": "Student Housing", "href": "/housing" }
-      ]
-    },
-    {
-      "label": "For Employers",
-      "links": [
-        { "label": "Hire a Student", "href": "/employers" },
-        { "label": "Build Your Talent Pipeline", "href": "/pipeline" }
-      ]
-    },
-    {
-      "label": "Resources",
-      "links": [
-        { "label": "Blog", "href": "/news-highlights" },
-        { "label": "Resources for Parents", "href": "/parents" },
-        { "label": "Resources for Students", "href": "/students" },
-        { "label": "For Homeschool Families", "href": "/homeschool" }
-      ]
-    },
-    {
-      "label": "Support Us",
-      "links": [
-        { "label": "Donate", "href": "/donate" },
-        { "label": "Be a Champion", "href": "/champions" },
-        { "label": "Mission Trip", "href": "/mission" }
-      ]
-    },
-    {
-      "label": "Events",
-      "links": [
-        { "label": "Visit Day", "href": "/visitday" },
-        { "label": "Upcoming Events", "href": "/events" }
-      ]
-    },
-    {
-      "label": "Contact",
-      "links": [
-        { "label": "Request Information", "href": "/contact-us" },
-        { "label": "Admissions Process", "href": "/admissions-process" },
-        { "label": "Schedule a Tour", "href": "/tour" },
-        { "label": "Book An Info Call", "href": "/call" }
+        {
+          "label": "Our team",
+          "href": "/staff"
+        },
+        {
+          "label": "Lydia's story",
+          "href": "/lydias-story"
+        },
+        {
+          "label": "For employers",
+          "href": "/employers"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact-us"
+        }
       ]
     }
   ],
   "social": [
-    { "label": "Facebook", "href": "https://www.facebook.com/verticalimmersive" },
-    { "label": "YouTube", "href": "https://www.youtube.com/@verticalimmersive" },
-    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/vertical-immersive" },
-    { "label": "Instagram", "href": "https://www.instagram.com/verticalimmersive/" }
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/verticalimmersive"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/@verticalimmersive"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/vertical-immersive"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/verticalimmersive/"
+    }
+  ],
+  "navCta": {
+    "label": "Schedule a Tour",
+    "href": "/tour"
+  },
+  "footerLinks": [
+    {
+      "label": "How it works",
+      "href": "/vertical-immersive-program"
+    },
+    {
+      "label": "Tuition and cost",
+      "href": "/tuition"
+    },
+    {
+      "label": "How to apply",
+      "href": "/admissions-process"
+    },
+    {
+      "label": "For parents",
+      "href": "/parents"
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq"
+    },
+    {
+      "label": "Career paths",
+      "href": "/career-paths"
+    },
+    {
+      "label": "Student life",
+      "href": "/student-life"
+    },
+    {
+      "label": "Housing",
+      "href": "/housing"
+    },
+    {
+      "label": "Faith and values",
+      "href": "/values"
+    },
+    {
+      "label": "Our team",
+      "href": "/staff"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    },
+    {
+      "label": "For employers",
+      "href": "/employers"
+    },
+    {
+      "label": "Visit Day",
+      "href": "/visitday"
+    },
+    {
+      "label": "Contact us",
+      "href": "/contact-us"
+    }
   ]
 }

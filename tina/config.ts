@@ -207,6 +207,81 @@ const verse: Template = {
   ],
 };
 
+const faq: Template = {
+  name: "faq",
+  label: "FAQ (questions and answers)",
+  ui: { defaultItem: { heading: "Frequently asked questions", items: [] } },
+  fields: [
+    { type: "string", name: "heading", label: "Heading" },
+    { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
+    {
+      type: "object",
+      name: "items",
+      label: "Questions",
+      list: true,
+      ui: { itemProps: (i: any) => ({ label: i?.question || "Question" }) },
+      fields: [
+        { type: "string", name: "question", label: "Question", required: true },
+        {
+          type: "string",
+          name: "answer",
+          label: "Answer (markdown allowed, e.g. [link text](/tuition))",
+          ui: { component: "textarea" },
+          required: true,
+        },
+      ],
+    },
+    {
+      type: "string",
+      name: "anchor",
+      label: "Jump link name (optional)",
+      description: "e.g. cost. Then a link to /faq#cost scrolls straight here.",
+    },
+    button,
+  ],
+};
+
+const cards: Template = {
+  name: "cards",
+  label: "Cards (2 to 4 side by side)",
+  fields: [
+    { type: "string", name: "heading", label: "Heading" },
+    { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
+    {
+      type: "object",
+      name: "items",
+      label: "Cards",
+      list: true,
+      ui: { itemProps: (i: any) => ({ label: i?.title || "Card" }) },
+      fields: [
+        { type: "string", name: "eyebrow", label: "Small label above title" },
+        { type: "string", name: "title", label: "Title", required: true },
+        { type: "string", name: "body", label: "Text (markdown allowed)", ui: { component: "textarea" } },
+        { type: "string", name: "linkLabel", label: "Link label" },
+        { type: "string", name: "linkHref", label: "Link (e.g. /tuition)" },
+      ],
+    },
+    { type: "string", name: "tone", label: "Background", options: ["light", "sand", "dark", "yellow"] },
+    { type: "string", name: "anchor", label: "Jump link name (optional)" },
+    button,
+  ],
+};
+
+const postList: Template = {
+  name: "postList",
+  label: "Latest blog posts",
+  fields: [
+    { type: "string", name: "heading", label: "Heading" },
+    {
+      type: "string",
+      name: "category",
+      label: "Only show this category (optional)",
+      options: ["For Students", "For Parents", "Faith & Calling", "Careers & Money"],
+    },
+    { type: "number", name: "limit", label: "How many (default 3)" },
+  ],
+};
+
 const blockTemplates = [
   hero,
   comparison,
@@ -219,6 +294,9 @@ const blockTemplates = [
   ctaBanner,
   embed,
   verse,
+  faq,
+  cards,
+  postList,
 ];
 
 export default defineConfig({
@@ -261,6 +339,49 @@ export default defineConfig({
         ],
       },
       {
+        name: "post",
+        label: "Blog posts",
+        path: "content/posts",
+        format: "md",
+        ui: { router: ({ document }) => `/blog/${document._sys.filename}` },
+        defaultItem: () => ({ date: new Date().toISOString(), author: "Vertical Immersive", draft: true }),
+        fields: [
+          { type: "string", name: "title", label: "Title (also the Google headline)", required: true, isTitle: true },
+          {
+            type: "string",
+            name: "description",
+            label: "Summary (Google snippet, ~155 characters)",
+            ui: { component: "textarea" },
+            required: true,
+          },
+          { type: "datetime", name: "date", label: "Publish date", required: true },
+          { type: "datetime", name: "updated", label: "Last updated (optional)" },
+          { type: "string", name: "author", label: "Author" },
+          {
+            type: "string",
+            name: "category",
+            label: "Category",
+            options: ["For Students", "For Parents", "Faith & Calling", "Careers & Money"],
+            required: true,
+          },
+          { type: "image", name: "image", label: "Cover image" },
+          { type: "string", name: "imageAlt", label: "Cover image description" },
+          { type: "boolean", name: "draft", label: "Draft (hidden from the site)" },
+          {
+            type: "object",
+            name: "faqs",
+            label: "FAQs at the end (show up in Google)",
+            list: true,
+            ui: { itemProps: (i: any) => ({ label: i?.question || "Question" }) },
+            fields: [
+              { type: "string", name: "question", label: "Question" },
+              { type: "string", name: "answer", label: "Answer", ui: { component: "textarea" } },
+            ],
+          },
+          { type: "rich-text", name: "body", label: "Article", isBody: true },
+        ],
+      },
+      {
         name: "settings",
         label: "Site settings",
         path: "content/settings",
@@ -280,9 +401,14 @@ export default defineConfig({
             fields: [
               { type: "string", name: "label", label: "Menu label" },
               {
+                type: "string",
+                name: "href",
+                label: "Link (only used when there are no dropdown links)",
+              },
+              {
                 type: "object",
                 name: "links",
-                label: "Dropdown links",
+                label: "Dropdown links (leave empty for a plain link)",
                 list: true,
                 ui: { itemProps: (i: any) => ({ label: i?.label }) },
                 fields: [
@@ -290,6 +416,26 @@ export default defineConfig({
                   { type: "string", name: "href", label: "Link" },
                 ],
               },
+            ],
+          },
+          {
+            type: "object",
+            name: "navCta",
+            label: "Menu button",
+            fields: [
+              { type: "string", name: "label", label: "Label" },
+              { type: "string", name: "href", label: "Link" },
+            ],
+          },
+          {
+            type: "object",
+            name: "footerLinks",
+            label: "Footer links",
+            list: true,
+            ui: { itemProps: (i: any) => ({ label: i?.label }) },
+            fields: [
+              { type: "string", name: "label", label: "Label" },
+              { type: "string", name: "href", label: "Link" },
             ],
           },
           {

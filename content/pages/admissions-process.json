@@ -1,0 +1,145 @@
+{
+  "title": "Admissions: How to Apply | Vertical Immersive",
+  "description": "Applying to Vertical Immersive takes three steps: tour and interview, apply, then enroll. Virtual interviews available. Here's exactly what to expect.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "How to apply",
+      "body": "Our admissions process is simple, and it's designed to help you figure out whether immersive learning is a place where you'll thrive.",
+      "eyebrow": "Admissions",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Three steps",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Tour and interview",
+          "body": "[Book a tour](/tour) or, if you can't visit, [contact us](/contact-us) for a virtual interview. You'll learn about the program, meet staff and ask your questions. The interview usually happens during your tour: we'll talk about your goals, your background and what your time here might look like.",
+          "eyebrow": "Step 1"
+        },
+        {
+          "title": "Fill out an application",
+          "body": "After your interview, complete the application. [Apply here](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u). Acceptance letters go out by email.",
+          "eyebrow": "Step 2"
+        },
+        {
+          "title": "Enroll for classes",
+          "body": "Once you're accepted, we'll send everything you need: how to enroll, when the semester starts, what to bring on day one and more.",
+          "eyebrow": "Step 3"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Who thrives here",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
+      "imageAlt": "Vertical Immersive students working together",
+      "imageSide": "right",
+      "body": "Immersive learning asks you to do hard things and step outside your comfort zone. The rewards: confidence, a clearer sense of purpose, your calling, and deep friendships with peers. This is built for young adults who:",
+      "bullets": [
+        "Want responsibility, not lectures",
+        "Are ready to take ownership of their future",
+        "Want a deeper connection with Christ",
+        "Care more about impact than checking boxes",
+        "Are willing to step into challenge and growth"
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Ways to get to know us",
+      "tone": "light",
+      "items": [
+        {
+          "title": "Campus tour",
+          "body": "45 minutes with our staff, usually Thursdays between 10am and 2pm.",
+          "linkLabel": "Book a tour",
+          "linkHref": "/tour"
+        },
+        {
+          "title": "Visit Day",
+          "body": "Spend a day with us. Next dates: December 2, 2026, February 24 and April 28, 2027.",
+          "linkLabel": "RSVP",
+          "linkHref": "/visitday"
+        },
+        {
+          "title": "15-minute call",
+          "body": "Not ready to visit? Get your questions answered by phone.",
+          "linkLabel": "Book a call",
+          "linkHref": "/call"
+        },
+        {
+          "title": "Virtual interview",
+          "body": "Live far away? We can do the interview online.",
+          "linkLabel": "Contact us",
+          "linkHref": "/contact-us"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Admissions questions",
+      "items": [
+        {
+          "question": "How do I apply?",
+          "answer": "Three steps: 1) tour and interview, in person or virtually, 2) fill out an application, and 3) enroll for classes. Your interview usually happens during your tour, and acceptance letters go out by email. Start by [booking a tour](/tour)."
+        },
+        {
+          "question": "Who is Vertical Immersive for?",
+          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Many of our students come from homeschool families, and plenty come from public and private schools too."
+        },
+        {
+          "question": "Can I interview virtually?",
+          "answer": "Yes. If you can't visit in person, [contact us](/contact-us) to schedule a virtual interview."
+        },
+        {
+          "question": "When does the semester start?",
+          "answer": "Dates for the next semester are shared during your tour and after acceptance. The fastest way to get current dates is a [15-minute call](/call)."
+        },
+        {
+          "question": "Can my parents come to the tour?",
+          "answer": "Absolutely. Parents are welcome on tours and calls, and we encourage it."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "All FAQs",
+          "href": "/faq",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Your first step is a tour",
+      "body": "Meet the staff, see the space and find out if this is your place.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

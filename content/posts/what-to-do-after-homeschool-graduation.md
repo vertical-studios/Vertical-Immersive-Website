@@ -1,0 +1,123 @@
+---
+title: "What to do after homeschool graduation: options and next steps"
+description: "Planning life after homeschool graduation? Compare college, dual credit, work and structured programs, plus the transcript steps to handle first."
+date: 2026-10-24
+author: "Vertical Immersive"
+category: "For Parents"
+image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e226d6d-5212-443b-aeb6-f53b118af104/Lydia-Emerson.jpg"
+imageAlt: "Portrait of Lydia, a Vertical Immersive graduate"
+faqs:
+  - question: "Can homeschool graduates go to college?"
+    answer: "Yes. Colleges admit homeschool graduates every year. Most want a clear transcript, course descriptions, test scores where required, and evidence of activities or work. Check each school's homeschool admissions page, since requirements vary."
+  - question: "Are homeschool graduates eligible for federal student aid?"
+    answer: "According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement. The school your student attends must also participate in federal aid programs, so ask each school directly."
+  - question: "What if my homeschooler isn't ready for college yet?"
+    answer: "That is common and nothing to worry about. A year of work, a structured program that includes mentoring and paid work, or a focused gap year can help a student build independence and clarity first. The key is having a plan, not drifting."
+  - question: "Do many homeschool families choose Vertical Immersive?"
+    answer: "Yes, many homeschool families are drawn to the small classes, discipleship focus, flexible schedules and personalized five-year plans. Vertical Immersive is a two-year, Christ-centered college alternative near Carmel, Indiana. It is not a degree program, so students who need a degree for their career plan for that as a later step."
+---
+
+After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and readiness, not on how they were schooled. Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
+
+Homeschool families tend to think carefully about what comes next. You have spent years shaping your student's education around who they are. It makes sense to bring that same intentionality to the step after graduation.
+
+## Start with the paperwork: transcripts and records
+
+Before you compare options, gather the documents almost every school, program or employer will ask for. Homeschool parents usually act as the school, so this falls to you.
+
+Put together:
+
+- **A high school transcript** listing courses, credits, grades and a GPA, signed and dated by you as the administrator
+- **Course descriptions** for each class, including texts and curriculum used
+- **A diploma** issued by your homeschool
+- **Test scores** (SAT, ACT, CLEP or others) if your student has them
+- **Records of outside courses**, such as co-op classes, online courses or dual credit
+- **An activities and work list** covering jobs, volunteering, ministry, sports and projects
+
+Check your state's homeschool laws for anything you need to keep on file. Keep digital and paper copies. You will be surprised how often someone asks for them.
+
+## Is college the right next step after homeschool?
+
+For many homeschoolers it is, particularly if they are aiming at a career that requires a degree, such as nursing, engineering, teaching or law. Colleges admit homeschool graduates all the time, and many have specific guidance for them.
+
+### How college admissions work for homeschoolers
+
+Most colleges look for the same things they want from any applicant, just presented differently:
+
+- A transcript and course descriptions that show rigor
+- Test scores, where the school requires or considers them
+- Letters of recommendation from someone other than a parent (a co-op teacher, employer, pastor or mentor)
+- Evidence of initiative, such as work, service or independent projects
+
+Visit each school's admissions website and look for a homeschool page. If there is not one, call the admissions office and ask what they want to see.
+
+### Federal aid for homeschool graduates
+
+Families often ask whether homeschooling affects financial aid. According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement for federal aid. Schools must participate in federal aid programs for that to apply, so confirm with each one.
+
+## What about dual credit and community college?
+
+Dual credit lets students earn college credit while still in high school, often through a local community college or an online program. Community college after graduation is another low-cost way to knock out general education courses.
+
+Both can save money and help a student test the waters of college-level work. The big caution: confirm in writing which credits will transfer to the four-year school your student may eventually attend. Credits only save money if they count.
+
+## Should my homeschooler work for a year first?
+
+Working full time for a year is a legitimate choice, not a failure to launch. It builds responsibility, a resume and savings. It also answers questions a classroom cannot, like "do I actually enjoy this kind of work?"
+
+To make a work year count:
+
+- Set a savings goal and a timeline
+- Pick work that connects to a possible career when you can
+- Find a mentor at work or church who will check in regularly
+- Decide in advance when you will revisit the plan
+
+The risk is drift. A year of work with no goal can turn into three. If you are weighing this option, our comparison of [a gap year vs. a college alternative](/blog/gap-year-vs-college-alternative) may help.
+
+## What are structured programs, and who are they for?
+
+Between college and a gap year sits a growing group of structured programs that combine classes, mentoring, community and real work. They tend to fit students who want more direction than a gap year offers, but are not ready to commit to a four-year degree or a major.
+
+Vertical Immersive is one of these programs, and many homeschool families choose it. It is a two-year, Christ-centered college alternative near Carmel, Indiana, and here is what homeschool parents tend to notice:
+
+- **Small classes and personal attention**, with an 11:1 student-to-facilitator ratio
+- **Discipleship woven through everything**, including classes like Know What You Believe and Discipleship Training
+- **Real client work from the first semester**, guided by instructors who are working professionals
+- **A 32-hour-per-week paid apprenticeship** in year two
+- **Flexible schedules** that leave time to worship, work and earn money, volunteer and rest
+- **Community** through retreats, mission trips, field trips and Student Fun Days
+
+Students do not choose a major. They test-drive careers in fields like business, ministry, technology, healthcare, education and the arts, then build a personalized five-year plan. Most start working in their chosen field during year two.
+
+The honest trade-off: Vertical Immersive is not a degree program. If your student's path requires a degree, they will still need one. Some graduates go on to further schooling, like nursing or engineering, and arrive with more maturity and a clearer reason for being there.
+
+### One homeschool graduate's story
+
+Lydia was homeschooled and came to Vertical Immersive without a clear plan. In her words:
+
+> "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive."
+
+Today she works as a Fractional COO. Her story is not a promise of a specific outcome, but it shows what can happen when a student who is unsure gets structure, real work and mentors who invest in them.
+
+## How do we choose between these options?
+
+Sit down with your graduate and work through a few questions together:
+
+1. **Does the career they are considering require a degree?** If yes, plan the most affordable route to it.
+2. **Do they know what they want to do?** If not, prioritize exploration before expensive commitments.
+3. **Are they ready to live and learn more independently?** Be honest, and remember readiness is about timing, not ability.
+4. **What will each option cost, and how will you pay for it?** Our guide on [how to graduate debt free](/blog/how-to-graduate-debt-free) covers practical strategies.
+5. **Where will they grow in faith and community?** For many Christian families, this matters as much as the career question.
+
+If your student is stuck on question two, our article on [what to do if you don't know what you want to do](/blog/what-to-do-if-you-dont-know-what-you-want-to-do) is a good next read.
+
+## A simple timeline for homeschool families
+
+- **Junior year:** Finalize the transcript format, take any tests, and start visiting schools and programs.
+- **Fall of senior year:** Narrow the list, request recommendations and begin applications.
+- **Spring of senior year:** Compare costs and offers, decide, and complete enrollment steps.
+- **Summer after graduation:** Work, save and prepare for the transition.
+
+## A low-pressure next step
+
+You do not have to decide everything at once. If a structured, faith-centered program sounds like it might fit your graduate, come see it in person. You can [register for a visit day](/visitday) or [schedule a tour](/tour) at a time that works for your family. Bring your questions. Homeschool parents usually have good ones.

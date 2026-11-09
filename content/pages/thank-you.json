@@ -6,11 +6,19 @@
     {
       "_template": "hero",
       "eyebrow": "You're all set",
-      "headline": "Thank You!",
+      "headline": "Thank you!",
       "body": "We got your info and someone from our team will be in touch soon. In the meantime, see what our students are building.",
       "buttons": [
-        { "label": "See Student Work", "href": "/student-work", "style": "primary" },
-        { "label": "Back to Home", "href": "/", "style": "secondary" }
+        {
+          "label": "See student work",
+          "href": "/career-paths",
+          "style": "primary"
+        },
+        {
+          "label": "Back to Home",
+          "href": "/",
+          "style": "secondary"
+        }
       ]
     }
   ]

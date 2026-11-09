@@ -1,0 +1,94 @@
+{
+  "title": "Faith and Values | Vertical Immersive",
+  "description": "Work is worship. See how Vertical Immersive puts Christian discipleship at the center of a two-year, hands-on education for young adults.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Work is worship",
+      "body": "Since 2013, our mission has been to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
+      "eyebrow": "Faith and values",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "You have a role to play right now",
+      "body": "God desires to use you now. Your age and current ability are strengths, not excuses. Students here learn to see their work as part of a larger mission, integrating faith with their careers so that work becomes an act of worship. If it isn't, something isn't right.",
+      "tone": "light"
+    },
+    {
+      "_template": "cards",
+      "heading": "The Vertical life",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Rooted",
+          "body": "Live purposefully, rooted in faith that honors the Lord."
+        },
+        {
+          "title": "Servant-hearted",
+          "body": "Have a servant's heart of generosity and excellence."
+        },
+        {
+          "title": "Growing",
+          "body": "Pursue creativity, innovation and growth."
+        },
+        {
+          "title": "Storytellers",
+          "body": "Be transformative storytellers who bring people to an abundant life in Christ."
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Discipleship at the center",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ad90bc21-7ebe-4a56-bda7-a4683c36a042/PXL_20250926_190618998.MP.jpg",
+      "imageAlt": "Vertical Immersive students together in community",
+      "imageSide": "left",
+      "body": "Christian discipleship is a process of interior change that touches every part of life. Every student completes discipleship training, builds fellowship with peers and strengthens their own spiritual life, learning how to live more like Christ and impact their families and communities.",
+      "bullets": [
+        "Character",
+        "Servant leadership",
+        "Emotional intelligence",
+        "Relational, not transactional",
+        "Independent motivation and time management"
+      ]
+    },
+    {
+      "_template": "verse",
+      "text": "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us.",
+      "reference": "Ephesians 3:20"
+    },
+    {
+      "_template": "postList",
+      "heading": "Faith and calling",
+      "limit": 3,
+      "category": "Faith & Calling"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Come and see",
+      "body": "Visit a class, meet students and see what faith at work looks like.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

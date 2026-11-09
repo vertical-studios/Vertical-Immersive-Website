@@ -1,0 +1,94 @@
+{
+  "title": "Student Housing in Indianapolis | Vertical Immersive",
+  "description": "Separate men's and women's student houses in Nora on Indy's north side, near the Monon Trail and less than 15 minutes from the Vertical Immersive campus.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Student housing, 15 minutes from campus",
+      "body": "Separate men's and women's houses in the Nora neighborhood on the north side of Indianapolis. Live with peers on the same path during a season of real growth.",
+      "eyebrow": "Housing",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ff15c4ec-45c1-473a-ac54-aa8cdc169332/1W3A7777.jpg",
+      "buttons": [
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "More than a place to sleep",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/a6881a26-85fe-4ae6-b542-33855454ce98/1W3A7773.jpg",
+      "imageAlt": "Inside a Vertical Immersive student house",
+      "imageSide": "right",
+      "body": "First- and second-year students share responsibility for caring for their house, so the people skills they learn in class get daily practice at home. Living together builds the kind of fellowship that lasts well past graduation.",
+      "bullets": [
+        "Separate men's and women's houses",
+        "Less than a 15-minute drive to campus",
+        "Shared responsibility for the house",
+        "Community with peers in the program"
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "What's nearby",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Churches",
+          "body": "Several churches within easy reach of the houses."
+        },
+        {
+          "title": "Groceries",
+          "body": "Kroger, Target and Whole Foods nearby."
+        },
+        {
+          "title": "The Monon Trail",
+          "body": "The popular walking and cycling path connecting Indianapolis to Carmel and Westfield."
+        },
+        {
+          "title": "Public library",
+          "body": "A quiet place to study or get out of the house."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Housing questions",
+      "items": [
+        {
+          "question": "Is housing required?",
+          "answer": "No. Students are encouraged to live in our houses, but it's optional. Local students often live at home."
+        },
+        {
+          "question": "How much does housing cost?",
+          "answer": "Housing is a separate cost from tuition. Ask for current rates on a [15-minute call](/call) or during your tour."
+        },
+        {
+          "question": "Do I need a car?",
+          "answer": "Our houses are less than a 15-minute drive from campus, and apprenticeships are with employers around the area, so most students plan on reliable transportation. Ask us about your situation on a call."
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Want to see the houses?",
+      "body": "Ask about housing on a call or during your tour.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

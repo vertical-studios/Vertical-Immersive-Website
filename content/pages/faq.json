@@ -1,0 +1,236 @@
+{
+  "title": "Frequently Asked Questions | Vertical Immersive",
+  "description": "Answers about Vertical Immersive: cost, schedule, paid apprenticeships, faith, housing, admissions and what graduates do next. Everything students and parents ask.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "FAQ",
+      "headline": "Frequently asked questions",
+      "body": "The questions students and parents ask us most. Don't see yours? Book a quick call and ask a real person.",
+      "buttons": [
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Jump to a topic",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "The program",
+          "body": "Schedule, majors, class size, degree.",
+          "linkLabel": "Go",
+          "linkHref": "#program"
+        },
+        {
+          "title": "Cost and earning",
+          "body": "Tuition, net cost, working, aid.",
+          "linkLabel": "Go",
+          "linkHref": "#cost"
+        },
+        {
+          "title": "Faith",
+          "body": "How central it is and what to expect.",
+          "linkLabel": "Go",
+          "linkHref": "#faith"
+        },
+        {
+          "title": "Admissions and visits",
+          "body": "Steps, tours, Visit Day, timing.",
+          "linkLabel": "Go",
+          "linkHref": "#admissions"
+        },
+        {
+          "title": "Housing and life",
+          "body": "Where students live and how.",
+          "linkLabel": "Go",
+          "linkHref": "#housing"
+        },
+        {
+          "title": "After graduation",
+          "body": "Jobs, further school, outcomes.",
+          "linkLabel": "Go",
+          "linkHref": "#after"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "The program",
+      "items": [
+        {
+          "question": "What is Vertical Immersive?",
+          "answer": "A two-year, Christ-centered program for young adults after high school. Year one is hands-on classes and real client projects. Year two is a paid apprenticeship of 32 hours a week, with classes on Fridays. An optional third year adds an advanced apprenticeship, our business incubator or our ministry program. See [how the program works](/vertical-immersive-program)."
+        },
+        {
+          "question": "Is Vertical Immersive a college degree?",
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+        },
+        {
+          "question": "Is it accredited?",
+          "answer": "Vertical Immersive is not a degree-granting college, so it does not work like an accredited university. If credit transfer or accreditation matters for your plans, ask us on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
+        },
+        {
+          "question": "What does a typical week look like?",
+          "answer": "In year one, classes run Tuesday through Friday during the fall and spring semesters. That leaves room to work (up to 25 hours a week), volunteer, worship and rest. In year two, students work a 32-hour-a-week paid apprenticeship and come in for classes on Fridays."
+        },
+        {
+          "question": "Do I have to pick a major?",
+          "answer": "No major required. Students test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, and build a personalized five-year plan. Most start working in their chosen field during year two. See [career paths](/career-paths)."
+        },
+        {
+          "question": "How big are classes, and who teaches them?",
+          "answer": "Classes are small, with an 11:1 student-to-facilitator ratio. Instructors are working professionals in the fields they teach, and students get one-on-one coaching along the way."
+        },
+        {
+          "question": "What happens in the optional third year?",
+          "answer": "Students can continue with an advanced paid apprenticeship, join our business incubator to launch and grow a real company, or take the ministry pathway with a year-long apprenticeship at a church or in a business-as-mission setting."
+        }
+      ],
+      "anchor": "program"
+    },
+    {
+      "_template": "faq",
+      "heading": "Cost and earning",
+      "items": [
+        {
+          "question": "How much does it cost?",
+          "answer": "Our monthly target tuition is $700, and the maximum two-year investment is $24,000 before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
+        },
+        {
+          "question": "Can students work and earn money?",
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+        },
+        {
+          "question": "Are there scholarships?",
+          "answer": "Needs-based scholarships, studio work and apprenticeships lower the net cost for every student. Ask about scholarships and payment details on a [15-minute call](/call); Kaitlyn Smith, our COO, answers finance questions for families."
+        },
+        {
+          "question": "What isn't included in tuition?",
+          "answer": "Books for some classes, a personal computer, housing, transportation and food. See the [cost breakdown](/tuition)."
+        }
+      ],
+      "anchor": "cost"
+    },
+    {
+      "_template": "faq",
+      "heading": "Faith",
+      "items": [
+        {
+          "question": "Is Vertical Immersive Christian?",
+          "answer": "Yes, and it's the foundation, not an add-on. Students take discipleship training and classes like Know What You Believe, grow in community with peers, and can join mission trips. We teach that work is worship, whatever your career."
+        },
+        {
+          "question": "Do I have to be a Christian to attend?",
+          "answer": "The program is built on Christian discipleship, and students should expect faith to be part of every class and conversation. If you're curious where you stand, come on a tour and ask us directly. That honest conversation is part of the interview."
+        },
+        {
+          "question": "What does \"work is worship\" mean?",
+          "answer": "It means your job is part of your calling, not separate from it. Students learn to see their professional work as part of a larger mission and to bring integrity, excellence and service into any career."
+        }
+      ],
+      "anchor": "faith"
+    },
+    {
+      "_template": "faq",
+      "heading": "Admissions and visits",
+      "items": [
+        {
+          "question": "How do I apply?",
+          "answer": "Three steps: 1) tour and interview, in person or virtually, 2) fill out an application, and 3) enroll for classes. Your interview usually happens during your tour, and acceptance letters go out by email. Start by [booking a tour](/tour)."
+        },
+        {
+          "question": "Who is the program for?",
+          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Many of our students come from homeschool families, and plenty come from public and private schools too."
+        },
+        {
+          "question": "How do tours work?",
+          "answer": "Tours are 45 minutes with one or more of our staff, generally Thursdays between 10am and 2pm, at our campus at 10330 N Meridian St, just off I-465 in Carmel. [Book a tour](/tour), or email explore@thevertical.life if none of the times work."
+        },
+        {
+          "question": "What is Visit Day?",
+          "answer": "Visit Day is a chance to experience a day at Vertical Immersive, meet students and staff and ask questions. Upcoming dates: December 2, 2026, February 24, 2027 and April 28, 2027. [Save your spot](/visitday)."
+        },
+        {
+          "question": "Can I interview virtually?",
+          "answer": "Yes. If you can't visit in person, [contact us](/contact-us) to schedule a virtual interview."
+        },
+        {
+          "question": "When does the next semester start?",
+          "answer": "Dates for the next semester are shared during your tour and after acceptance. The fastest way to get current dates is a [15-minute call](/call)."
+        }
+      ],
+      "anchor": "admissions"
+    },
+    {
+      "_template": "faq",
+      "heading": "Housing and life",
+      "items": [
+        {
+          "question": "Is there student housing?",
+          "answer": "Yes. We have separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
+        },
+        {
+          "question": "How much is housing?",
+          "answer": "Housing is a separate cost from tuition. Ask for current rates on a [15-minute call](/call) or during your tour."
+        },
+        {
+          "question": "Do I need a car?",
+          "answer": "Our houses are less than a 15-minute drive from campus, and apprenticeships are with employers around the area, so most students plan on reliable transportation. Ask us about your situation on a call."
+        },
+        {
+          "question": "What do students do outside class?",
+          "answer": "Field trips to local businesses and nonprofits, student committees (Events, Culture and MarComm), mission trips, retreats, Student Fun Days and networking events. See [student life](/student-life)."
+        }
+      ],
+      "anchor": "housing"
+    },
+    {
+      "_template": "faq",
+      "heading": "After graduation",
+      "items": [
+        {
+          "question": "Will I get a job?",
+          "answer": "Most students start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Graduates work in roles like marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+        },
+        {
+          "question": "Can I go to college afterward?",
+          "answer": "Yes. Some graduates go on to further school when their path requires it, like nursing or engineering, and they start it with work experience, a plan and real maturity."
+        },
+        {
+          "question": "What do I get when I finish?",
+          "answer": "Our Foundations Certificate for completing the two-year program, plus a resume of paid work, a portfolio of client projects, a professional network and a personalized five-year plan."
+        }
+      ],
+      "anchor": "after"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Still have questions?",
+      "body": "That's what we're here for. Talk to a real person in 15 minutes.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact-us",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

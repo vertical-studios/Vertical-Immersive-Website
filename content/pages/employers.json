@@ -1,0 +1,96 @@
+{
+  "title": "Hire a Student Apprentice | Vertical Immersive",
+  "description": "Bring on a trained, faith-driven apprentice from $300 a month. Direct Connect or Talent Pipeline: pick the path that fits your business.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Build your bench. Build the Kingdom.",
+      "body": "Equip your business with motivated young adults who are ready to work, and give them a life-changing look at faith and work integrated firsthand.",
+      "eyebrow": "For employers",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/292aa44f-7764-4411-bb06-ce642f1fde59/1W3A0457.jpg",
+      "buttons": [
+        {
+          "label": "Contact us",
+          "href": "/contact-us",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Choose the path that fits your season",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Direct Connect",
+          "body": "Simple, one-off hiring. A student found your business, or you have one opportunity right now.\n\n* **$300 a month** for the apprenticeship\n* Funds the training, coaching and support behind your apprentice\n* Best for one hire, or the occasional hire",
+          "eyebrow": "Option 1",
+          "linkLabel": "Get started",
+          "linkHref": "/contact-us"
+        },
+        {
+          "title": "Talent Pipeline",
+          "body": "A repeatable recruiting engine for leaders who need entry-level hires regularly.\n\n* Role profiles using Working Genius and CliftonStrengths\n* An always-on pool of prepared students\n* A clear path from apprentice to post-graduation hire\n* Levels at **$300, $600, $1,200 or $2,500 a month**",
+          "eyebrow": "Option 2",
+          "linkLabel": "Ask about sponsorship",
+          "linkHref": "/contact-us"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "What we form, so you don't have to",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/be76f4b1-0b6f-4099-95d9-33ce59f54404/PXL_20251107_165728087.jpg",
+      "imageAlt": "A Vertical Immersive apprentice at work",
+      "imageSide": "right",
+      "body": "You teach the role-specific skills. We handle the formation that's hardest to teach.",
+      "bullets": [
+        "Workforce readiness: communication, accountability, follow-through",
+        "Business application: real projects, deadlines and delivery",
+        "Leadership: self-awareness, collaboration, perseverance",
+        "Faith and life skills: integrity at work, because work is worship"
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Employer questions",
+      "items": [
+        {
+          "question": "How long is an apprenticeship?",
+          "answer": "Typically up to a year, with coaching and support from our team throughout, and a potential transition to full time after graduation."
+        },
+        {
+          "question": "What fields do apprentices work in?",
+          "answer": "Business-aligned roles (marketing, operations, entrepreneurship support) and ministry settings. We tailor the profile to your needs."
+        },
+        {
+          "question": "Do I train technical skills?",
+          "answer": "Yes. You teach the role-specific tasks. We handle professional formation, leadership and a faith-integrated mindset so your training sticks."
+        },
+        {
+          "question": "Is there a placement fee if we hire after graduation?",
+          "answer": "Yes, similar to staffing norms. It's waived for Business Sponsors for the number of hires included at your Pipeline level."
+        }
+      ]
+    },
+    {
+      "_template": "verse",
+      "text": "Whatever you do, work at it with all your heart, as working for the Lord, not for human masters.",
+      "reference": "Colossians 3:23"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Ready to talk?",
+      "body": "Tell us what you need and we'll recommend the right fit.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Contact us",
+          "href": "/contact-us",
+          "style": "primary"
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Request Information",
+      "headline": "Request information",
       "body": "Use this form to request information, ask about a virtual admissions interview, or request a tour time outside our regular schedule.",
       "buttons": [
         {

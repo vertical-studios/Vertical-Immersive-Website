@@ -1,13 +1,13 @@
 {
   "title": "Vertical Immersive | Christ-Centered College Alternative in Carmel, IN",
-  "description": "A two-year, Christ-centered college alternative near Carmel, IN. Do real work for real businesses, earn while you learn, and graduate debt free.",
+  "description": "A two-year, Christ-centered college alternative near Carmel, IN. Do paid, real-world work, test-drive careers and graduate debt free.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "Debt-free, Christ-centered higher education.",
-      "headline": "Prepare for Immeasurably More.",
-      "body": "God wants to do immeasurably more in and through you. With hands-on immersive learning that's built around you, you'll uncover your calling and step boldly into your future.",
+      "headline": "Real work. Real faith. No mountain of debt.",
+      "body": "Vertical Immersive is a two-year, Christ-centered college alternative near Carmel, Indiana. You'll do real work for real clients from your first semester, land a paid apprenticeship in year two, and figure out your calling before you bet four years on a major.",
+      "eyebrow": "Christ-centered college alternative · Carmel, Indiana",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
@@ -16,64 +16,116 @@
           "style": "primary"
         },
         {
-          "label": "Come to a Visit Day",
-          "href": "/visitday",
+          "label": "See what it costs",
+          "href": "/tuition",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "stats",
+      "items": [
+        {
+          "value": "2 years",
+          "label": "Core program, plus an optional paid third year"
+        },
+        {
+          "value": "32 hrs",
+          "label": "Paid apprenticeship per week in year two"
+        },
+        {
+          "value": "11:1",
+          "label": "Student to facilitator ratio"
+        },
+        {
+          "value": "99%",
+          "label": "Of students graduate debt free"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Start where you are",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "I'm a student",
+          "body": "Not sure what you want to do yet? Good. You'll test-drive real careers, build a resume that impresses employers and grow in your faith with people who get it.",
+          "eyebrow": "For students",
+          "linkLabel": "How the program works",
+          "linkHref": "/vertical-immersive-program"
+        },
+        {
+          "title": "I'm a parent",
+          "body": "You want your kid grounded, employable and not buried in debt. Here are straight answers on cost, faith, outcomes and what happens after graduation.",
+          "eyebrow": "For parents",
+          "linkLabel": "Answers for parents",
+          "linkHref": "/parents"
+        },
+        {
+          "title": "Just exploring",
+          "body": "Start with the questions families ask us most, from \"Is it a degree?\" to \"Where do students live?\"",
+          "eyebrow": "Quick answers",
+          "linkLabel": "Read the FAQ",
+          "linkHref": "/faq"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "How it works",
+      "tone": "light",
+      "items": [
+        {
+          "title": "Learn by doing",
+          "body": "Immersive classes **Tuesday through Friday**. You work on real client projects, explore careers through field trips and networking, and prepare for your apprenticeship. Plenty of students also work part time.",
+          "eyebrow": "Year 1 · Climbers"
+        },
+        {
+          "title": "Get paid to grow",
+          "body": "A **32-hour-a-week paid apprenticeship** in a field you choose, with classes on Fridays. Estimated take-home pay is $12,000 to $19,000.",
+          "eyebrow": "Year 2 · Scalers"
+        },
+        {
+          "title": "Launch",
+          "body": "An advanced paid apprenticeship, our business incubator or our ministry program, with coaching from our team the whole way.",
+          "eyebrow": "Optional year 3"
+        }
+      ],
+      "body": "Two years. One integrated program. Faith, workforce skills, business application and leadership are woven through every class.",
+      "buttons": [
+        {
+          "label": "Explore the program",
+          "href": "/vertical-immersive-program",
           "style": "secondary"
         }
       ]
     },
     {
       "_template": "comparison",
-      "heading": "Do real work for real businesses, starting your first semester.",
-      "leftTitle": "The Conventional Path",
+      "heading": "Two very different ways to spend your next few years",
+      "leftTitle": "The conventional path",
       "leftNote": "4+ years",
       "leftItems": [
-        "Focus on obtaining a degree",
-        "Pick a major",
+        "Pick a major before you know what you love",
         "Follow a pre-set plan",
+        "Sit in lectures",
         "Graduate with college debt",
-        "Try to find a job in your field"
+        "Then try to find a job in your field"
       ],
       "rightTitle": "Vertical Immersive",
       "rightNote": "2 years",
       "rightItems": [
-        "Focus on spiritual growth and discipleship",
-        "Figure out how you're wired and what you love doing",
-        "Learning path built around you",
-        "Paid apprenticeship opportunities doing real work",
-        "Graduate with real work experience and a professional network"
-      ]
-    },
-    {
-      "_template": "imageText",
-      "heading": "Built for young adults who...",
-      "bullets": [
-        "Want responsibility, not lectures.",
-        "Are ready to take ownership of their future.",
-        "Desire deeper connection with Christ.",
-        "Care more about impact than checking boxes.",
-        "Are willing to step into challenge and growth."
-      ],
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
-      "imageAlt": "Vertical Immersive students working together",
-      "imageSide": "right",
-      "buttons": [
-        {
-          "label": "Schedule a Tour",
-          "href": "/tour",
-          "style": "primary"
-        },
-        {
-          "label": "Apply Today",
-          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
-          "style": "secondary"
-        }
+        "Grow in your faith and discipleship",
+        "Figure out how you're wired and what you love",
+        "A learning path built around you",
+        "Paid, real-world work experience",
+        "Graduate with a resume, a portfolio and a network"
       ]
     },
     {
       "_template": "people",
-      "heading": "Uncover Your Calling",
-      "body": "When we re-order our lives around God and what He wants to accomplish through us, things start to fall into place. Our students are test-driving career paths in business, ministry, the arts, technology, healthcare, education, and entrepreneurship. Whether you have no idea what you want to do or already have a path in mind, you'll build a plan to move forward and the workforce skills you'll need in any career.",
+      "heading": "Test-drive careers before you commit",
       "items": [
         {
           "name": "Chaya",
@@ -87,7 +139,7 @@
         },
         {
           "name": "Sophia",
-          "caption": "Business and Marketing",
+          "caption": "Experiential Design",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6c9ae522-ae71-4916-8918-d5dc7a8bedec/sophia.png"
         },
         {
@@ -102,47 +154,89 @@
         },
         {
           "name": "Alea",
-          "caption": "Experiential Design",
+          "caption": "Digital Marketing",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d2b014db-83bd-4214-90f7-afd3eb97b216/alea.png"
         },
         {
           "name": "Carson",
-          "caption": "Digital Marketing",
+          "caption": "Marketing and Branding",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/acf16240-ffb8-4da7-a6be-f1c582067789/carson.png"
         },
         {
           "name": "Shiloh",
-          "caption": "Finance",
+          "caption": "Accounting and Finance",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c7fa2530-f984-43d1-9422-cdcf701a8d4a/shiloh.png"
         }
       ],
+      "body": "Students don't pick a major here. They explore business, ministry, the arts, technology, healthcare, education and entrepreneurship, then build a personalized five-year plan. Whether you have no idea what you want to do or already have a path in mind, you'll leave with the skills every career needs.",
       "buttons": [
         {
-          "label": "See More Student Paths",
+          "label": "See career paths and graduate outcomes",
           "href": "/career-paths",
           "style": "secondary"
         }
       ]
     },
     {
-      "_template": "ctaBanner",
-      "heading": "Real work, real success.",
-      "body": "Hear from one of our graduates and see how she built a career doing what she loves.",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/877ec4ec-be25-4d96-aa93-f12a224ded80/at%2Bpeak%2Bof%2Bthe%2Bmountain%2C%2Banother%2Bmountain%2Brange%2Bvisible%2Bin%2Bsoft%2Bfocus%2Bbackground.jpeg",
+      "_template": "testimonials",
+      "heading": "What graduates say",
+      "items": [
+        {
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
+        },
+        {
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
+          "name": "Nolan"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Faith is the foundation, not an elective",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
+      "imageAlt": "Students in a discipleship class at Vertical Immersive",
+      "imageSide": "left",
+      "body": "Every class, project and conversation is built on Christian discipleship. Students take discipleship training and classes like *Know What You Believe*, grow in real community with peers, and can join mission trips. We teach that work is worship, whether you end up in a church, a startup or a hospital.",
+      "bullets": [
+        "Discipleship training in year one",
+        "Financial Peace University",
+        "Mission trip opportunities",
+        "Mentors who model faith at work"
+      ],
       "buttons": [
         {
-          "label": "Read Lydia's Story",
-          "href": "/lydias-story",
+          "label": "Our faith and values",
+          "href": "/values",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "What it costs, in plain numbers",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
+      "imageAlt": "Chart comparing the average annual net cost of Vertical Immersive with state schools and Christian universities",
+      "imageSide": "right",
+      "body": "Monthly target tuition is **$700**. The most you'll invest over two years is **$24,000**, before apprenticeship earnings, tuition assistance or scholarships. Because students earn while they learn, the average net cost is **about $4,500 a year**.\n\nCompare that with the $80,000 to $120,000 or more that four years at a traditional college often costs.",
+      "buttons": [
+        {
+          "label": "See the full cost breakdown",
+          "href": "/tuition",
           "style": "primary"
         }
       ]
     },
     {
       "_template": "steps",
-      "heading": "Admissions Process",
+      "heading": "Getting started takes three steps",
       "items": [
-        "Request and fill out an application",
-        "Tour and interview",
+        "Tour and interview (in person or virtual)",
+        "Fill out an application",
         "Enroll for classes"
       ],
       "buttons": [
@@ -152,34 +246,49 @@
           "style": "primary"
         },
         {
-          "label": "Apply Today",
-          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
-          "style": "secondary"
-        },
-        {
-          "label": "College Visit Days",
-          "href": "/visitday",
+          "label": "How admissions works",
+          "href": "/admissions-process",
           "style": "secondary"
         }
       ]
     },
     {
-      "_template": "richText",
-      "heading": "Don't just get an education. Become a light.",
-      "tone": "dark",
-      "body": "**Liberal Arts or STEM?** The creative path or the technical one. But what if your calling is bigger than a box? What if your purpose is to shine a light so bright it illuminates the path for others?\n\n**Vertical Immersive is the world's first BEACON center.**\n\n* **B**usiness\n* **E**ntrepreneurship\n* **A**I fluency\n* **C**ommunications\n* **O**perations\n* **N**etworking",
-      "buttons": [
+      "_template": "faq",
+      "heading": "Questions families ask first",
+      "items": [
         {
-          "label": "BEACON vs STEM / Liberal Arts",
-          "href": "/beacon",
-          "style": "primary"
+          "question": "Is Vertical Immersive a college degree?",
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
         },
         {
-          "label": "Curriculum",
-          "href": "/vertical-immersive-program",
+          "question": "How much does it cost?",
+          "answer": "Our monthly target tuition is $700, and the maximum two-year investment is $24,000 before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
+        },
+        {
+          "question": "Can students work and earn money?",
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+        },
+        {
+          "question": "What does a typical week look like?",
+          "answer": "In year one, classes run Tuesday through Friday during the fall and spring semesters. That leaves room to work (up to 25 hours a week), volunteer, worship and rest. In year two, students work a 32-hour-a-week paid apprenticeship and come in for classes on Fridays."
+        },
+        {
+          "question": "Do students live on campus?",
+          "answer": "Yes. We have separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "See all FAQs",
+          "href": "/faq",
           "style": "secondary"
         }
       ]
+    },
+    {
+      "_template": "postList",
+      "heading": "Straight answers from our blog",
+      "limit": 3
     },
     {
       "_template": "verse",
@@ -188,8 +297,8 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Prepare for Immeasurably More",
-      "body": "Come see the space, meet the staff, and get your questions answered.",
+      "heading": "Come see it for yourself",
+      "body": "Tour the space, meet the team and ask anything. Tours take 45 minutes, usually on Thursdays.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
@@ -198,8 +307,8 @@
           "style": "primary"
         },
         {
-          "label": "Book an Info Call",
-          "href": "/call",
+          "label": "RSVP for Visit Day",
+          "href": "/visitday",
           "style": "secondary"
         }
       ]

@@ -1,0 +1,75 @@
+---
+import { getEntry } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import PostCard from "../../components/PostCard.astro";
+import { getPosts, postUrl } from "../../lib/posts";
+import { CATEGORIES } from "../../content.config";
+
+const settings = (await getEntry("settings", "site"))!.data as any;
+const posts = await getPosts();
+const used = CATEGORIES.filter((c) => posts.some((p) => p.data.category === c));
+const site = "https://verticalimmersive.life";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  name: "Vertical Immersive Blog",
+  url: `${site}/blog`,
+  publisher: { "@type": "EducationalOrganization", name: "Vertical Immersive", url: site },
+  blogPost: posts.map((p) => ({
+    "@type": "BlogPosting",
+    headline: p.data.title,
+    url: `${site}${postUrl(p)}`,
+    datePublished: p.data.date.toISOString(),
+  })),
+};
+---
+<Base
+  title="Blog: College Alternatives, Calling and Careers | Vertical Immersive"
+  description="Straight answers for students and parents weighing college, cost, calling and career, from the team at Vertical Immersive in Carmel, Indiana."
+  settings={settings}
+  schema={schema}
+>
+  <section class="intro on-dark">
+    <div class="wrap">
+      <p class="eyebrow">The Vertical Immersive blog</p>
+      <h1>Straight answers about life after high school</h1>
+      <p class="lede">For students figuring out what's next and the parents helping them. College, cost, calling and careers, without the brochure talk.</p>
+    </div>
+  </section>
+
+  <section class="section list">
+    <div class="wrap">
+      {used.length > 1 && (
+        <div class="filters" role="group" aria-label="Filter by topic">
+          <button class="chip" aria-pressed="true" data-filter="all">All</button>
+          {used.map((c) => <button class="chip" aria-pressed="false" data-filter={c}>{c}</button>)}
+        </div>
+      )}
+      <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+      {posts.length === 0 && <p>New articles are on the way.</p>}
+    </div>
+  </section>
+</Base>
+
+<script>
+  const chips = document.querySelectorAll<HTMLButtonElement>(".chip");
+  const cards = document.querySelectorAll<HTMLElement>(".grid > article");
+  chips.forEach((chip) =>
+    chip.addEventListener("click", () => {
+      const f = chip.dataset.filter;
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
+      cards.forEach((card) => (card.hidden = f !== "all" && card.dataset.category !== f));
+    })
+  );
+</script>
+
+<style>
+  .intro { background: var(--ink); color: var(--paper); padding-block: clamp(72px, 10vw, 128px) clamp(48px, 6vw, 72px); }
+  .intro h1 { font-size: clamp(3rem, 7vw, 5.5rem); max-width: 16ch; }
+  .lede { color: #e2e2e2; }
+  .list { background: var(--paper-2); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+  .chip { border: 2px solid var(--ink); background: transparent; border-radius: 999px; padding: 8px 18px; font: 600 0.92rem/1 var(--font-body); cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--yellow); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; }
+</style>

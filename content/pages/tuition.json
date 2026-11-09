@@ -1,74 +1,137 @@
 {
   "title": "Tuition and Net Cost | Vertical Immersive",
-  "description": "Average net cost is about $4,500 a year after paid apprenticeship income, versus $80,000+ for a four-year degree. See the full breakdown.",
+  "description": "$700 monthly target tuition, a $24,000 two-year max before earnings and aid, and an average net cost near $4,500 a year. See the full breakdown.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Investment in Your Future",
-      "body": "Average net cost of about $4,500 a year, with paid apprenticeships that can offset most or all of tuition.",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png"
-    },
-    {
-      "_template": "richText",
-      "heading": "How our program pays for itself",
-      "tone": "light",
-      "body": "### Year One: Foundation Building\n\n* Full-time immersive learning experience\n* Focus on spiritual development, business fundamentals, and professional development\n* Students prepare for and secure paid apprenticeships for Year Two\n* Opportunity to secure part-time work paying $5,000 to $11,000\n\n### Year Two: Paid Apprenticeship\n\n* 32 hours per week of paid work experience\n* Estimated take-home pay: $12,000 to $19,000\n* Earnings can offset most or all of tuition costs\n* Build professional experience and your resume while learning\n\n### Optional Year Three: Paid Apprenticeship\n\n* Continue with an advanced paid apprenticeship or join our business incubator\n* Estimated take-home pay: $12,000 to $19,000\n* Launch directly into career opportunities"
+      "headline": "What it costs, and what it pays",
+      "body": "Most programs only tell you what you'll spend. Here you also earn: part-time work in year one and a paid apprenticeship in year two can offset most or all of tuition.",
+      "eyebrow": "Tuition and cost",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
+      "buttons": [
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "secondary"
+        }
+      ]
     },
     {
       "_template": "stats",
       "items": [
-        {
-          "value": "$4,500",
-          "label": "Average net cost per year"
-        },
         {
           "value": "$700",
           "label": "Monthly target tuition"
         },
         {
           "value": "$24K",
-          "label": "Max 2-year investment, before earnings and aid"
+          "label": "Max two-year investment, before earnings and aid"
+        },
+        {
+          "value": "$4,500",
+          "label": "Average net cost per year"
         },
         {
           "value": "99%",
-          "label": "Students graduating debt free"
+          "label": "Of students graduate debt free"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "How the program pays for itself",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Foundation building",
+          "body": "* Full-time immersive learning\n* Spiritual development, business fundamentals and professional development\n* Prepare for and secure your year-two apprenticeship\n* **Part-time work can pay $5,000 to $11,000**",
+          "eyebrow": "Year 1"
+        },
+        {
+          "title": "Paid apprenticeship",
+          "body": "* 32 hours a week of paid work experience\n* **Estimated take-home pay: $12,000 to $19,000**\n* Earnings can offset most or all of tuition\n* Build your resume while you learn",
+          "eyebrow": "Year 2"
+        },
+        {
+          "title": "Advanced apprenticeship",
+          "body": "* An advanced paid apprenticeship or our business incubator\n* **Estimated take-home pay: $12,000 to $19,000**\n* Launch straight into career opportunities",
+          "eyebrow": "Optional year 3"
         }
       ]
     },
     {
       "_template": "imageText",
-      "heading": "Investment comparison",
-      "body": "Traditional four-year colleges often cost $80,000 to $120,000 or more. At Vertical Immersive, your max investment for two years, before apprenticeship earnings, tuition assistance, or scholarships, is $24,000.\n\nOur scheduling lets every student work up to 25 hours a week outside first-year programming to offset monthly tuition. All students also see a lower net cost through needs-based scholarships, studio work, and apprenticeships.\n\n_Additional expenses may include books for some classes, a personal computer, housing, transportation, and food. Separate men's and women's housing is available._",
+      "heading": "How it compares",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
-      "imageAlt": "Chart comparing average annual net cost: Vertical Immersive versus state schools, major Christian universities, and affordable Christian colleges",
+      "imageAlt": "Chart comparing the average annual net cost of Vertical Immersive with state schools, major Christian universities and affordable Christian colleges",
       "imageSide": "right",
-      "buttons": [
+      "body": "Four years at a traditional college often costs $80,000 to $120,000 or more. At Vertical Immersive, the most you'll invest over two years is $24,000, before apprenticeship earnings, tuition assistance or scholarships.\n\nThe $4,500 average is the typical yearly cost for a student completing our two-year Foundations Certificate, after income from studio work and apprenticeships. It does not include housing and meals."
+    },
+    {
+      "_template": "richText",
+      "heading": "What's not included",
+      "body": "Plan for these on top of tuition:\n\n* Books for some classes\n* A personal computer\n* Housing (see [student housing](/housing))\n* Transportation\n* Food\n\nNeeds-based scholarships, studio work and apprenticeships lower the net cost for every student.",
+      "tone": "light"
+    },
+    {
+      "_template": "faq",
+      "heading": "Cost questions",
+      "items": [
         {
-          "label": "Student Housing",
-          "href": "/housing",
-          "style": "secondary"
+          "question": "How much does Vertical Immersive cost?",
+          "answer": "Our monthly target tuition is $700, and the maximum two-year investment is $24,000 before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
         },
         {
-          "label": "Program Overview",
-          "href": "/vertical-immersive-program",
+          "question": "Can students work while in the program?",
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+        },
+        {
+          "question": "Are there scholarships or financial aid?",
+          "answer": "Needs-based scholarships, studio work and apprenticeships lower the net cost for every student. Ask about scholarships and payment details on a [15-minute call](/call); Kaitlyn Smith, our COO, answers finance questions for families."
+        },
+        {
+          "question": "Can I use federal student loans or FAFSA?",
+          "answer": "Vertical Immersive is not a degree-granting college, so don't assume federal aid works the way it does at a university. Ask us on a [15-minute call](/call) and we'll walk you through payment options and scholarships."
+        },
+        {
+          "question": "How much is housing?",
+          "answer": "Housing is a separate cost from tuition. Ask for current rates on a [15-minute call](/call) or during your tour."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "All FAQs",
+          "href": "/faq",
           "style": "secondary"
         }
       ]
     },
     {
+      "_template": "postList",
+      "heading": "Planning the money side",
+      "limit": 3,
+      "category": "Careers & Money"
+    },
+    {
       "_template": "ctaBanner",
-      "heading": "Schedule your visit",
+      "heading": "Talk numbers with a real person",
+      "body": "Kaitlyn Smith, our COO, answers finance questions for families. Book a quick call.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule Now",
-          "href": "/tour",
+          "label": "Book a 15-minute call",
+          "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Book an Info Call",
-          "href": "/call",
+          "label": "Schedule a Tour",
+          "href": "/tour",
           "style": "secondary"
         }
       ]

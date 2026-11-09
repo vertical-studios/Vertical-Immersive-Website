@@ -5,7 +5,7 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Got Questions?",
+      "headline": "Got questions? Let's talk.",
       "body": "Schedule a 15-minute call with our recruitment team to ask questions and talk about what your time at Vertical Immersive could be like."
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "_template": "testimonials",
-      "heading": "What our alumni are saying",
+      "heading": "What graduates say",
       "items": [
         {
           "name": "Nolan",
@@ -53,12 +53,6 @@
           "label": "Students graduating debt free"
         }
       ]
-    },
-    {
-      "_template": "richText",
-      "heading": "Vertically align your life with God and fully immerse into the life you want.",
-      "tone": "light",
-      "body": "At Vertical Immersive you'll be prepared to influence people around the world in business, ministry, and missions. Our hands-on approach prepares you for the real world in ways other educational settings simply can't. If you're yearning for something extraordinary, take a look at life through the lens of immersive learning."
     }
   ]
 }

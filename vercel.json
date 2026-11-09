@@ -3,20 +3,166 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/about-1", "destination": "/values", "permanent": true },
-    { "source": "/programs", "destination": "/vertical-immersive-program", "permanent": true },
-    { "source": "/student-experience", "destination": "/student-life", "permanent": true },
-    { "source": "/for-employers", "destination": "/employers", "permanent": true },
-    { "source": "/resources", "destination": "/news-highlights", "permanent": true },
-    { "source": "/support", "destination": "/donate", "permanent": true },
-    { "source": "/events-1", "destination": "/events", "permanent": true },
-    { "source": "/contact", "destination": "/contact-us", "permanent": true },
-    { "source": "/cart", "destination": "/", "permanent": true }
+    {
+      "source": "/beacon",
+      "destination": "/vertical-immersive-program",
+      "permanent": true
+    },
+    {
+      "source": "/about-1",
+      "destination": "/values",
+      "permanent": true
+    },
+    {
+      "source": "/programs",
+      "destination": "/vertical-immersive-program",
+      "permanent": true
+    },
+    {
+      "source": "/student-experience",
+      "destination": "/student-life",
+      "permanent": true
+    },
+    {
+      "source": "/for-employers",
+      "destination": "/employers",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/:slug*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/students",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/homeschool",
+      "destination": "/parents",
+      "permanent": true
+    },
+    {
+      "source": "/student-work",
+      "destination": "/career-paths",
+      "permanent": true
+    },
+    {
+      "source": "/pipeline",
+      "destination": "/employers",
+      "permanent": true
+    },
+    {
+      "source": "/student-stories-lp",
+      "destination": "/career-paths",
+      "permanent": true
+    },
+    {
+      "source": "/visit",
+      "destination": "/visitday",
+      "permanent": true
+    },
+    {
+      "source": "/visitday-1",
+      "destination": "/visitday",
+      "permanent": true
+    },
+    {
+      "source": "/events",
+      "destination": "/visitday",
+      "permanent": false
+    },
+    {
+      "source": "/events-1",
+      "destination": "/visitday",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact-us",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/your-journey-your-way",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/networking-for-beginners",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/level-up-your-conversation-skills",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/level-up-your-interview-game",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-use-ai-the-right-way",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/taming-networking-nerves",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/making-mistakes-matter",
+      "destination": "/parents",
+      "permanent": true
+    },
+    {
+      "source": "/personalization-and-purpose",
+      "destination": "/parents",
+      "permanent": true
+    },
+    {
+      "source": "/career-clarity-and-confidence",
+      "destination": "/parents",
+      "permanent": true
+    },
+    {
+      "source": "/why-employers-prefer-immersive-learners",
+      "destination": "/employers",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/_astro/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }

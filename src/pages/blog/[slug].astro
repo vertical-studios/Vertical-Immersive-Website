@@ -1,0 +1,149 @@
+---
+import { getEntry, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import PostCard from "../../components/PostCard.astro";
+import Faq from "../../components/blocks/Faq.astro";
+import { getPosts, postUrl, readingTime, formatDate, type Post } from "../../lib/posts";
+import { sized, srcset } from "../../lib/img";
+import { richText } from "../../lib/richtext";
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props as { post: Post };
+const d = post.data;
+const settings = (await getEntry("settings", "site"))!.data as any;
+const { Content } = await render(post);
+const all = await getPosts();
+const related = [
+  ...all.filter((p) => p.id !== post.id && p.data.category === d.category),
+  ...all.filter((p) => p.id !== post.id && p.data.category !== d.category),
+].slice(0, 3);
+
+const site = "https://verticalimmersive.life";
+const url = `${site}${postUrl(post)}`;
+const strip = (md: string) => richText(md).replace(/<[^>]+>/g, "").trim();
+const schema: Record<string, unknown>[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: d.title,
+    description: d.description,
+    datePublished: d.date.toISOString(),
+    dateModified: (d.updated || d.date).toISOString(),
+    author: { "@type": "Organization", name: d.author, url: site },
+    publisher: {
+      "@type": "EducationalOrganization",
+      name: "Vertical Immersive",
+      url: site,
+      logo: {
+        "@type": "ImageObject",
+        url: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w",
+      },
+    },
+    mainEntityOfPage: url,
+    ...(d.image ? { image: sized(d.image, 1500) } : {}),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: site },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${site}/blog` },
+      { "@type": "ListItem", position: 3, name: d.title, item: url },
+    ],
+  },
+];
+if (d.faqs?.length) {
+  schema.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: d.faqs.map((f) => ({
+      "@type": "Question",
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: strip(f.answer) },
+    })),
+  });
+}
+---
+<Base
+  title={`${d.title} | Vertical Immersive`}
+  description={d.description}
+  settings={settings}
+  schema={schema}
+  image={d.image ? sized(d.image, 1500) : undefined}
+  ogType="article"
+>
+  <article>
+    <header class="post-head on-dark">
+      <div class="wrap narrow">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog">Blog</a> <span aria-hidden="true">/</span> {d.category}</nav>
+        <h1>{d.title}</h1>
+        <p class="dek">{d.description}</p>
+        <p class="meta">
+          <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time> · {readingTime(post.body)} min read · {d.author}
+        </p>
+      </div>
+    </header>
+
+    {d.image && (
+      <figure class="cover wrap">
+        <img src={sized(d.image, 1500)} srcset={srcset(d.image)} sizes="(max-width: 1180px) 100vw, 1180px" alt={d.imageAlt || ""} width="1500" height="844" fetchpriority="high" />
+      </figure>
+    )}
+
+    <div class="wrap narrow section-sm">
+      <div class="article prose"><Content /></div>
+    </div>
+
+    {d.faqs?.length ? <Faq heading="Common questions" items={d.faqs} /> : null}
+
+    <aside class="next on-dark">
+      <div class="wrap narrow">
+        <h2>See it for yourself</h2>
+        <p class="lede">The fastest way to know if Vertical Immersive fits is to walk the space, meet the team and ask your questions in person.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="/tour">Schedule a Tour</a>
+          <a class="btn btn-secondary" href="/call">Book a 15-minute call</a>
+        </div>
+      </div>
+    </aside>
+  </article>
+
+  {related.length > 0 && (
+    <section class="section related">
+      <div class="wrap">
+        <h2>Keep reading</h2>
+        <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>
+
+<style>
+  .narrow { max-width: 760px; }
+  .post-head { background: var(--ink); color: var(--paper); padding-block: clamp(64px, 9vw, 112px) clamp(40px, 5vw, 64px); }
+  .post-head h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); }
+  .crumbs { font-size: 0.85rem; color: #bdbdbd; margin-bottom: 18px; }
+  .crumbs a { color: var(--yellow); text-decoration: none; font-weight: 700; }
+  .dek { font-size: 1.2rem; color: #e2e2e2; }
+  .meta { color: #a9a9a9; font-size: 0.9rem; margin: 0; }
+  .cover { margin: -24px auto 0; }
+  .cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
+  .section-sm { padding-block: clamp(40px, 6vw, 72px); }
+  .article { font-size: 1.12rem; line-height: 1.75; }
+  .article :global(h2) { font-size: clamp(2rem, 4vw, 2.7rem); margin-top: 1.6em; }
+  .article :global(h3) { font-size: 1.7rem; margin-top: 1.4em; }
+  .article :global(a) { color: var(--ink); text-decoration-color: var(--yellow-deep); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .article :global(blockquote) { margin: 1.6em 0; padding: 4px 0 4px 22px; border-left: 4px solid var(--yellow); font-size: 1.25rem; font-style: italic; }
+  .article :global(table) { width: 100%; border-collapse: collapse; margin: 1.5em 0; font-size: 0.98rem; display: block; overflow-x: auto; }
+  .article :global(th), .article :global(td) { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .article :global(th) { background: var(--paper-2); }
+  .article :global(li) { margin-bottom: 0.45em; }
+  .next { background: var(--ink); color: var(--paper); padding-block: clamp(56px, 8vw, 96px); }
+  .next .lede { color: #e2e2e2; }
+  .related { background: var(--paper-2); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin-top: 24px; }
+</style>

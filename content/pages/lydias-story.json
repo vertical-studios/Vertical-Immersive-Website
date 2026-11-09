@@ -1,0 +1,51 @@
+{
+  "title": "Lydia's Story: From Homeschool to Career | Vertical Immersive",
+  "description": "Lydia came from homeschooling in Cincinnati with no idea what she wanted to do. Three apprenticeships later, she found operations. Here's how.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "From homeschool to career success",
+      "body": "Lydia Emerson, Vertical Immersive class of 2019. \"I get to work remotely, and I get to be picky about who I work for.\"",
+      "eyebrow": "Student story",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/877ec4ec-be25-4d96-aa93-f12a224ded80/at%2Bpeak%2Bof%2Bthe%2Bmountain%2C%2Banother%2Bmountain%2Brange%2Bvisible%2Bin%2Bsoft%2Bfocus%2Bbackground.jpeg"
+    },
+    {
+      "_template": "imageText",
+      "heading": "\"I didn't know what I wanted to do whatsoever\"",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e226d6d-5212-443b-aeb6-f53b118af104/Lydia-Emmerson.jpg",
+      "imageAlt": "Lydia Emerson, Vertical Immersive graduate",
+      "imageSide": "right",
+      "body": "That was Lydia during her senior year. As a homeschooled student from Cincinnati, she felt the pressure to figure out her future, and fast. Traditional college would have asked her to commit to a major, and serious debt, before she knew what she loved. So she chose Vertical Immersive to \"explore different career paths\" and \"actually figure out what I want to do.\""
+    },
+    {
+      "_template": "richText",
+      "heading": "Finding her path",
+      "body": "Through multiple apprenticeships, Lydia found her calling in operations management.\n\n> \"In my third apprenticeship, I was working under the operations manager at Swan Software Solutions. I got to do a couple of her tasks, and that's when I really realized I really do like operations! And that's what I'm doing today.\"\n\nShe also learned to adapt fast. \"They dropped me into the deep end right away,\" she says of her first apprenticeship. \"You're given support and training, but you have to learn how to create results.\"\n\n### Finding her people\n\nThe relationships she built became the foundation of her career. Her advice: **\"Networking is all about compound interest. The sooner you can do it, the better it's gonna be for you over time.\"**\n\n### Where she is now\n\nLydia has worked as a fractional COO and director of digital sales, helping startups streamline operations and grow revenue. She also teaches Personal Branding at Vertical Immersive, helping current students \"learn how to sell themselves on a job and get a job that they want.\"",
+      "tone": "light"
+    },
+    {
+      "_template": "verse",
+      "text": "I'm really proud of my resume and how much I've worked at Vertical Immersive to gain the skill sets that really impress employers.",
+      "reference": "Lydia Emerson"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Could this be your story?",
+      "body": "Start with a tour. Bring your questions, and your parents.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "title": "For Parents: Straight Answers on Cost, Faith and Outcomes | Vertical Immersive",
+  "description": "Wondering if a college alternative is right for your student? Honest answers for parents on cost, faith, safety, outcomes and what comes after Vertical Immersive.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "For parents: the straight answers",
+      "body": "If your student is unsure about college, burned out, or simply ready for something different, this could be the step you've been praying for. Here's what parents ask us most.",
+      "eyebrow": "For parents",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
+      "buttons": [
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "What you probably want to know",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Is it legit?",
+          "body": "A two-year program running since 2013, taught by working professionals with an 11:1 student-to-facilitator ratio. It's not a degree, and we say so up front. Graduates earn our Foundations Certificate and, more importantly, a resume of paid, real-world work.",
+          "linkLabel": "How the program works",
+          "linkHref": "/vertical-immersive-program"
+        },
+        {
+          "title": "What does it cost?",
+          "body": "$700 monthly target tuition, a $24,000 two-year max before earnings and aid, and an average net cost of about $4,500 a year. 99% of students graduate debt free.",
+          "linkLabel": "Full cost breakdown",
+          "linkHref": "/tuition"
+        },
+        {
+          "title": "Will they get a job?",
+          "body": "Most students start working in their chosen field during year two, often leading to a full-time job at graduation. Graduates work in marketing, IT, operations, video production and more.",
+          "linkLabel": "Graduate outcomes",
+          "linkHref": "/career-paths"
+        },
+        {
+          "title": "How central is faith?",
+          "body": "Completely. Discipleship training, faith-based classes, mentors who model faith at work, and a community of peers who share it.",
+          "linkLabel": "Faith and values",
+          "linkHref": "/values"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Why homeschool families love it",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
+      "imageAlt": "Families visiting Vertical Immersive during a Visit Day",
+      "imageSide": "left",
+      "body": "Many of our students come from homeschool families, and it's easy to see why. Small classes, discipleship at the center, a flexible schedule, and a personalized five-year plan instead of a crowded lecture hall. Shelby Cadwell, our Ambassador of Homeschool, is often the first person families meet.",
+      "bullets": [
+        "Real-world application from the first semester",
+        "Character built through real ownership",
+        "Time to worship, work, volunteer and rest",
+        "Lower cost and no long-term debt"
+      ],
+      "buttons": [
+        {
+          "label": "Read Lydia's story (former homeschooler)",
+          "href": "/lydias-story",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions parents ask",
+      "items": [
+        {
+          "question": "Is Vertical Immersive a degree?",
+          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), many students go on to further school afterward with a clear plan and real maturity."
+        },
+        {
+          "question": "Is it accredited? Will credits transfer?",
+          "answer": "Vertical Immersive is not a degree-granting college, so it does not work like an accredited university. If credit transfer or accreditation matters for your plans, ask us on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
+        },
+        {
+          "question": "How much will this cost our family?",
+          "answer": "Our monthly target tuition is $700, and the maximum two-year investment is $24,000 before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
+        },
+        {
+          "question": "Can my student earn money while enrolled?",
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+        },
+        {
+          "question": "How Christian is it?",
+          "answer": "Yes, and it's the foundation, not an add-on. Students take discipleship training and classes like Know What You Believe, grow in community with peers, and can join mission trips. We teach that work is worship, whatever your career."
+        },
+        {
+          "question": "Where will my student live?",
+          "answer": "Yes. We have separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
+        },
+        {
+          "question": "What happens after graduation?",
+          "answer": "Most students start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Graduates work in roles like marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+        },
+        {
+          "question": "How involved can parents be?",
+          "answer": "Parents are welcome on tours and calls, and we expect you to have hard questions. Carinne Terry, our executive assistant, stays in touch with families through the application process and beyond. Start with our [page for parents](/parents)."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "All FAQs",
+          "href": "/faq",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "What graduates say",
+      "items": [
+        {
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
+        },
+        {
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
+          "name": "Nolan"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
+        }
+      ]
+    },
+    {
+      "_template": "postList",
+      "heading": "Reading for parents",
+      "limit": 3,
+      "category": "For Parents"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Talk it through with us",
+      "body": "A 15-minute call is the easiest first step. Bring your student, or come with your own questions first.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "RSVP for Visit Day",
+          "href": "/visitday",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

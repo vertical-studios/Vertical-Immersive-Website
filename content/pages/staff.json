@@ -1,0 +1,149 @@
+{
+  "title": "Our Team: Staff and Facilitators | Vertical Immersive",
+  "description": "Meet the leaders, mentors and working professionals who teach, coach and disciple Vertical Immersive students every week.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "The people who'll invest in you",
+      "body": "From your first contact to graduation and beyond, you'll be supported, challenged and empowered by a team with one goal: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
+      "eyebrow": "Our team",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "people",
+      "heading": "Staff",
+      "items": [
+        {
+          "name": "Brian Wheeler",
+          "caption": "Chief Vision Officer",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/13c9fa04-e53d-4d8d-8670-f28d2b8766f9/brian1.png"
+        },
+        {
+          "name": "Kaitlyn Smith",
+          "caption": "Chief Operations Officer",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/73f1d9c3-a77c-4740-9d48-7443ef9aa14a/kaitlyn1.png"
+        },
+        {
+          "name": "Susan Rozzi",
+          "caption": "Director of Leadership Development",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ec0cb11b-5173-4dc6-8989-9b0d15d5083d/susan1.png"
+        },
+        {
+          "name": "Tom Dillow",
+          "caption": "Director of Programming",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1037846a-f247-4b2a-9f26-baded169df86/tom1.png"
+        },
+        {
+          "name": "Carinne Terry",
+          "caption": "Executive Assistant",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/336112dd-373c-4039-b359-3e47cad1eccd/carinne1.png"
+        },
+        {
+          "name": "Shelby Cadwell",
+          "caption": "Ambassador of Homeschool",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/366e789f-b24f-4d38-8750-942f78a23515/shelby1.png"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Who you'll talk to",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Kaitlyn Smith",
+          "body": "Recruiting, finances, curriculum and schedules. Kaitlyn walks with students from before they join all the way to graduation.",
+          "eyebrow": "Questions about cost or fit"
+        },
+        {
+          "title": "Carinne Terry",
+          "body": "Keeps in touch with incoming students and parents during the application process, plans events and joins students on field trips.",
+          "eyebrow": "Families and logistics"
+        },
+        {
+          "title": "Shelby Cadwell",
+          "body": "You'll likely meet Shelby on your tour or at a college fair or homeschool event. She also runs our Homeschool Makers Market.",
+          "eyebrow": "Tours and homeschool families"
+        }
+      ]
+    },
+    {
+      "_template": "people",
+      "heading": "Class facilitators",
+      "items": [
+        {
+          "name": "Tom Dillow",
+          "caption": "Life Applications: Community",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c0f2f5f7-274f-4156-92a9-da3fdc73797d/tom.png"
+        },
+        {
+          "name": "Lydia Emerson",
+          "caption": "Personal Brand",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/5c3bff2a-00fe-4345-8bec-02b0eb69698c/lydia.png"
+        },
+        {
+          "name": "Adam Fox",
+          "caption": "Fundamentals of Business and Marketing",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/f2daa5e7-af0a-4fac-8941-4943ed9879da/fox.png"
+        },
+        {
+          "name": "Jen Fox",
+          "caption": "Visual Communications",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/9491e2de-8d56-4934-a162-f828262bfce4/jen.png"
+        },
+        {
+          "name": "David Lantz",
+          "caption": "The Great Reset",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d2c12e98-058d-4663-a560-083a26ced3b2/lantz.png"
+        },
+        {
+          "name": "David Osborne",
+          "caption": "Know What You Believe, Business Communications",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/22286c9f-efd7-4945-93c6-812406337804/osborne.png"
+        },
+        {
+          "name": "Susan Rozzi",
+          "caption": "Leadership Development",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ced46a8e-87c3-457d-94c1-8d08bbc0d431/susan.png"
+        },
+        {
+          "name": "Todd Scoggins",
+          "caption": "Content Creation, A/V Media Production",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/bc188617-b1ed-4720-b5fe-878451dc40c8/todd.png"
+        }
+      ],
+      "body": "Classes are taught by working professionals in their fields. Small classes make for real, energetic conversation."
+    },
+    {
+      "_template": "verse",
+      "text": "This is something God put on my heart, an act of obedience, to nurture and cultivate the next generation of servant leaders for His Kingdom.",
+      "reference": "Brian Wheeler, Chief Vision Officer"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Meet us in person",
+      "body": "Tours are led by our staff and take about 45 minutes.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}
