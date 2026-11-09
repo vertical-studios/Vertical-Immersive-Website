@@ -1,5 +1,5 @@
 ---
-import { postUrl, readingTime, formatDate, type Post } from "../lib/posts";
+import { postUrl, readingTime, type Post } from "../lib/posts";
 import { sized } from "../lib/img";
 const { post } = Astro.props as { post: Post };
 const d = post.data;
@@ -13,7 +13,6 @@ const d = post.data;
       <p class="meta"><span class="cat">{d.category}</span> · {readingTime(post.body)} min read</p>
       <h3>{d.title}</h3>
       <p class="desc">{d.description}</p>
-      <p class="date"><time datetime={d.date.toISOString()}>{formatDate(d.date)}</time></p>
     </div>
   </a>
 </article>
@@ -26,9 +25,8 @@ const d = post.data;
   .thumb img { width: 100%; height: 100%; object-fit: cover; }
   .ph { height: 100%; display: grid; place-items: center; color: var(--green); font: 600 4rem/1 var(--font-display); }
   .body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; }
-  .meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 10px; }
+  .meta { font-size: 0.85rem; color: var(--ink); margin-bottom: 10px; }
   .cat { color: var(--ink); font-weight: 700; background: var(--green); padding: 3px 8px; border-radius: 2px; }
   h3 { font-size: 1.7rem; margin-bottom: 10px; }
   .desc { color: var(--ink); font-size: 0.98rem; flex: 1; }
-  .date { font-size: 0.85rem; color: var(--muted); margin: 0; }
 </style>

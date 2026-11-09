@@ -41,7 +41,7 @@
     {
       "_template": "weekSchedule",
       "heading": "A week at Vertical Immersive",
-      "body": "Year one mixes life skills, time in the community and classes. Year two shifts to real work, with classes on Fridays.",
+      "body": "Year one mixes life skills, time in the community and classes. Year two shifts to real work, with classes on Fridays. Hover or tap any day to see what happens.",
       "rows": [
         {
           "label": "Year 1 · Climbers",
@@ -49,7 +49,12 @@
           "tue": "Life skills",
           "wed": "Field trips",
           "thu": "Life skills",
-          "fri": "Classes"
+          "fri": "Classes",
+          "monInfo": "No program on Mondays. Many first-year students use the time for a part-time job, serving and rest.",
+          "tueInfo": "Sessions with Brian Wheeler on habits and growth, Dave Ramsey's Financial Peace University, leadership development, Microsoft 365, ClickUp and basic AI tools.",
+          "wedInfo": "Visits to businesses, churches and nonprofits like Traders Point Church, Cabin Coffee and Hope Center, where you ask leaders direct questions. Some weeks, guest speakers come to us.",
+          "thuInfo": "More life skills, your committee (Marketing & Communications or Culture) and Rooted, a small group built around seven rhythms of discipleship.",
+          "friInfo": "Content creation, visual communications, business and marketing, Bible study methods and a design lab. Every semester ends with a capstone for your portfolio."
         },
         {
           "label": "Year 2 · Scalers",
@@ -57,10 +62,14 @@
           "tue": "Paid work",
           "wed": "Paid work",
           "thu": "Paid work",
-          "fri": "Classes"
+          "fri": "Classes",
+          "monInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "tueInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "wedInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "thuInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "friInfo": "Coaching for your apprenticeship and career, entrepreneurship, tech tools and UX, sales and business development, and a capstone each semester."
         }
       ],
-      "footnote": "Year 1 averages about 25 hours a week in class, on projects or on field trips, and most first-year students hold a part-time job on nights and weekends. Year 2 averages about 10 program hours a week, which leaves room for an apprenticeship. Students find their own apprenticeships with coaching from our team, and apprenticeship days vary by employer.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -71,28 +80,6 @@
           "label": "See what it costs",
           "href": "/tuition",
           "style": "secondary"
-        }
-      ]
-    },
-    {
-      "_template": "cards",
-      "tone": "light",
-      "heading": "Inside a first-year week",
-      "items": [
-        {
-          "eyebrow": "Tuesday and Thursday",
-          "title": "Life skills and discipleship",
-          "body": "These days produce the most visible growth.\n\n* Sessions with Brian Wheeler on habits, growth and Working Genius\n* Dave Ramsey's Financial Peace University\n* Leadership development and career goals\n* Microsoft 365, ClickUp and basic AI tools\n* Committees: Marketing & Communications or Culture\n* Rooted, a small group built around seven rhythms of discipleship"
-        },
-        {
-          "eyebrow": "Wednesday",
-          "title": "Out in the community",
-          "body": "You visit businesses, churches and nonprofits and ask leaders direct questions. Past visits include Traders Point Church, Cabin Coffee and Hope Center. On weeks without a visit, guest speakers come to us."
-        },
-        {
-          "eyebrow": "Friday",
-          "title": "Classes and capstones",
-          "body": "Hard skills, professional communication and a biblical worldview, taught through discussion and hands-on work. Every semester ends with a capstone project that goes in your portfolio."
         }
       ]
     },

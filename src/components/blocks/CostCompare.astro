@@ -1,6 +1,7 @@
 ---
 import Buttons from "../Buttons.astro";
-const { heading, body, items = [], footnote, buttons, tone = "dark" } = Astro.props;
+const { heading, body, items = [], buttons, tone = "dark" } = Astro.props;
+const uid = Math.random().toString(36).slice(2, 8);
 const max = Math.max(1, ...items.map((i: any) => Number(i.valueMax || i.value) || 0));
 const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) / 10);
 ---
@@ -10,11 +11,16 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
     {body && <p class="lede">{body}</p>}
     <ul class="bars">
       {items.map((it: any, i: number) => (
-        <li class:list={["row", { accent: it.accent }]} style={`--d:${i * 140}ms`}>
+        <li class:list={["row", { accent: it.accent, has: it.sublabel || it.note }]} style={`--d:${i * 140}ms`} tabindex={it.sublabel || it.note ? 0 : undefined} aria-describedby={it.sublabel || it.note ? `cc-${uid}-${i}` : undefined}>
           <div class="label">
             <strong>{it.label}</strong>
-            {it.sublabel && <span>{it.sublabel}</span>}
           </div>
+          {(it.sublabel || it.note) && (
+            <span class="tip" role="tooltip" id={`cc-${uid}-${i}`}>
+              {it.sublabel && <b>{it.sublabel}</b>}
+              {it.note}
+            </span>
+          )}
           <div class="track" aria-hidden="true">
             {it.valueMax && <span class="range" style={`width:${pct(it.valueMax)}%`} />}
             <span class="fill" style={`width:${pct(it.value)}%`} />
@@ -23,12 +29,21 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
         </li>
       ))}
     </ul>
-    {footnote && <p class="note">{footnote}</p>}
     <Buttons buttons={buttons} />
   </div>
 </section>
 
 <script>
+  // Tap a row on touch screens to open its popup; tap elsewhere to close.
+  document.querySelectorAll<HTMLElement>("[data-cost] .row.has").forEach((row) => {
+    row.addEventListener("click", (e) => {
+      const was = row.classList.contains("is-open");
+      document.querySelectorAll("[data-cost] .row.is-open").forEach((r) => r.classList.remove("is-open"));
+      if (!was) row.classList.add("is-open");
+      e.stopPropagation();
+    });
+  });
+  document.addEventListener("click", () => document.querySelectorAll("[data-cost] .row.is-open").forEach((r) => r.classList.remove("is-open")));
   // Bars grow and numbers count up the first time the chart scrolls into view.
   // Without JS, or with reduced motion, the finished chart simply shows.
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -65,7 +80,19 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
   .bars { list-style: none; margin: 44px 0 0; padding: 0; display: grid; gap: 26px; }
   .row { display: grid; grid-template-columns: minmax(180px, 250px) 1fr clamp(8.5rem, 15vw, 12rem); gap: 20px; align-items: center; }
   .label strong { display: block; font: 600 1.55rem/1.05 var(--font-display); text-transform: capitalize; }
-  .label span { display: block; font-size: 0.9rem; opacity: 0.8; margin-top: 4px; }
+  .row { position: relative; }
+  .row.has { cursor: help; }
+  .row.has .label strong::after { content: "+"; margin-left: 8px; color: var(--green); }
+  .light .row.has .label strong::after { color: var(--green-medium); }
+  .tip {
+    position: absolute; left: 0; bottom: calc(100% + 10px); z-index: 5; width: min(420px, 90vw); padding: 14px 16px;
+    background: var(--white); color: var(--black); border-top: 4px solid var(--green); border-radius: var(--radius);
+    font: 400 0.95rem/1.5 var(--font-body); opacity: 0; visibility: hidden; transform: translateY(6px);
+    transition: opacity 0.15s ease, transform 0.15s ease; pointer-events: none;
+  }
+  .light .tip { background: var(--black); color: var(--white); }
+  .tip b { display: block; margin-bottom: 4px; }
+  .row.has:hover .tip, .row.has:focus-visible .tip, .row.is-open .tip { opacity: 1; visibility: visible; transform: none; }
   .track { position: relative; height: 44px; }
   .fill, .range { position: absolute; left: 0; top: 0; bottom: 0; transform-origin: left center; }
   .fill { background: var(--white); }
@@ -75,7 +102,6 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
   .value { font: 600 clamp(1.7rem, 3vw, 2.5rem)/1 var(--font-display); font-variant-numeric: tabular-nums; text-align: right; text-wrap: balance; }
   .accent .value { color: var(--green); }
   .light .accent .value { color: var(--black); }
-  .note { margin-top: 28px; font-size: 0.9rem; opacity: 0.8; max-width: 70ch; }
 
   .armed .fill, .armed .range { transform: scaleX(0); }
   .armed.play .fill, .armed.play .range { transform: scaleX(1); transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d); }

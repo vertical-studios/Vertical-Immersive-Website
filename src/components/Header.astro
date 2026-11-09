@@ -85,7 +85,7 @@ const logo =
   .group { position: relative; }
   .group-btn, .top-link {
     background: none; border: 0; color: inherit; cursor: pointer; text-decoration: none;
-    font: 600 1.55rem/1 var(--font-display); letter-spacing: 0.01em;
+    font: 600 1.55rem/1 var(--font-display); letter-spacing: 0.01em; text-transform: capitalize;
     padding: 12px 8px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px;
   }
   .group-btn::after { content: ""; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); opacity: 0.7; }
@@ -101,7 +101,7 @@ const logo =
   @media (hover: hover) and (min-width: 1361px) {
     .group:hover .drop { display: block; }
   }
-  .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 400 1.45rem/1.15 var(--font-display); }
+  .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 400 1.45rem/1.15 var(--font-display); text-transform: capitalize; }
   .drop a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
   .nav-cta { padding: 0.85em 1.3em; font-size: 0.88rem; white-space: nowrap; }
   .bar-cta { display: none; }
