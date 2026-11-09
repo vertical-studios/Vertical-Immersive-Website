@@ -185,99 +185,123 @@
   "footerLinks": [
     {
       "label": "How it works",
-      "href": "/vertical-immersive-program"
-    },
-    {
-      "label": "Tuition and cost",
-      "href": "/tuition"
-    },
-    {
-      "label": "How to apply",
-      "href": "/admissions-process"
-    },
-    {
-      "label": "For parents",
-      "href": "/parents"
-    },
-    {
-      "label": "Homeschool families",
-      "href": "/homeschool"
-    },
-    {
-      "label": "FAQ",
-      "href": "/faq"
+      "href": "/vertical-immersive-program",
+      "section": "Program"
     },
     {
       "label": "Career paths",
-      "href": "/career-paths"
+      "href": "/career-paths",
+      "section": "Program"
     },
     {
       "label": "Student work",
-      "href": "/student-work"
+      "href": "/student-work",
+      "section": "Program"
     },
     {
       "label": "Student life",
-      "href": "/student-life"
-    },
-    {
-      "label": "Housing",
-      "href": "/housing"
+      "href": "/student-life",
+      "section": "Program"
     },
     {
       "label": "Faith and values",
-      "href": "/values"
+      "href": "/values",
+      "section": "Program"
     },
     {
-      "label": "Our team",
-      "href": "/staff"
+      "label": "Housing",
+      "href": "/housing",
+      "section": "Program"
     },
     {
-      "label": "Events",
-      "href": "/events"
+      "label": "Tuition and cost",
+      "href": "/tuition",
+      "section": "Cost and admissions"
+    },
+    {
+      "label": "How to apply",
+      "href": "/admissions-process",
+      "section": "Cost and admissions"
     },
     {
       "label": "Visit Day",
-      "href": "/visitday"
+      "href": "/visitday",
+      "section": "Cost and admissions"
+    },
+    {
+      "label": "Events",
+      "href": "/events",
+      "section": "Cost and admissions"
+    },
+    {
+      "label": "FAQ",
+      "href": "/faq",
+      "section": "Cost and admissions"
+    },
+    {
+      "label": "For parents",
+      "href": "/parents",
+      "section": "Families"
+    },
+    {
+      "label": "Homeschool families",
+      "href": "/homeschool",
+      "section": "Families"
     },
     {
       "label": "High school classes",
-      "href": "/high-school"
+      "href": "/high-school",
+      "section": "Families"
     },
     {
       "label": "Makers Market",
-      "href": "/makers-market"
+      "href": "/makers-market",
+      "section": "Families"
     },
     {
       "label": "Blog",
-      "href": "/blog"
-    },
-    {
-      "label": "For employers",
-      "href": "/employers"
-    },
-    {
-      "label": "Talent Pipeline",
-      "href": "/pipeline"
+      "href": "/blog",
+      "section": "Families"
     },
     {
       "label": "Donate",
-      "href": "/donate"
+      "href": "/donate",
+      "section": "Give"
     },
     {
       "label": "Become a Champion",
-      "href": "/champions"
+      "href": "/champions",
+      "section": "Give"
     },
     {
       "label": "Mission trip",
-      "href": "/mission"
+      "href": "/mission",
+      "section": "Give"
+    },
+    {
+      "label": "Our team",
+      "href": "/staff",
+      "section": "About"
     },
     {
       "label": "Join our team",
-      "href": "/join-our-team"
+      "href": "/join-our-team",
+      "section": "About"
+    },
+    {
+      "label": "For employers",
+      "href": "/employers",
+      "section": "About"
+    },
+    {
+      "label": "Talent Pipeline",
+      "href": "/pipeline",
+      "section": "About"
     },
     {
       "label": "Contact us",
-      "href": "/contact-us"
+      "href": "/contact-us",
+      "section": "About"
     }
   ],
   "familyNote": "Vertical Immersive is part of <a href=\"https://www.thevertical.life/\" target=\"_blank\" rel=\"noopener\">Vertical Life</a>, a family of Kingdom-minded organizations working side by side at Vertical Life at the Atrium in Carmel.",

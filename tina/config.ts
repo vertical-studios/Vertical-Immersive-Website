@@ -514,6 +514,7 @@ export default defineConfig({
             fields: [
               { type: "string", name: "label", label: "Label" },
               { type: "string", name: "href", label: "Link" },
+              { type: "string", name: "section", label: "Column heading (links with the same heading share a column)" },
             ],
           },
           {
