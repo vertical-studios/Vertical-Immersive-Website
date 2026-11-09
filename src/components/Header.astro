@@ -2,6 +2,17 @@
 const { settings } = Astro.props;
 const here = Astro.url.pathname.replace(/\.html$/, "");
 const isCurrent = (href: string) => href !== "/" && (here === href || here.startsWith(href + "/"));
+// Group a dropdown's links by their optional "section" so big menus read as columns.
+const sectionsOf = (links: any[] = []) => {
+  const out: { name: string; links: any[] }[] = [];
+  links.forEach((l) => {
+    const name = l.section || "";
+    const last = out[out.length - 1];
+    if (last && last.name === name) last.links.push(l);
+    else out.push({ name, links: [l] });
+  });
+  return out;
+};
 const logo =
   "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w";
 ---
@@ -22,11 +33,24 @@ const logo =
           group.links && group.links.length > 0 ? (
             <li class="group">
               <button class="group-btn" aria-expanded="false" aria-controls={`drop-${gi}`}>{group.label}</button>
-              <ul class="drop" id={`drop-${gi}`}>
-                {group.links.map((l: any) => (
-                  <li><a href={l.href} aria-current={isCurrent(l.href) ? "page" : undefined}>{l.label}</a></li>
-                ))}
-              </ul>
+              {(() => {
+                const secs = sectionsOf(group.links);
+                const mega = secs.length > 1;
+                return (
+                  <div class:list={["drop", { mega }]} id={`drop-${gi}`} style={mega ? `--cols:${secs.length}` : undefined}>
+                    {secs.map((sec) => (
+                      <div class="sec">
+                        {sec.name && <p class="sec-h">{sec.name}</p>}
+                        <ul>
+                          {sec.links.map((l: any) => (
+                            <li><a href={l.href} aria-current={isCurrent(l.href) ? "page" : undefined}>{l.label}</a></li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                );
+              })()}
             </li>
           ) : (
             <li><a class="top-link" href={group.href} aria-current={isCurrent(group.href) ? "page" : undefined}>{group.label}</a></li>
@@ -92,7 +116,7 @@ const logo =
   .group-btn:hover, .group-btn[aria-expanded="true"], .top-link:hover, .top-link[aria-current="page"] { color: var(--green); }
   .drop a[aria-current="page"] { color: var(--green); }
   .drop {
-    list-style: none; margin: 0; padding: 10px 0;
+    margin: 0; padding: 10px 0;
     position: absolute; top: 100%; left: 0; min-width: 250px;
     background: var(--ink); border: 1px solid var(--line-on-dark); border-top: 3px solid var(--green);
     display: none;
@@ -100,7 +124,15 @@ const logo =
   .group-btn[aria-expanded="true"] + .drop { display: block; }
   @media (hover: hover) and (min-width: 1361px) {
     .group:hover .drop { display: block; }
+    .group:hover .drop.mega { display: grid; }
+    .group:last-child .drop, .group:nth-last-child(2) .drop { left: auto; right: 0; }
   }
+  .drop ul { list-style: none; margin: 0; padding: 0; }
+  .drop.mega { padding: 22px 8px 18px; }
+  .drop.mega.mega { display: none; grid-template-columns: repeat(var(--cols), minmax(230px, 1fr)); }
+  .group-btn[aria-expanded="true"] + .drop.mega { display: grid; }
+  .sec + .sec { border-left: 1px solid var(--line-on-dark); }
+  .sec-h { margin: 0 20px 8px; padding-bottom: 8px; border-bottom: 2px solid var(--green); color: var(--green); font: 600 1.15rem/1 var(--font-display); letter-spacing: 0.04em; text-transform: uppercase; }
   .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 400 1.45rem/1.15 var(--font-display); text-transform: capitalize; }
   .drop a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
   .nav-cta { padding: 0.85em 1.3em; font-size: 0.88rem; white-space: nowrap; }
@@ -135,6 +167,9 @@ const logo =
     .menu { flex-direction: column; }
     .group-btn, .top-link { width: 100%; text-align: left; font-size: 1.7rem; padding: 14px 0; border-bottom: 1px solid var(--line-on-dark); justify-content: space-between; }
     .drop { position: static; box-shadow: none; border: 0; background: transparent; padding: 4px 0 12px 12px; }
+    .drop.mega, .group-btn[aria-expanded="true"] + .drop.mega { grid-template-columns: 1fr; padding: 4px 0 12px 12px; }
+    .sec + .sec { border-left: 0; margin-top: 10px; }
+    .sec-h { margin: 8px 0 4px; padding-bottom: 6px; font-size: 1.05rem; }
     .nav-cta { margin-top: 24px; justify-content: center; min-height: 48px; font-size: 0.9rem; }
   }
   @media (max-width: 520px) {

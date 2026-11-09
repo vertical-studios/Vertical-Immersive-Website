@@ -9,35 +9,43 @@
       "links": [
         {
           "label": "How it works",
-          "href": "/vertical-immersive-program"
+          "href": "/vertical-immersive-program",
+          "section": "The program"
         },
         {
           "label": "Career paths",
-          "href": "/career-paths"
+          "href": "/career-paths",
+          "section": "The program"
         },
         {
           "label": "Student work",
-          "href": "/student-work"
+          "href": "/student-work",
+          "section": "The program"
         },
         {
           "label": "Student life",
-          "href": "/student-life"
+          "href": "/student-life",
+          "section": "Life at Vertical"
         },
         {
           "label": "Faith and values",
-          "href": "/values"
+          "href": "/values",
+          "section": "Life at Vertical"
         },
         {
           "label": "Housing",
-          "href": "/housing"
+          "href": "/housing",
+          "section": "Life at Vertical"
         },
         {
           "label": "High school classes",
-          "href": "/high-school"
+          "href": "/high-school",
+          "section": "For younger students"
         },
         {
           "label": "Makers Market",
-          "href": "/makers-market"
+          "href": "/makers-market",
+          "section": "For younger students"
         }
       ]
     },
@@ -51,23 +59,28 @@
       "links": [
         {
           "label": "How to apply",
-          "href": "/admissions-process"
-        },
-        {
-          "label": "Schedule a tour",
-          "href": "/tour"
-        },
-        {
-          "label": "Visit Day",
-          "href": "/visitday"
-        },
-        {
-          "label": "Events",
-          "href": "/events"
+          "href": "/admissions-process",
+          "section": "Apply"
         },
         {
           "label": "Book a 15-minute call",
-          "href": "/call"
+          "href": "/call",
+          "section": "Apply"
+        },
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "section": "Visit"
+        },
+        {
+          "label": "Visit Day",
+          "href": "/visitday",
+          "section": "Visit"
+        },
+        {
+          "label": "Events",
+          "href": "/events",
+          "section": "Visit"
         }
       ]
     },
@@ -99,27 +112,33 @@
       "links": [
         {
           "label": "Our team",
-          "href": "/staff"
+          "href": "/staff",
+          "section": "Who we are"
         },
         {
           "label": "Lydia's story",
-          "href": "/lydias-story"
-        },
-        {
-          "label": "For employers",
-          "href": "/employers"
-        },
-        {
-          "label": "Talent Pipeline",
-          "href": "/pipeline"
+          "href": "/lydias-story",
+          "section": "Who we are"
         },
         {
           "label": "Join our team",
-          "href": "/join-our-team"
+          "href": "/join-our-team",
+          "section": "Who we are"
         },
         {
           "label": "Contact us",
-          "href": "/contact-us"
+          "href": "/contact-us",
+          "section": "Who we are"
+        },
+        {
+          "label": "For employers",
+          "href": "/employers",
+          "section": "Partner with us"
+        },
+        {
+          "label": "Talent Pipeline",
+          "href": "/pipeline",
+          "section": "Partner with us"
         }
       ]
     },
