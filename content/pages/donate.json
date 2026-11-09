@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Invest in the future of Kingdom-minded professionals",
-      "body": "Your gift helps cover tuition, programming and support for students hungry to grow in faith, leadership and purpose, who may not have the financial means to get there.",
+      "body": "Your gift helps cover tuition, programming and support for students who are hungry to grow in faith, leadership and purpose but can't always afford to get there.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8c1d3c99-aee5-4beb-9e06-edc9d271bcbd/teensummitbg.png",
       "buttons": [
         {
@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "The Next 100 Students campaign",
       "tone": "yellow",
-      "body": "We're looking for 100 Champions who give monthly to fund our ecosystem for 100 students. That support also funds up to 10 marketing projects each semester for nonprofits, church plants and missionary organizations around the world.\n\nHere's the goal:\n\n* 40 people at $50 a month\n* 25 people at $100 a month\n* 15 people at $250 a month\n* 12 people at $500 a month\n* 6 people at $850 a month\n* 2 people at $2,000 a month",
+      "body": "We're looking for 100 Champions who'll give monthly to support 100 students. Your gift also funds up to 10 marketing projects each semester for nonprofits, church plants and missionary organizations around the world.\n\nHere's what it takes:\n\n* 40 people at $50 a month\n* 25 people at $100 a month\n* 15 people at $250 a month\n* 12 people at $500 a month\n* 6 people at $850 a month\n* 2 people at $2,000 a month",
       "buttons": [
         {
           "label": "Become a Champion",
@@ -37,7 +37,7 @@
     {
       "_template": "cards",
       "heading": "Champion giving levels",
-      "body": "Give once or pledge monthly. Every level grows the foundation of Vertical Immersive. The Vertical Immersive Foundation uses Givebutter to make giving simple.",
+      "body": "Give once or pledge monthly. Either way, you're building the foundation our students stand on. We take gifts through Givebutter for the Vertical Immersive Foundation, so it's simple.",
       "tone": "light",
       "anchor": "ways",
       "items": [
@@ -88,30 +88,30 @@
     {
       "_template": "cards",
       "heading": "Give once to something specific",
-      "body": "One-time gifts go straight to students: life-changing experiences, scholarships and hands-on projects that serve local and global nonprofits.",
+      "body": "Want your gift to land somewhere specific? One-time gifts go straight to students: life-changing experiences, scholarships and hands-on projects that serve local and global nonprofits.",
       "tone": "sand",
       "items": [
         {
           "title": "Student life activities",
-          "body": "Help cover fellowship events that build real community.",
+          "body": "Cover the fellowship events where students build real community.",
           "linkLabel": "Fund student life",
           "linkHref": "https://givebutter.com/UBxHHY"
         },
         {
           "title": "Nonprofit project work",
-          "body": "Sponsor real project work for a nonprofit. Students gain experience and the nonprofit gets valuable marketing assets.",
+          "body": "Sponsor real project work for a nonprofit. Students get the experience, and the nonprofit walks away with marketing assets it can use.",
           "linkLabel": "Fund a project",
           "linkHref": "https://givebutter.com/4t8vzM"
         },
         {
           "title": "Lunch sponsorships",
-          "body": "Feed students on a class day.",
+          "body": "Feed our students on a class day. They'll notice.",
           "linkLabel": "Sponsor a lunch",
           "linkHref": "https://givebutter.com/verticallunch"
         },
         {
           "title": "Mission trips",
-          "body": "Each student raises funds for our annual mission trip. Help them reach their goals.",
+          "body": "Every student raises funds for our annual mission trip. This year it's Greece in March 2027, at $3,000 per student. Help them get there.",
           "linkLabel": "Support a student",
           "linkHref": "https://givebutter.com/verticalmissions/allmissions"
         }
@@ -120,7 +120,7 @@
     {
       "_template": "imageText",
       "heading": "Pour a lasting legacy into the Kingdom",
-      "body": "Gifts of cash, stocks, bonds, real estate or donor-advised funds can go to any of the areas above, be used as needs arise, or be set aside as an endowment.\n\nYou can also give a scholarship in memory of someone you love, and ask to take part in choosing the student who receives it.",
+      "body": "You can give cash, stocks, bonds, real estate or donor-advised funds. We'll direct it to any of the areas above, use it where the need is greatest, or set it aside as an endowment. You choose.\n\nYou can also give a scholarship in memory of someone you love, and ask to help choose the student who receives it.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "imageAlt": "Vertical Immersive students gathered together",
       "imageSide": "right",
@@ -141,7 +141,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Become a Champion today",
-      "body": "Join the Champions helping the next 100 students graduate debt free and ready to lead.",
+      "body": "Join the Champions helping the next 100 students graduate debt free and ready to lead. You can start at $50 a month.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "buttons": [
         {

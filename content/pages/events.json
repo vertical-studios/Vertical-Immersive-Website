@@ -1,12 +1,12 @@
 {
   "title": "Events and Academic Calendar | Vertical Immersive",
-  "description": "Open houses, Visit Days, Champion Days and semester dates at Vertical Immersive in Indianapolis. RSVP for the Winter Open House on December 2.",
+  "description": "Open houses, Visit Days, Champion Days and semester dates at Vertical Immersive in Carmel. RSVP for the Winter Open House on December 2.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Upcoming events",
-      "body": "Come see Vertical Immersive up close. Meet students and staff, ask your questions and see how the two-year program works.",
+      "body": "The best way to know if we're a fit is to come see us. You'll meet our students and staff, get your questions answered and see how the two-year program actually works.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/28810da5-bf33-478f-ab3f-f10897e67648/FB_IMG_1762531327043.jpg",
       "buttons": [
         {
@@ -19,7 +19,7 @@
     {
       "_template": "imageText",
       "heading": "Winter Open House: Wednesday, December 2, 4 to 7 p.m.",
-      "body": "A relaxed, drop-in evening for students and families. Tour our space, meet current students and staff, and see how our two-year program works: hands-on learning, real career skills, faith, and the opportunity for paid apprenticeships in year two, all without the debt of a traditional four-year degree.\n\nStop by anytime between 4 and 7 p.m. and stay as long as you like. Bring your questions.\n\n**Free event. Registration required.**",
+      "body": "It's a relaxed, drop-in evening for students and families. You'll tour our space, meet current students and staff, and see how our two-year program works: hands-on learning, real career skills, faith, and the opportunity to secure a paid apprenticeship in year two. All of it without the debt of a traditional four-year degree.\n\nStop by anytime between 4 and 7 p.m. and stay as long as you'd like. Bring your questions. We'd love to hear them.\n\n**Free event. Registration required.**",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/924d08cf-e545-4060-a0ea-3dbf5dfbf79f/Screenshot+2026-11-09+at+1.11.54%E2%80%AFPM.png",
       "imageAlt": "Winter Open House announcement graphic",
       "imageSide": "right",
@@ -46,19 +46,19 @@
       "items": [
         {
           "title": "Visit Day",
-          "body": "Spend a day with us: meet staff and students, see a class and have lunch on us.",
+          "body": "Spend a day with us. You'll meet our staff and students, sit in on a class, and lunch is on us.",
           "linkLabel": "See Visit Day dates",
           "linkHref": "/visitday"
         },
         {
           "title": "Campus tour",
-          "body": "A 45-minute tour, generally on Thursdays between 10 a.m. and 2 p.m.",
+          "body": "Can't make an event? We'll give you a 45-minute tour, generally on Thursdays between 10 a.m. and 2 p.m.",
           "linkLabel": "Schedule a tour",
           "linkHref": "/tour"
         },
         {
           "title": "Champion Days",
-          "body": "Monthly 2-hour events for business and ministry leaders: networking, updates and time with students and staff.",
+          "body": "If you lead a business or ministry, join us for 2 hours each month to network, hear what's new and spend time with our students and staff.",
           "linkLabel": "About Champions",
           "linkHref": "/champions"
         }
@@ -72,7 +72,7 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Come and see if Vertical Immersive is right for you",
+      "heading": "Come see if we're right for you",
       "buttons": [
         {
           "label": "Schedule a tour",

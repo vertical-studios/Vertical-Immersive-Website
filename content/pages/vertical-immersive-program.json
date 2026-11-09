@@ -36,7 +36,31 @@
           "body": "The opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000\n* Coaching and development continue",
           "eyebrow": "Year 2"
         }
+      ]
+    },
+    {
+      "_template": "weekSchedule",
+      "heading": "A week at Vertical Immersive",
+      "body": "Year one is built around immersive classes with room to work. Year two shifts to real work, with classes on Fridays.",
+      "rows": [
+        {
+          "label": "Year 1 · Climbers",
+          "mon": "Open",
+          "tue": "Classes",
+          "wed": "Classes",
+          "thu": "Classes",
+          "fri": "Classes"
+        },
+        {
+          "label": "Year 2 · Scalers",
+          "mon": "Paid work",
+          "tue": "Paid work",
+          "wed": "Paid work",
+          "thu": "Paid work",
+          "fri": "Classes"
+        }
       ],
+      "footnote": "Year two shows a 32-hour-a-week paid apprenticeship for students who secure one. Apprenticeship days vary by employer.",
       "buttons": [
         {
           "label": "Schedule a tour",

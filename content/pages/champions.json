@@ -5,8 +5,8 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Empower immeasurable impact",
-      "body": "You want to hire young professionals with skill, work ethic, responsibility and a solid moral foundation. We're forming exactly those people. Will you champion them with us?",
+      "headline": "Shape the people you'll want to hire",
+      "body": "You want young professionals with skill, work ethic, responsibility and a solid moral foundation. We spend two years forming exactly those people. Will you champion them with us?",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "buttons": [
         {
@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "Who Champions are",
       "tone": "light",
-      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time, and they help equip the next generation for the work God has planned for them."
+      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time. And they'd rather help equip the next generation for the work God has planned for them than worry about it."
     },
     {
       "_template": "cards",
@@ -34,25 +34,25 @@
       "items": [
         {
           "title": "Hire value-aligned talent",
-          "body": "Bring on apprentices who already practice integrity, excellence and generosity. Our students learn that work is worship, so they bring professional skill and a heart for service to your business.",
+          "body": "Bring on apprentices who already practice integrity, excellence and generosity. They're taught that work is worship, so they show up with professional skill and a heart for service.",
           "linkLabel": "Hire a student",
           "linkHref": "/employers"
         },
         {
           "title": "Mentor and multiply",
-          "body": "Guest speak, host a workshop or supervise day to day. Your mentoring helps students grow into ethical, skilled professionals who influence the marketplace for Christ.",
+          "body": "Guest speak, host a workshop or supervise an apprentice day to day. You'll help students grow into ethical, skilled professionals who influence the marketplace for Christ.",
           "linkLabel": "Talk to us",
           "linkHref": "/contact-us"
         },
         {
           "title": "Invest where your community grows",
-          "body": "Provide internships, sponsor scholarships or give to the mission. Your investment multiplies as graduates start businesses, serve nonprofits and lead churches.",
+          "body": "Provide internships, sponsor scholarships or give to the mission. Monthly giving starts at $50. Your gift keeps working as graduates start businesses, serve nonprofits and lead churches.",
           "linkLabel": "Ways to give",
           "linkHref": "/donate"
         },
         {
           "title": "Join a network of leaders",
-          "body": "Connect with business owners, ministry leaders and entrepreneurs focused on real impact in our communities. New collaborations and friendships follow.",
+          "body": "You'll meet business owners, ministry leaders and entrepreneurs who care about real impact in our communities. Expect new collaborations, and a few good friendships.",
           "linkLabel": "Build a talent pipeline",
           "linkHref": "/pipeline"
         }
@@ -61,7 +61,7 @@
     {
       "_template": "imageText",
       "heading": "Come to a Champion Day",
-      "body": "Want to see it for yourself? Champion Days are held monthly at Vertical Immersive. Each one is a 2-hour event with professional networking, an update on what's happening and how you can get involved, and time to meet students and staff.",
+      "body": "Want to see it for yourself? We host a Champion Day every month. It's 2 hours of professional networking, an update on what's happening and how you can help, and time with students and staff. At our October 30 Champions Day, guests toured the space, heard from Brian Wheeler and talked with students over lunch.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
       "imageAlt": "A woman speaking into a microphone during a panel discussion at Vertical Immersive",
       "imageSide": "right",
@@ -82,7 +82,7 @@
       "_template": "richText",
       "heading": "The Vertical Immersive difference",
       "tone": "dark",
-      "body": "From day one, our students jump into real projects for real clients. They learn marketing, business operations, servant leadership and faith integration. By the time they start an apprenticeship, they've already run client meetings, worked through team dynamics and grown under mentorship. That makes them uniquely valuable to Kingdom-focused employers like you.",
+      "body": "From day one, our students work on real projects for real clients. They learn marketing, business operations, servant leadership and faith integration. By the time they're ready for an apprenticeship, they've run client meetings, worked through team dynamics and grown under mentorship. That's why they're ready for Kingdom-focused employers like you.",
       "buttons": [
         {
           "label": "See student work",
@@ -94,7 +94,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Become a Champion",
-      "body": "Hire a graduate who shares your values, build a talent pipeline, fund scholarships, speak into tomorrow's leaders, or explore how your business can work with our students. Let's talk.",
+      "body": "Hire a graduate who shares your values, build a talent pipeline (Business Sponsor levels start at $300 a month), fund scholarships, or speak into tomorrow's leaders. Whichever fits, let's talk.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
       "buttons": [
         {

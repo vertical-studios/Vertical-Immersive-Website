@@ -1,12 +1,12 @@
 {
   "title": "Careers and Ways to Serve | Vertical Immersive",
-  "description": "Join the team shaping the next generation of Christ-centered leaders in Indianapolis. See how to work with us, teach a class, speak or mentor a student.",
+  "description": "Join the team shaping the next generation of Christ-centered leaders in Carmel. See how to work with us, teach a class, speak or mentor a student.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Join our team",
-      "body": "We're always glad to meet Kingdom-minded people with a passion for equipping young adults for Kingdom work.",
+      "body": "We're always glad to meet Kingdom-minded people who want to equip young adults for Kingdom work. If that's you, we'd like to hear from you.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/de3296a0-390e-49fa-8b8c-695353b47eeb/v-1.jpg",
       "buttons": [
         {
@@ -20,7 +20,7 @@
       "_template": "richText",
       "heading": "Current openings",
       "tone": "light",
-      "body": "When we have a role open, you'll find it here. Think you or someone you know would be a great fit for our team? Email **[Kaitlyn.Smith@thevertical.life](mailto:Kaitlyn.Smith@thevertical.life)** and tell us about yourself.",
+      "body": "When a role opens, you'll find it here. Think you or someone you know would fit our team? Email Kaitlyn Smith, our COO, at **[Kaitlyn.Smith@thevertical.life](mailto:Kaitlyn.Smith@thevertical.life)** and tell her about yourself.",
       "buttons": [
         {
           "label": "Meet our staff",
@@ -37,11 +37,11 @@
       "items": [
         {
           "title": "Teach a class",
-          "body": "Our instructors are working professionals in their fields. Bring yours into the classroom."
+          "body": "Our instructors are working professionals, and we keep an 11:1 student-to-facilitator ratio. If you're a pro in your field, bring it into the classroom."
         },
         {
           "title": "Speak at an event",
-          "body": "Share your story and what God has taught you through your work."
+          "body": "Tell students your story and what God's taught you through your work."
         },
         {
           "title": "Mentor a student",
@@ -52,7 +52,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Join our Champion network",
-      "body": "Teach, speak or mentor, and help equip the next generation for meaningful, purpose-driven work.",
+      "body": "Champions teach, speak, mentor and give. Come to a Champion Day (2 hours, once a month) and we'll show you how it works.",
       "buttons": [
         {
           "label": "Become a Champion",

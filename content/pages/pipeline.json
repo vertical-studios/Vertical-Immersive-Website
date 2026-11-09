@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Build your talent pipeline",
-      "body": "A sustainable pipeline that feeds your business with Kingdom-minded professionals year after year. We form their character, work ethic, professional skills and faith, so they contribute from day one.",
+      "body": "Get Kingdom-minded professionals for your business year after year. We form their character, work ethic, professional skills and faith, so they're ready to contribute from day one.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
       "buttons": [
         {
@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "Why this is different",
       "tone": "light",
-      "body": "We prepare students specifically for businesses like yours, and we teach them that work is worship. As a Business Sponsor you also get recognition on our website and at events, free business strategy sessions and discounted Studio work.\n\nLooking for a single hire instead? See [Direct Connect on our employers page](/employers)."
+      "body": "We prepare students specifically for businesses like yours, and we teach them that work is worship. As a Business Sponsor, you'll also get recognition on our website and at events, free business strategy sessions and discounted Studio work.\n\nLooking for a single hire instead? See [Direct Connect on our employers page](/employers)."
     },
     {
       "_template": "cards",
@@ -81,7 +81,7 @@
       "heading": "How matching works",
       "items": [
         "Clarify the role. We co-design a profile: skills, strengths, success traits and cadence.",
-        "Source aligned candidates. We cultivate and encourage students who fit your profile to interview.",
+        "Source aligned candidates. We encourage students who fit your profile to interview with you.",
         "The apprenticeship begins. You coach on the job; we continue formation and support.",
         "Hire with confidence. If it's a strong fit at graduation, you move to a permanent role. A placement fee applies unless waived at your level."
       ]
@@ -92,8 +92,8 @@
       "tone": "sand",
       "items": [
         {
-          "title": "Transformative learning",
-          "body": "Rooted in faith, character and real client work."
+          "title": "Faith-rooted learning",
+          "body": "Built on character and real client work, from the first semester."
         },
         {
           "title": "A debt-minimizing path",
@@ -111,8 +111,8 @@
     },
     {
       "_template": "imageText",
-      "heading": "It's not just skills. It's heart.",
-      "body": "Business owners tell us the same thing over and over: \"I can teach someone the job. What I can't teach is attitude. Work ethic. Integrity. The desire to actually show up and contribute.\"\n\nThat's what we develop. Our students learn that work is worship and that they're stewarding their time, talents and opportunities. They practice on real client projects before they ever start an apprenticeship with you.\n\nYour sponsorship also helps us recruit more students, which grows your future pipeline and opens a path for young people who might never afford traditional college. Instead of one-time recruiter fees, you fund an ongoing, values-aligned pipeline. That's stewardship, and strategy.",
+      "heading": "You can teach skills. We start with heart.",
+      "body": "Business owners tell us the same thing over and over: \"I can teach someone the job. What I can't teach is attitude. Work ethic. Integrity. The desire to actually show up and contribute.\"\n\nThat's what we develop. Our students learn that work is worship and that they're stewarding their time, talents and opportunities. They practice on real client projects before they ever start an apprenticeship with you.\n\nYour sponsorship also helps us recruit more students. That grows your future pipeline and opens a path for young people who might never afford traditional college. Instead of one-time recruiter fees, you're funding a values-aligned pipeline that keeps delivering. That's stewardship, and strategy.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7b43f185-8996-40ce-a0dd-c95201cc5495/11.png",
       "imageAlt": "Students serving food at a community kitchen",
       "imageSide": "right",
@@ -135,7 +135,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Ready to build your bench?",
-      "body": "Pick a level and enroll, or talk with us about the right fit for your business.",
+      "body": "Levels run from $300 to $2,500 a month. Pick one and enroll, or talk with us about the right fit for your business.",
       "buttons": [
         {
           "label": "Enroll as a monthly sponsor",
