@@ -5,8 +5,8 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Direction before debt.",
-      "body": "Vertical Immersive is a two-year immersive education program near Carmel, Indiana. Unlike a traditional college or a gap year, it integrates faith, work and learning into one path: real client work from your first semester, the opportunity to secure a paid apprenticeship in year two, and mentors who know your name.",
+      "headline": "A two-year college alternative where faith meets real work",
+      "body": "Vertical Immersive is a Christ-centered program in Carmel, Indiana, for young adults who want direction before debt. You'll take hands-on classes, work with real clients from your first semester, and have the opportunity to earn a paid apprenticeship in year two. Then you graduate with a resume, a network and, like 99% of our students, no debt.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
@@ -15,8 +15,8 @@
           "style": "primary"
         },
         {
-          "label": "Book a 15-minute call",
-          "href": "/call",
+          "label": "See how it works",
+          "href": "/vertical-immersive-program",
           "style": "secondary"
         }
       ]
@@ -83,7 +83,31 @@
           "eyebrow": "Year 2 · Scalers"
         }
       ],
-      "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work.",
+      "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work."
+    },
+    {
+      "_template": "weekSchedule",
+      "heading": "A week at Vertical Immersive",
+      "body": "Year one is built around immersive classes with room to work. Year two shifts to real work, with classes on Fridays.",
+      "rows": [
+        {
+          "label": "Year 1 · Climbers",
+          "mon": "Open",
+          "tue": "Classes",
+          "wed": "Classes",
+          "thu": "Classes",
+          "fri": "Classes"
+        },
+        {
+          "label": "Year 2 · Scalers",
+          "mon": "Paid work",
+          "tue": "Paid work",
+          "wed": "Paid work",
+          "thu": "Paid work",
+          "fri": "Classes"
+        }
+      ],
+      "footnote": "Year two shows a 32-hour-a-week paid apprenticeship for students who secure one. Apprenticeship days vary by employer.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -100,32 +124,30 @@
     {
       "_template": "costCompare",
       "tone": "dark",
-      "heading": "What two years really cost",
-      "body": "Half the time of a traditional degree, and students earn while they learn. Here's how the paths compare.",
+      "heading": "What it costs to finish",
+      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn.",
       "items": [
         {
           "label": "Vertical Immersive",
-          "sublabel": "Two years, average net cost after typical earnings",
-          "value": 9000,
-          "display": "$9,000",
-          "accent": true
-        },
-        {
-          "label": "Vertical Immersive",
-          "sublabel": "Two years, full tuition before earnings and aid",
+          "sublabel": "Two years of tuition, before earnings and aid",
           "value": 24000,
           "display": "$24,000",
           "accent": true
         },
         {
-          "label": "Four-year college",
-          "sublabel": "Typical total cost of a traditional degree",
-          "value": 80000,
-          "valueMax": 120000,
-          "display": "$80K to $120K+"
+          "label": "Public college",
+          "sublabel": "Four years, in-state tuition and fees",
+          "value": 49160,
+          "display": "$49,160"
+        },
+        {
+          "label": "Private Christian college",
+          "sublabel": "Four years, private college tuition and fees",
+          "value": 185400,
+          "display": "$185,400"
         }
       ],
-      "footnote": "Vertical Immersive: $12,000 a year in tuition, and an average net cost of about $4,500 a year after studio and apprenticeship income. Housing and meals are not included. Estimates, not guarantees.",
+      "footnote": "Vertical Immersive tuition is $12,000 a year. College figures are four times the 2026 to 2027 national averages for published tuition and fees ($12,290 public in-state, $46,350 private nonprofit) from College Board, Trends in College Pricing 2026. Housing, meals and books are not included for any path, and grant aid lowers what many families pay.",
       "buttons": [
         {
           "label": "See the full cost breakdown",

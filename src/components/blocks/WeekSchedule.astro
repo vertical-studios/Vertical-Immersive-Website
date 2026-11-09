@@ -1,0 +1,69 @@
+---
+import Buttons from "../Buttons.astro";
+const { heading, body, rows = [], footnote, buttons } = Astro.props;
+const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"];
+const kind = (t = "") => (/class/i.test(t) ? "class" : /apprentice|paid work/i.test(t) ? "work" : "open");
+---
+<section class="section week bg-white" data-week>
+  <div class="wrap">
+    {heading && <h2>{heading}</h2>}
+    {body && <p class="lede">{body}</p>}
+    <div class="grid" role="table" aria-label={heading || "Weekly schedule"}>
+      <div class="row head" role="row">
+        <span role="columnheader"></span>
+        {DAYS.map((d) => <span role="columnheader">{d}</span>)}
+      </div>
+      {rows.map((r: any, ri: number) => (
+        <div class="row" role="row">
+          <span class="who" role="rowheader">{r.label}</span>
+          {[r.mon, r.tue, r.wed, r.thu, r.fri].map((c: string, ci: number) => (
+            <span role="cell" class:list={["cell", kind(c)]} style={`--d:${ri * 350 + ci * 110}ms`}>{c}</span>
+          ))}
+        </div>
+      ))}
+    </div>
+    <ul class="key" aria-hidden="true">
+      <li><i class="class"></i>Immersive classes</li>
+      <li><i class="work"></i>Paid apprenticeship</li>
+      <li><i class="open"></i>Open for work, service and rest</li>
+    </ul>
+    {footnote && <p class="note">{footnote}</p>}
+    <Buttons buttons={buttons} />
+  </div>
+</section>
+
+<script>
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll<HTMLElement>("[data-week]").forEach((el) => {
+    if (reduce || !("IntersectionObserver" in window)) return;
+    el.classList.add("armed");
+    const io = new IntersectionObserver((e) => {
+      if (e.some((x) => x.isIntersecting)) { el.classList.add("play"); io.disconnect(); }
+    }, { threshold: 0.3 });
+    io.observe(el);
+  });
+</script>
+
+<style>
+  .lede { max-width: 60ch; }
+  .grid { margin-top: 36px; display: grid; gap: 8px; }
+  .row { display: grid; grid-template-columns: minmax(110px, 180px) repeat(5, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+  .head span { font: 600 1.3rem/1 var(--font-display); text-align: center; padding-bottom: 4px; }
+  .who { font: 600 1.5rem/1.05 var(--font-display); display: flex; align-items: center; text-transform: capitalize; }
+  .cell { min-width: 0; hyphens: auto; overflow-wrap: anywhere; min-height: 76px; display: grid; place-items: center; text-align: center; padding: 10px 8px; border-radius: var(--radius); font-weight: 700; font-size: 0.92rem; line-height: 1.25; }
+  .class { background: var(--green); color: var(--black); }
+  .work { background: var(--green-medium); color: var(--black); }
+  .open { background: var(--white); color: var(--black); border: 2px dashed var(--line); font-weight: 500; }
+  .key { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 0; margin: 20px 0 0; font-size: 0.92rem; }
+  .key i { display: inline-block; width: 16px; height: 16px; border-radius: 2px; margin-right: 8px; vertical-align: -3px; }
+  .key i.open { border: 2px dashed var(--line); }
+  .note { margin-top: 16px; font-size: 0.9rem; color: var(--muted); max-width: 70ch; }
+  .armed .cell { opacity: 0; transform: translateY(14px) scale(0.96); }
+  .armed.play .cell { opacity: 1; transform: none; transition: opacity 0.45s ease var(--d), transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d); }
+  @media (max-width: 720px) {
+    .row { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
+    .who { grid-column: 1 / -1; margin-top: 10px; }
+    .head span:first-child { display: none; }
+    .cell { min-height: 64px; font-size: 0.72rem; padding: 6px 3px; }
+  }
+</style>

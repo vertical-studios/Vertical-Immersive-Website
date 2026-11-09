@@ -1,13 +1,46 @@
 ---
 const { items = [] } = Astro.props;
 ---
-<section class="stats on-dark">
+<section class="stats on-dark" data-stats>
   <ul class="wrap">
     {items?.map((s: any) => (
       <li><strong>{s.value}</strong><span>{s.label}</span></li>
     ))}
   </ul>
 </section>
+
+<script>
+  // Numbers count up the first time the row scrolls into view.
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll<HTMLElement>("[data-stats]").forEach((sec) => {
+    if (reduce || !("IntersectionObserver" in window)) return;
+    const els = [...sec.querySelectorAll<HTMLElement>("strong")].map((el) => {
+      const m = (el.textContent || "").match(/^(\D*)([\d,.]+)(.*)$/);
+      if (!m || /:/.test(el.textContent || "")) return null;
+      const end = parseFloat(m[2].replace(/,/g, ""));
+      const dec = (m[2].split(".")[1] || "").length;
+      return { el, pre: m[1], end, dec, post: m[3], final: el.textContent, comma: m[2].includes(",") };
+    }).filter(Boolean) as any[];
+    if (!els.length) return;
+    els.forEach((o) => (o.el.textContent = o.pre + "0" + o.post));
+    const io = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      const t0 = performance.now();
+      const tick = (t: number) => {
+        const p = Math.min(1, (t - t0) / 1200), k = 1 - Math.pow(1 - p, 3);
+        els.forEach((o) => {
+          const v = o.end * k;
+          const txt = o.comma ? Math.round(v).toLocaleString("en-US") : v.toFixed(o.dec);
+          o.el.textContent = p < 1 ? o.pre + txt + o.post : o.final;
+        });
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }, { threshold: 0.4 });
+    io.observe(sec);
+  });
+</script>
 
 <style>
   .stats { background: var(--ink); color: var(--paper); padding-block: 56px; }

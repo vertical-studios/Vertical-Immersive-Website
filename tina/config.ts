@@ -294,6 +294,32 @@ const costCompare: Template = {
   ],
 };
 
+const weekSchedule: Template = {
+  name: "weekSchedule",
+  label: "Animated weekly schedule",
+  fields: [
+    { type: "string", name: "heading", label: "Heading" },
+    { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
+    {
+      type: "object",
+      name: "rows",
+      label: "Rows",
+      list: true,
+      ui: { itemProps: (i: any) => ({ label: i?.label || "Row" }) },
+      fields: [
+        { type: "string", name: "label", label: "Row label (e.g. Year 1)" },
+        { type: "string", name: "mon", label: "Monday" },
+        { type: "string", name: "tue", label: "Tuesday" },
+        { type: "string", name: "wed", label: "Wednesday" },
+        { type: "string", name: "thu", label: "Thursday" },
+        { type: "string", name: "fri", label: "Friday" },
+      ],
+    },
+    { type: "string", name: "footnote", label: "Footnote", ui: { component: "textarea" } },
+    button,
+  ],
+};
+
 const postList: Template = {
   name: "postList",
   label: "Latest blog posts",
@@ -324,6 +350,7 @@ const blockTemplates = [
   faq,
   cards,
   costCompare,
+  weekSchedule,
   postList,
 ];
 

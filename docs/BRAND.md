@@ -30,3 +30,9 @@ Only these six colors. Never introduce another, not even "close enough".
 - Every piece ends with a CTA: Schedule a tour, Book a call, Request information, Apply now, Become a Champion.
 - No em dashes. Headings render in Title Case (CSS); type them in sentence case.
 - Use eyebrows sparingly (only Year, Step, price or credit labels). Blog plugs only on the home page.
+
+## Location
+- The only campus address used anywhere: 10330 N Meridian St, Suite 300, Carmel, Indiana. Never list the old Corporate Dr address or describe the campus as Indianapolis. (Student housing in Nora is a separate place and can be described as such.)
+
+## Copy checks
+- Run the li-human detector on new page copy (`detect.py`). Target PASS: 70+ overall, no check under 55. Keep protected brand wording (mission, values, signature phrases, scripture, quotes) even when the lexicon flags it.
