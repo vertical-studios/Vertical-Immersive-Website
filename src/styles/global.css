@@ -1,7 +1,7 @@
 /* Vertical Immersive design tokens (Brand Guidelines 07, Color Palette).
    Only these six colors are brand. Never add another, not even "close enough".
    Greens are Vertical Immersive's own colors; black, white and the yellows tie
-   it to the Vertical Life ecosystem. Flat fills only: no gradients or drop
+   it to Vertical Life. Flat fills only: no gradients or drop
    shadows on brand colors. Black and white at reduced opacity are used only
    for hairlines and secondary text, never as a primary gray. */
 :root {
