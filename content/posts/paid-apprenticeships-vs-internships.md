@@ -14,7 +14,7 @@ faqs:
   - question: "What is a registered apprenticeship?"
     answer: "A registered apprenticeship is a program approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency. It includes a paid job, structured on-the-job learning with a mentor, classroom instruction and a portable, nationally recognized credential. Many good apprenticeships are not registered, so ask any program which kind it offers."
   - question: "How does the Vertical Immersive apprenticeship work?"
-    answer: "In year two, students work 32 hours a week in a paid apprenticeship and attend classes on Fridays, with estimated take-home pay of $12,000 to $19,000. An optional third year offers an advanced paid apprenticeship, a business incubator spot or the ministry program. For details on placements, [book a 15-minute call](/call)."
+    answer: "In year two, students work 32 hours a week in a paid apprenticeship and attend classes on Fridays, with estimated take-home pay of $12,000 to $19,000. For details on placements, [book a 15-minute call](/call)."
 ---
 
 The main difference between a paid apprenticeship and an internship is purpose. An apprenticeship is a job designed to train someone into a specific role over months or years, with steady pay and a mentor. An internship is usually a shorter, more exploratory experience that may or may not be paid. Both can be valuable, but they solve different problems.
@@ -113,7 +113,7 @@ Vertical Immersive is a two-year, Christ-centered college alternative near Carme
 
 In **year one**, students take immersive classes Tuesday through Friday, work with real clients from the first semester, explore career interests, and prepare to secure their year-two apprenticeship. They can also work up to 25 hours a week outside first-year programming.
 
-In **year two**, students work in a **32-hour-per-week paid apprenticeship** and attend classes on Fridays. Our [tuition page](/tuition) lists estimated take-home pay of $12,000 to $19,000 for that year. An **optional third year** offers an advanced paid apprenticeship, a spot in the business incubator, or the ministry program.
+In **year two**, students work in a **32-hour-per-week paid apprenticeship** and attend classes on Fridays. Our [tuition page](/tuition) lists estimated take-home pay of $12,000 to $19,000 for that year.
 
 Apprenticeships are paired with ongoing classes in faith and life skills, workforce skills, business application and leadership, taught by instructors who are working professionals. As alum Nolan put it: "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors."
 

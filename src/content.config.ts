@@ -2,7 +2,7 @@ import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 
-export const CATEGORIES = ["For Students", "For Parents", "Faith & Calling", "Careers & Money"] as const;
+export const CATEGORIES = ["For Students", "For Parents", "Faith & Calling", "Careers & Money", "News and Stories"] as const;
 
 // Content lives in /content so TinaCMS and Astro read the same files.
 export const collections = {

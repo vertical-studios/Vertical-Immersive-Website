@@ -31,14 +31,14 @@ The defining feature is freedom. There is no required schedule, no instructor an
 
 A college alternative is a program built to do part of what college does (teach you, shape you, and prepare you for work) without the traditional four-year format. Examples include coding bootcamps, trade programs and immersive programs.
 
-[Vertical Immersive](/vertical-immersive-program) is one example: a two-year, Christ-centered program near Carmel, Indiana. Year one is classes Tuesday through Friday with real client work from the first semester. Year two is a 32-hour-per-week paid apprenticeship with classes on Fridays. An optional third year adds an advanced apprenticeship, the business incubator, or the ministry program.
+[Vertical Immersive](/vertical-immersive-program) is one example: a two-year, Christ-centered program near Carmel, Indiana. Year one is classes Tuesday through Friday with real client work from the first semester. Year two is a 32-hour-per-week paid apprenticeship with classes on Fridays.
 
 ## Gap year vs college alternative: a side-by-side comparison
 
 | | Gap year | College alternative (example: Vertical Immersive) |
 |---|---|---|
 | **Structure** | Whatever you create | Set schedule, classes, facilitators and clients |
-| **Length** | Usually one year | Two years, with an optional third |
+| **Length** | Usually one year | Two years |
 | **Cost** | Free to expensive, depending on your plan | Max $24,000 for two years before earnings and aid; average net about $4,500 a year |
 | **Earning money** | Possible if you work | Part-time work in year one; paid apprenticeship in year two |
 | **Momentum** | Depends on your discipline | Built into the program |

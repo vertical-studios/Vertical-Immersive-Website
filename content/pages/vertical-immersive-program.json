@@ -1,12 +1,12 @@
 {
   "title": "The Program: Two Years of Real Work | Vertical Immersive",
-  "description": "How Vertical Immersive works: client projects in year one, a 32-hour paid apprenticeship in year two and an optional third year. Classes and outcomes.",
+  "description": "How Vertical Immersive works: real client projects in year one and a 32-hour paid apprenticeship in year two. Classes, schedule and outcomes.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Two years that work like a head start",
-      "body": "Go beyond a degree and get the experience employers want. The core program takes two years, with an optional third year of full-time paid apprenticeship.",
+      "body": "Go beyond a degree and get the experience employers want. Two years: immersive classes and real client work, then a paid apprenticeship. Graduate debt free, in half the time of a traditional degree.",
       "eyebrow": "The program",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
@@ -24,7 +24,7 @@
     },
     {
       "_template": "cards",
-      "heading": "Year by year",
+      "heading": "Two years, year by year",
       "tone": "sand",
       "items": [
         {
@@ -36,11 +36,6 @@
           "title": "Scalers",
           "body": "A **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000\n* Coaching and development continue",
           "eyebrow": "Year 2"
-        },
-        {
-          "title": "Pathways",
-          "body": "Choose one of three pathways for a year of real-world experience.\n\n* **Entrepreneur:** launch and grow a real company in our incubator\n* **Business:** apprentice at Vertical Studios or an outside business\n* **Ministry:** apprentice at a church or in a business-as-mission setting",
-          "eyebrow": "Optional year 3"
         }
       ]
     },

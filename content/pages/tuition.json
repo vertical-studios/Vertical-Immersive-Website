@@ -1,6 +1,6 @@
 {
   "title": "Tuition and Net Cost | Vertical Immersive",
-  "description": "$700 monthly target tuition, a $24,000 two-year max before earnings and aid, and an average net cost near $4,500 a year. See the full breakdown.",
+  "description": "Tuition is $12,000 a year, $24,000 for two years before earnings and aid, with an average net cost near $4,500 a year. See the full breakdown.",
   "noindex": false,
   "blocks": [
     {
@@ -26,12 +26,12 @@
       "_template": "stats",
       "items": [
         {
-          "value": "$700",
-          "label": "Monthly target tuition"
+          "value": "$12K",
+          "label": "Tuition per year"
         },
         {
           "value": "$24K",
-          "label": "Max two-year investment, before earnings and aid"
+          "label": "Total for both years, before earnings and aid"
         },
         {
           "value": "$4,500",
@@ -57,11 +57,6 @@
           "title": "Paid apprenticeship",
           "body": "* 32 hours a week of paid work experience\n* **Estimated take-home pay: $12,000 to $19,000**\n* Earnings can offset most or all of tuition\n* Build your resume while you learn",
           "eyebrow": "Year 2"
-        },
-        {
-          "title": "Advanced apprenticeship",
-          "body": "* An advanced paid apprenticeship or our business incubator\n* **Estimated take-home pay: $12,000 to $19,000**\n* Launch straight into career opportunities",
-          "eyebrow": "Optional year 3"
         }
       ]
     },
@@ -85,7 +80,7 @@
       "items": [
         {
           "question": "How much does Vertical Immersive cost?",
-          "answer": "Our monthly target tuition is $700, and the maximum two-year investment is $24,000 before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
+          "answer": "Tuition is $12,000 a year, or $24,000 for the two years, before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
         },
         {
           "question": "Can students work while in the program?",

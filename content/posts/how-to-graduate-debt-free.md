@@ -102,7 +102,7 @@ A few honest caveats belong next to that math:
 - Tuition is not the only cost. Books for some classes, a personal computer, housing, transportation and food are additional.
 - Earnings that go toward tuition are not available for rent and groceries, so plan the whole budget.
 
-The program also lists a monthly target tuition of $700 and an average net cost of about $4,500 a year, and notes that needs-based scholarships, studio work and apprenticeships lower the net cost for every student. According to the same page, 99% of students graduate debt free.
+Tuition is $12,000 a year. The program also lists an average net cost of about $4,500 a year, and notes that needs-based scholarships, studio work and apprenticeships lower the net cost for every student. According to the same page, 99% of students graduate debt free.
 
 The trade-off: Vertical Immersive is not a degree program. For students headed into careers that require a degree, it is not a replacement, though some graduates go on to further schooling like nursing or engineering later with a clearer plan. For students who want work experience and clarity first, it changes the debt equation substantially. You can read more about what students do each week on the [program overview](/vertical-immersive-program).
 

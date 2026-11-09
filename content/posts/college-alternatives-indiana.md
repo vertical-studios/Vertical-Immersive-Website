@@ -33,7 +33,7 @@ Here is the short version before we go option by option.
 | Military | Set by your enlistment contract | Paid by the service | Training, experience, education benefits | Yes |
 | Gap year | Usually 1 year | Anywhere from free to expensive | Whatever you build that year | Depends on your plan |
 | Straight to work | Open-ended | None | Paychecks and work history | Yes |
-| Vertical Immersive | 2 years, optional third | Max $24,000 for two years before earnings and aid; average net about $4,500 a year | Skills, resume, apprenticeship experience (not a degree) | Yes, in year two |
+| Vertical Immersive | 2 years | Max $24,000 for two years before earnings and aid; average net about $4,500 a year | Skills, resume, apprenticeship experience (not a degree) | Yes, in year two |
 
 ## Is a four-year college still worth it?
 
@@ -91,7 +91,6 @@ Here is how it works:
 
 - **Year one:** classes Tuesday through Friday in faith and life skills, workforce skills, business application and leadership. Students work with real clients from the first semester and explore career interests.
 - **Year two:** a 32-hour-per-week paid apprenticeship, plus classes on Fridays.
-- **Optional year three:** an advanced paid apprenticeship, a spot in the business incubator, or the ministry program.
 
 Students do not pick a major. They test-drive careers in areas like business, ministry, the arts, technology, healthcare, education and entrepreneurship, then build a personalized five-year plan. You can see where graduates have landed on the [career paths page](/career-paths).
 
