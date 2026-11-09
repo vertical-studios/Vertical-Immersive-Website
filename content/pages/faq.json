@@ -28,38 +28,38 @@
       "items": [
         {
           "title": "The program",
-          "body": "Schedule, majors, class size, degree.",
-          "linkLabel": "Go",
+          "body": "Schedule, majors, class size.",
+          "linkLabel": "Program questions",
           "linkHref": "#program"
         },
         {
           "title": "Cost and earning",
-          "body": "Tuition, net cost, working, aid.",
-          "linkLabel": "Go",
+          "body": "Tuition, net cost, earning.",
+          "linkLabel": "Cost questions",
           "linkHref": "#cost"
         },
         {
           "title": "Faith",
-          "body": "How central it is and what to expect.",
-          "linkLabel": "Go",
+          "body": "What to expect.",
+          "linkLabel": "Faith questions",
           "linkHref": "#faith"
         },
         {
           "title": "Admissions and visits",
-          "body": "Steps, tours, Visit Day, timing.",
-          "linkLabel": "Go",
+          "body": "Steps, tours, Visit Day.",
+          "linkLabel": "Admissions questions",
           "linkHref": "#admissions"
         },
         {
           "title": "Housing and life",
-          "body": "Where students live and how.",
-          "linkLabel": "Go",
+          "body": "Where students live.",
+          "linkLabel": "Housing questions",
           "linkHref": "#housing"
         },
         {
           "title": "After graduation",
-          "body": "Jobs, further school, outcomes.",
-          "linkLabel": "Go",
+          "body": "Jobs and further school.",
+          "linkLabel": "After graduation",
           "linkHref": "#after"
         }
       ]

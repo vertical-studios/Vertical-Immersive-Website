@@ -102,6 +102,21 @@
       ]
     },
     {
+      "_template": "imageText",
+      "heading": "What it costs, in plain numbers",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
+      "imageAlt": "Chart comparing the average annual net cost of Vertical Immersive with state schools and Christian universities",
+      "imageSide": "right",
+      "body": "Monthly target tuition is **$700**. The most you'll invest over two years is **$24,000**, before apprenticeship earnings, tuition assistance or scholarships. Because students earn while they learn, the average net cost is **about $4,500 a year**.\n\nCompare that with the $80,000 to $120,000 or more that four years at a traditional college often costs.",
+      "buttons": [
+        {
+          "label": "See the full cost breakdown",
+          "href": "/tuition",
+          "style": "primary"
+        }
+      ]
+    },
+    {
       "_template": "comparison",
       "heading": "Two very different ways to spend your next few years",
       "leftTitle": "The conventional path",
@@ -178,24 +193,6 @@
       ]
     },
     {
-      "_template": "testimonials",
-      "heading": "What graduates say",
-      "items": [
-        {
-          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
-          "name": "Lydia"
-        },
-        {
-          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
-          "name": "Nolan"
-        },
-        {
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
-          "name": "Michael"
-        }
-      ]
-    },
-    {
       "_template": "imageText",
       "heading": "Faith is the foundation, not an elective",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
@@ -217,17 +214,20 @@
       ]
     },
     {
-      "_template": "imageText",
-      "heading": "What it costs, in plain numbers",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
-      "imageAlt": "Chart comparing the average annual net cost of Vertical Immersive with state schools and Christian universities",
-      "imageSide": "right",
-      "body": "Monthly target tuition is **$700**. The most you'll invest over two years is **$24,000**, before apprenticeship earnings, tuition assistance or scholarships. Because students earn while they learn, the average net cost is **about $4,500 a year**.\n\nCompare that with the $80,000 to $120,000 or more that four years at a traditional college often costs.",
-      "buttons": [
+      "_template": "testimonials",
+      "heading": "What graduates say",
+      "items": [
         {
-          "label": "See the full cost breakdown",
-          "href": "/tuition",
-          "style": "primary"
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
+        },
+        {
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
+          "name": "Nolan"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
         }
       ]
     },
@@ -289,11 +289,6 @@
       "_template": "postList",
       "heading": "Straight answers from our blog",
       "limit": 3
-    },
-    {
-      "_template": "verse",
-      "text": "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us.",
-      "reference": "Ephesians 3:20"
     },
     {
       "_template": "ctaBanner",
