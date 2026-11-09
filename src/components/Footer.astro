@@ -35,7 +35,11 @@ const year = new Date().getFullYear();
         <span class="part">Part of Vertical Life</span>
         <ul>
           {settings.family.map((l: any) => (
-            <li><a href={l.href} target="_blank" rel="noopener">{l.label}</a></li>
+            <li>
+              <a href={l.href} target="_blank" rel="noopener" aria-label={l.label}>
+                {l.logo ? <img src={l.logo} alt={l.label} loading="lazy" height="36" width="140" /> : l.label}
+              </a>
+            </li>
           ))}
         </ul>
       </div>
@@ -53,7 +57,9 @@ const year = new Date().getFullYear();
   .subin { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 14px; }
   .part { font: 600 1.25rem/1 var(--font-display); text-transform: capitalize; }
   .sub ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 0; padding: 0; }
-  .sub a { display: inline-block; padding-block: 12px; font: 600 1.25rem/1 var(--font-display); color: var(--black); text-decoration: none; border-bottom: 3px solid transparent; }
+  .sub a { display: inline-flex; align-items: center; min-height: 48px; padding-block: 8px; font: 600 1.25rem/1 var(--font-display); color: var(--black); text-decoration: none; border-bottom: 3px solid transparent; }
+  .sub img { height: 46px; width: auto; display: block; }
+  @media (max-width: 600px) { .sub img { height: 30px; } .sub ul { gap: 0 16px; } .sub a { min-height: 44px; padding-block: 4px; } }
   .sub a:hover, .sub a:focus-visible { border-bottom-color: var(--yellow); }
   .addr { color: var(--muted-on-dark); max-width: 42ch; }
   .ctas { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }

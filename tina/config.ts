@@ -488,6 +488,7 @@ export default defineConfig({
             fields: [
               { type: "string", name: "label", label: "Label" },
               { type: "string", name: "href", label: "Link" },
+              { type: "image", name: "logo", label: "Logo" },
             ],
           },
           {

@@ -265,15 +265,18 @@
   "family": [
     {
       "label": "Vertical Life",
-      "href": "https://www.thevertical.life/"
+      "href": "https://www.thevertical.life/",
+      "logo": "/uploads/logos/vertical-life.webp"
     },
     {
       "label": "Vertical Studios",
-      "href": "https://www.verticalstudios.life/"
+      "href": "https://www.verticalstudios.life/",
+      "logo": "/uploads/logos/vertical-studios.webp"
     },
     {
       "label": "Vertical Wealth",
-      "href": "https://www.verticalwealth.life/"
+      "href": "https://www.verticalwealth.life/",
+      "logo": "/uploads/logos/vertical-wealth.webp"
     }
   ]
 }
