@@ -1,0 +1,85 @@
+{
+  "address": "10330 N Meridian St, Ste 300 | Indianapolis, IN 46290",
+  "locationNote": "Located north of Indianapolis in Carmel, just off I-465 and Meridian St.",
+  "applyUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+  "newsletterUrl": "https://api.leadconnectorhq.com/widget/form/v8XGWLWlQ08sNrgX4sIn",
+  "nav": [
+    {
+      "label": "About",
+      "links": [
+        { "label": "Vertical Values", "href": "/values" },
+        { "label": "Liberal Arts, STEM, or BEACON?", "href": "/beacon" },
+        { "label": "Career Paths", "href": "/career-paths" },
+        { "label": "Staff & Facilitators", "href": "/staff" },
+        { "label": "Admissions Process", "href": "/admissions-process" },
+        { "label": "Tuition", "href": "/tuition" },
+        { "label": "Housing", "href": "/housing" },
+        { "label": "Join Our Team", "href": "/join-our-team" }
+      ]
+    },
+    {
+      "label": "Programs",
+      "links": [
+        { "label": "What is BEACON Education?", "href": "/beacon" },
+        { "label": "Vertical Immersive Program", "href": "/vertical-immersive-program" },
+        { "label": "Makers Market", "href": "/makers-market" },
+        { "label": "High School Classes", "href": "/high-school" }
+      ]
+    },
+    {
+      "label": "Student Experience",
+      "links": [
+        { "label": "Student Life", "href": "/student-life" },
+        { "label": "Student Work", "href": "/student-work" },
+        { "label": "Career Paths", "href": "/career-paths" },
+        { "label": "Student Housing", "href": "/housing" }
+      ]
+    },
+    {
+      "label": "For Employers",
+      "links": [
+        { "label": "Hire a Student", "href": "/employers" },
+        { "label": "Build Your Talent Pipeline", "href": "/pipeline" }
+      ]
+    },
+    {
+      "label": "Resources",
+      "links": [
+        { "label": "Blog", "href": "/news-highlights" },
+        { "label": "Resources for Parents", "href": "/parents" },
+        { "label": "Resources for Students", "href": "/students" },
+        { "label": "For Homeschool Families", "href": "/homeschool" }
+      ]
+    },
+    {
+      "label": "Support Us",
+      "links": [
+        { "label": "Donate", "href": "/donate" },
+        { "label": "Be a Champion", "href": "/champions" },
+        { "label": "Mission Trip", "href": "/mission" }
+      ]
+    },
+    {
+      "label": "Events",
+      "links": [
+        { "label": "Visit Day", "href": "/visitday" },
+        { "label": "Upcoming Events", "href": "/events" }
+      ]
+    },
+    {
+      "label": "Contact",
+      "links": [
+        { "label": "Request Information", "href": "/contact-us" },
+        { "label": "Admissions Process", "href": "/admissions-process" },
+        { "label": "Schedule a Tour", "href": "/tour" },
+        { "label": "Book An Info Call", "href": "/call" }
+      ]
+    }
+  ],
+  "social": [
+    { "label": "Facebook", "href": "https://www.facebook.com/verticalimmersive" },
+    { "label": "YouTube", "href": "https://www.youtube.com/@verticalimmersive" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/vertical-immersive" },
+    { "label": "Instagram", "href": "https://www.instagram.com/verticalimmersive/" }
+  ]
+}

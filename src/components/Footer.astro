@@ -1,0 +1,41 @@
+---
+const { settings } = Astro.props;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer on-dark">
+  <div class="wrap grid">
+    <div>
+      <p class="tag">Prepare for<br />Immeasurably More</p>
+      <p class="addr">{settings.locationNote}<br />{settings.address}</p>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-primary" href="/tour">Schedule a Tour</a>
+      <a class="btn btn-secondary" href="/call">Book an Info Call</a>
+      <a class="btn btn-secondary" href={settings.applyUrl} target="_blank" rel="noopener">Apply Today</a>
+      <a class="news" href={settings.newsletterUrl} target="_blank" rel="noopener">Sign up for our newsletter &rarr;</a>
+    </div>
+  </div>
+  <div class="wrap base">
+    <span>&copy; {year} Vertical Immersive</span>
+    <ul>
+      {settings.social.map((s: any) => (
+        <li><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>
+      ))}
+    </ul>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--ink); color: var(--paper); padding-top: 80px; }
+  .grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: end; }
+  .tag { font-family: var(--font-display); font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 0.92; color: var(--yellow); margin: 0 0 24px; }
+  .addr { color: #bdbdbd; max-width: 42ch; }
+  .ctas { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+  .ctas .btn { width: 100%; justify-content: center; }
+  .news { color: var(--yellow); font-weight: 600; margin-top: 8px; text-decoration: none; }
+  .base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 40px 0; margin-top: 56px; border-top: 1px solid #2a2a2a; color: #9a9a9a; font-size: 0.9rem; }
+  .base ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
+  .base a { text-decoration: none; }
+  .base a:hover { color: var(--yellow); }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+</style>

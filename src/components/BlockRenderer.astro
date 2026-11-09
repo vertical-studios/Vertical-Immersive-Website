@@ -1,0 +1,34 @@
+---
+import Hero from "./blocks/Hero.astro";
+import Comparison from "./blocks/Comparison.astro";
+import ImageText from "./blocks/ImageText.astro";
+import People from "./blocks/People.astro";
+import Steps from "./blocks/Steps.astro";
+import Stats from "./blocks/Stats.astro";
+import Testimonials from "./blocks/Testimonials.astro";
+import RichText from "./blocks/RichText.astro";
+import CtaBanner from "./blocks/CtaBanner.astro";
+import Embed from "./blocks/Embed.astro";
+import Verse from "./blocks/Verse.astro";
+
+// Must match the template names in tina/config.ts
+const registry: Record<string, any> = {
+  hero: Hero,
+  comparison: Comparison,
+  imageText: ImageText,
+  people: People,
+  steps: Steps,
+  stats: Stats,
+  testimonials: Testimonials,
+  richText: RichText,
+  ctaBanner: CtaBanner,
+  embed: Embed,
+  verse: Verse,
+};
+
+const { blocks = [] } = Astro.props;
+---
+{blocks.map((b: any, i: number) => {
+  const Cmp = registry[b._template];
+  return Cmp ? <Cmp {...b} index={i} /> : null;
+})}

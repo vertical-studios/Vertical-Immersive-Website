@@ -1,0 +1,17 @@
+{
+  "title": "Thank You | Vertical Immersive",
+  "description": "Thanks for reaching out to Vertical Immersive.",
+  "noindex": true,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "You're all set",
+      "headline": "Thank You!",
+      "body": "We got your info and someone from our team will be in touch soon. In the meantime, see what our students are building.",
+      "buttons": [
+        { "label": "See Student Work", "href": "/student-work", "style": "primary" },
+        { "label": "Back to Home", "href": "/", "style": "secondary" }
+      ]
+    }
+  ]
+}

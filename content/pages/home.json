@@ -1,0 +1,208 @@
+{
+  "title": "Vertical Immersive | Christ-Centered College Alternative in Carmel, IN",
+  "description": "A two-year, Christ-centered college alternative near Carmel, IN. Do real work for real businesses, earn while you learn, and graduate debt free.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Debt-free, Christ-centered higher education.",
+      "headline": "Prepare for Immeasurably More.",
+      "body": "God wants to do immeasurably more in and through you. With hands-on immersive learning that's built around you, you'll uncover your calling and step boldly into your future.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Come to a Visit Day",
+          "href": "/visitday",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "comparison",
+      "heading": "Do real work for real businesses, starting your first semester.",
+      "leftTitle": "The Conventional Path",
+      "leftNote": "4+ years",
+      "leftItems": [
+        "Focus on obtaining a degree",
+        "Pick a major",
+        "Follow a pre-set plan",
+        "Graduate with college debt",
+        "Try to find a job in your field"
+      ],
+      "rightTitle": "Vertical Immersive",
+      "rightNote": "2 years",
+      "rightItems": [
+        "Focus on spiritual growth and discipleship",
+        "Figure out how you're wired and what you love doing",
+        "Learning path built around you",
+        "Paid apprenticeship opportunities doing real work",
+        "Graduate with real work experience and a professional network"
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Built for young adults who...",
+      "bullets": [
+        "Want responsibility, not lectures.",
+        "Are ready to take ownership of their future.",
+        "Desire deeper connection with Christ.",
+        "Care more about impact than checking boxes.",
+        "Are willing to step into challenge and growth."
+      ],
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
+      "imageAlt": "Vertical Immersive students working together",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Apply Today",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "people",
+      "heading": "Uncover Your Calling",
+      "body": "When we re-order our lives around God and what He wants to accomplish through us, things start to fall into place. Our students are test-driving career paths in business, ministry, the arts, technology, healthcare, education, and entrepreneurship. Whether you have no idea what you want to do or already have a path in mind, you'll build a plan to move forward and the workforce skills you'll need in any career.",
+      "items": [
+        {
+          "name": "Chaya",
+          "caption": "Project Management",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/15c082a4-5b1a-4afb-b8d8-b25b97a0de09/chaya.png"
+        },
+        {
+          "name": "Sawyer",
+          "caption": "Ministry",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b4f95c69-8e9d-4e5a-bf1e-7d0a7be65fa2/sawyer.png"
+        },
+        {
+          "name": "Sophia",
+          "caption": "Business and Marketing",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6c9ae522-ae71-4916-8918-d5dc7a8bedec/sophia.png"
+        },
+        {
+          "name": "Victoria",
+          "caption": "Costume Design",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8f13b527-dd4b-427a-aa39-074f2752d3c2/victoria.png"
+        },
+        {
+          "name": "Noah",
+          "caption": "Videography",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c56ee21a-fdb2-4441-b732-224565c747c1/noah.png"
+        },
+        {
+          "name": "Alea",
+          "caption": "Experiential Design",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d2b014db-83bd-4214-90f7-afd3eb97b216/alea.png"
+        },
+        {
+          "name": "Carson",
+          "caption": "Digital Marketing",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/acf16240-ffb8-4da7-a6be-f1c582067789/carson.png"
+        },
+        {
+          "name": "Shiloh",
+          "caption": "Finance",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c7fa2530-f984-43d1-9422-cdcf701a8d4a/shiloh.png"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "See More Student Paths",
+          "href": "/career-paths",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Real work, real success.",
+      "body": "Hear from one of our graduates and see how she built a career doing what she loves.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/877ec4ec-be25-4d96-aa93-f12a224ded80/at%2Bpeak%2Bof%2Bthe%2Bmountain%2C%2Banother%2Bmountain%2Brange%2Bvisible%2Bin%2Bsoft%2Bfocus%2Bbackground.jpeg",
+      "buttons": [
+        {
+          "label": "Read Lydia's Story",
+          "href": "/lydias-story",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "steps",
+      "heading": "Admissions Process",
+      "items": [
+        "Request and fill out an application",
+        "Tour and interview",
+        "Enroll for classes"
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Apply Today",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+          "style": "secondary"
+        },
+        {
+          "label": "College Visit Days",
+          "href": "/visitday",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Don't just get an education. Become a light.",
+      "tone": "dark",
+      "body": "**Liberal Arts or STEM?** The creative path or the technical one. But what if your calling is bigger than a box? What if your purpose is to shine a light so bright it illuminates the path for others?\n\n**Vertical Immersive is the world's first BEACON center.**\n\n* **B**usiness\n* **E**ntrepreneurship\n* **A**I fluency\n* **C**ommunications\n* **O**perations\n* **N**etworking",
+      "buttons": [
+        {
+          "label": "BEACON vs STEM / Liberal Arts",
+          "href": "/beacon",
+          "style": "primary"
+        },
+        {
+          "label": "Curriculum",
+          "href": "/vertical-immersive-program",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "verse",
+      "text": "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us.",
+      "reference": "Ephesians 3:20"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Prepare for Immeasurably More",
+      "body": "Come see the space, meet the staff, and get your questions answered.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book an Info Call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

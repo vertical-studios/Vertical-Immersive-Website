@@ -1,0 +1,62 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  noindex?: boolean;
+  settings: any;
+  schema?: Record<string, unknown>;
+}
+const { title, description, noindex, settings, schema } = Astro.props;
+const canonical = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", Astro.site);
+const ogImage =
+  "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6a1a04993eedf44cc48d9386/1780090009717/Vertical+Immersive+FB+Cover.png?format=1500w";
+// Existing Vertical Immersive tag manager container (it fires GA4 G-V82JG2ZTW4).
+const GTM_ID = import.meta.env.PUBLIC_GTM_ID || "GTM-WZ9MGJW9";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Vertical Immersive" />
+    <meta property="og:title" content={title} />
+    {description && <meta property="og:description" content={description} />}
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d0d0d" />
+    <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420181407-7LZ3AP7LRSVW4MXXNL4P/favicon.ico?format=100w" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.squarespace-cdn.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
+
+    <!-- Analytics only fire on the real domain, so previews never pollute GA4. -->
+    <script is:inline define:vars={{ GTM_ID }}>
+      if (/(^|\.)verticalimmersive\.life$/.test(location.hostname)) {
+        (function (w, d, s, l, i) {
+          w[l] = w[l] || []; w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+          var f = d.getElementsByTagName(s)[0], j = d.createElement(s);
+          j.async = true; j.src = "https://www.googletagmanager.com/gtm.js?id=" + i;
+          f.parentNode.insertBefore(j, f);
+        })(window, document, "script", "dataLayer", GTM_ID);
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header settings={settings} />
+    <main id="main"><slot /></main>
+    <Footer settings={settings} />
+  </body>
+</html>

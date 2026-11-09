@@ -1,0 +1,82 @@
+{
+  "title": "Visit Day | Vertical Immersive",
+  "description": "Spend a day at Vertical Immersive: sit in on classes, meet students and have lunch on us. RSVP for the next Visit Day.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Debt-free, Christ-centered higher education.",
+      "headline": "RSVP for Visit Day",
+      "body": "See what it's like at Vertical Immersive, a Christ-centered higher education program where students prepare for immeasurably more.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
+      "buttons": [
+        {
+          "label": "RSVP Now",
+          "href": "#rsvp",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "At Visit Day you will...",
+      "bullets": [
+        "Meet staff and facilitators and see how core values are woven into every class.",
+        "Ask real students about coursework, fellowship, mission trips, and apprenticeships.",
+        "Tour our immersive learning environment and enjoy lunch on us.",
+        "Hear from leaders in business, ministry, and entrepreneurship."
+      ],
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
+      "imageAlt": "Visitors in conversation during a Vertical Immersive workshop",
+      "imageSide": "left"
+    },
+    {
+      "_template": "richText",
+      "heading": "Upcoming Visit Days",
+      "tone": "yellow",
+      "body": "* December 2, 2026\n* February 24, 2027\n* April 28, 2027"
+    },
+    {
+      "_template": "embed",
+      "heading": "Save your spot",
+      "kind": "booking",
+      "widgetId": "35iajGQxu3oIK5mtTenx",
+      "height": 900,
+      "anchor": "rsvp"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "What our alumni are saying",
+      "items": [
+        {
+          "name": "Nolan",
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!"
+        },
+        {
+          "name": "Lydia",
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive."
+        },
+        {
+          "name": "Michael",
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Don't want to wait to learn more?",
+      "buttons": [
+        {
+          "label": "Schedule an Info Call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "Book a Tour",
+          "href": "/tour",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

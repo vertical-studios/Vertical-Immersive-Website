@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/about-1", "destination": "/values", "permanent": true },
+    { "source": "/programs", "destination": "/vertical-immersive-program", "permanent": true },
+    { "source": "/student-experience", "destination": "/student-life", "permanent": true },
+    { "source": "/for-employers", "destination": "/employers", "permanent": true },
+    { "source": "/resources", "destination": "/news-highlights", "permanent": true },
+    { "source": "/support", "destination": "/donate", "permanent": true },
+    { "source": "/events-1", "destination": "/events", "permanent": true },
+    { "source": "/contact", "destination": "/contact-us", "permanent": true },
+    { "source": "/cart", "destination": "/", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/_astro/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}

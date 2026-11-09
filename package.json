@@ -1,0 +1,24 @@
+{
+  "name": "vertical-immersive-site",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "tinacms dev -c \"astro dev\"",
+    "dev:site": "astro dev",
+    "build": "node scripts/build.mjs",
+    "preview": "astro preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tinacms/cli": "^4.0.5",
+    "astro": "^7.4.8",
+    "marked": "^18.1.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tinacms": "^3.15.2"
+  },
+  "type": "module",
+  "private": true
+}

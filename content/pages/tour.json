@@ -1,0 +1,48 @@
+{
+  "title": "Schedule a Campus Tour | Vertical Immersive",
+  "description": "Book a 45-minute tour, usually Thursdays from 10 to 2. Meet the staff, see the space and get your questions answered.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Debt-free, Christ-centered higher education.",
+      "headline": "Book a Tour",
+      "body": "Come and see the Vertical Immersive program in person. Tours are 45 minutes, given by one or more of our staff members, at our campus in Carmel just off I-465 and US-31.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg"
+    },
+    {
+      "_template": "embed",
+      "heading": "Pick a time",
+      "kind": "booking",
+      "widgetId": "bRSECyBy5dQQeP0EULtF",
+      "height": 900,
+      "body": "Don't see a time that works? Email explore@thevertical.life or use our contact form."
+    },
+    {
+      "_template": "steps",
+      "heading": "Admissions Process",
+      "items": [
+        "Request and fill out an application",
+        "Tour and interview",
+        "Enroll for classes"
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a Tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Apply Today",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+          "style": "secondary"
+        },
+        {
+          "label": "College Visit Days",
+          "href": "/visitday",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

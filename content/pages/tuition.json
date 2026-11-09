@@ -1,0 +1,77 @@
+{
+  "title": "Tuition and Net Cost | Vertical Immersive",
+  "description": "Average net cost is about $4,500 a year after paid apprenticeship income, versus $80,000+ for a four-year degree. See the full breakdown.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Investment in Your Future",
+      "body": "Average net cost of about $4,500 a year, with paid apprenticeships that can offset most or all of tuition.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png"
+    },
+    {
+      "_template": "richText",
+      "heading": "How our program pays for itself",
+      "tone": "light",
+      "body": "### Year One: Foundation Building\n\n* Full-time immersive learning experience\n* Focus on spiritual development, business fundamentals, and professional development\n* Students prepare for and secure paid apprenticeships for Year Two\n* Opportunity to secure part-time work paying $5,000 to $11,000\n\n### Year Two: Paid Apprenticeship\n\n* 32 hours per week of paid work experience\n* Estimated take-home pay: $12,000 to $19,000\n* Earnings can offset most or all of tuition costs\n* Build professional experience and your resume while learning\n\n### Optional Year Three: Paid Apprenticeship\n\n* Continue with an advanced paid apprenticeship or join our business incubator\n* Estimated take-home pay: $12,000 to $19,000\n* Launch directly into career opportunities"
+    },
+    {
+      "_template": "stats",
+      "items": [
+        {
+          "value": "$4,500",
+          "label": "Average net cost per year"
+        },
+        {
+          "value": "$700",
+          "label": "Monthly target tuition"
+        },
+        {
+          "value": "$24K",
+          "label": "Max 2-year investment, before earnings and aid"
+        },
+        {
+          "value": "99%",
+          "label": "Students graduating debt free"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Investment comparison",
+      "body": "Traditional four-year colleges often cost $80,000 to $120,000 or more. At Vertical Immersive, your max investment for two years, before apprenticeship earnings, tuition assistance, or scholarships, is $24,000.\n\nOur scheduling lets every student work up to 25 hours a week outside first-year programming to offset monthly tuition. All students also see a lower net cost through needs-based scholarships, studio work, and apprenticeships.\n\n_Additional expenses may include books for some classes, a personal computer, housing, transportation, and food. Separate men's and women's housing is available._",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
+      "imageAlt": "Chart comparing average annual net cost: Vertical Immersive versus state schools, major Christian universities, and affordable Christian colleges",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Student Housing",
+          "href": "/housing",
+          "style": "secondary"
+        },
+        {
+          "label": "Program Overview",
+          "href": "/vertical-immersive-program",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Schedule your visit",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule Now",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book an Info Call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

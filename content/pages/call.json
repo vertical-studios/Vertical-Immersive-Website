@@ -1,0 +1,64 @@
+{
+  "title": "Book a 15-Minute Info Call | Vertical Immersive",
+  "description": "Not ready to visit? Book a free 15-minute call and get straight answers on cost, faith, outcomes and fit.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "headline": "Got Questions?",
+      "body": "Schedule a 15-minute call with our recruitment team to ask questions and talk about what your time at Vertical Immersive could be like."
+    },
+    {
+      "_template": "embed",
+      "heading": "Book your call",
+      "kind": "booking",
+      "widgetId": "oMh0oPLztEdg5tYpfSK8",
+      "height": 800
+    },
+    {
+      "_template": "testimonials",
+      "heading": "What our alumni are saying",
+      "items": [
+        {
+          "name": "Nolan",
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!"
+        },
+        {
+          "name": "Lydia",
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive."
+        },
+        {
+          "name": "Michael",
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!"
+        }
+      ]
+    },
+    {
+      "_template": "stats",
+      "items": [
+        {
+          "value": "11:1",
+          "label": "Student to facilitator ratio"
+        },
+        {
+          "value": "2",
+          "label": "Years to graduate"
+        },
+        {
+          "value": "3",
+          "label": "Pathways to choose"
+        },
+        {
+          "value": "99%",
+          "label": "Students graduating debt free"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Vertically align your life with God and fully immerse into the life you want.",
+      "tone": "light",
+      "body": "At Vertical Immersive you'll be prepared to influence people around the world in business, ministry, and missions. Our hands-on approach prepares you for the real world in ways other educational settings simply can't. If you're yearning for something extraordinary, take a look at life through the lens of immersive learning."
+    }
+  ]
+}

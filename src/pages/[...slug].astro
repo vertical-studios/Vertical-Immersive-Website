@@ -1,0 +1,39 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import Base from "../layouts/Base.astro";
+import BlockRenderer from "../components/BlockRenderer.astro";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages");
+  return pages.map((p) => ({
+    params: { slug: p.id === "home" ? undefined : p.id },
+    props: { page: p.data },
+  }));
+}
+
+const { page } = Astro.props as { page: any };
+const settings = (await getEntry("settings", "site"))!.data as any;
+const isHome = !Astro.params.slug;
+
+const schema = isHome
+  ? {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      name: "Vertical Immersive",
+      url: "https://verticalimmersive.life",
+      description: page.description,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "10330 N Meridian St, Ste 300",
+        addressLocality: "Indianapolis",
+        addressRegion: "IN",
+        postalCode: "46290",
+        addressCountry: "US",
+      },
+      sameAs: settings.social.map((s: any) => s.href),
+    }
+  : undefined;
+---
+<Base title={page.title} description={page.description} noindex={page.noindex} settings={settings} schema={schema}>
+  <BlockRenderer blocks={page.blocks} />
+</Base>
