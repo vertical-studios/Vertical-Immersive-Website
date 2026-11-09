@@ -5,7 +5,7 @@ import PostCard from "../../components/PostCard.astro";
 import Faq from "../../components/blocks/Faq.astro";
 import { getPosts, postUrl, readingTime, formatDate, type Post } from "../../lib/posts";
 import { sized, srcset } from "../../lib/img";
-import { richText } from "../../lib/richtext";
+import { plainText } from "../../lib/richtext";
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -24,7 +24,9 @@ const related = [
 
 const site = "https://verticalimmersive.life";
 const url = `${site}${postUrl(post)}`;
-const strip = (md: string) => richText(md).replace(/<[^>]+>/g, "").trim();
+// Keep <title> within ~65 chars: drop the brand suffix when the headline is long.
+const SUFFIX = " | Vertical Immersive";
+const pageTitle = d.title.length + SUFFIX.length <= 65 ? d.title + SUFFIX : d.title;
 const schema: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
@@ -36,6 +38,7 @@ const schema: Record<string, unknown>[] = [
     author: { "@type": "Organization", name: d.author, url: site },
     publisher: {
       "@type": "EducationalOrganization",
+      "@id": `${site}/#organization`,
       name: "Vertical Immersive",
       url: site,
       logo: {
@@ -43,7 +46,10 @@ const schema: Record<string, unknown>[] = [
         url: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w",
       },
     },
-    mainEntityOfPage: url,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    url,
+    articleSection: d.category,
+    inLanguage: "en-US",
     ...(d.image ? { image: sized(d.image, 1500) } : {}),
   },
   {
@@ -63,13 +69,13 @@ if (d.faqs?.length) {
     mainEntity: d.faqs.map((f) => ({
       "@type": "Question",
       name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: strip(f.answer) },
+      acceptedAnswer: { "@type": "Answer", text: plainText(f.answer) },
     })),
   });
 }
 ---
 <Base
-  title={`${d.title} | Vertical Immersive`}
+  title={pageTitle}
   description={d.description}
   settings={settings}
   schema={schema}

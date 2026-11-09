@@ -2,7 +2,7 @@
 import { getCollection, getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
 import BlockRenderer from "../components/BlockRenderer.astro";
-import { richText } from "../lib/richtext";
+import { plainText } from "../lib/richtext";
 import { sized } from "../lib/img";
 
 export async function getStaticPaths() {
@@ -18,17 +18,22 @@ const settings = (await getEntry("settings", "site"))!.data as any;
 const isHome = !Astro.params.slug;
 const SITE = "https://verticalimmersive.life";
 const blocks: any[] = page.blocks || [];
-const strip = (md: string) => richText(md).replace(/<[^>]+>/g, "").trim();
 const faqItems = blocks.filter((b) => b._template === "faq").flatMap((b) => b.items || []);
 const heroImage = blocks.find((b) => b._template === "hero" && b.image)?.image;
 
+const LOGO =
+  "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w";
 const orgSchema = isHome
   ? {
       "@context": "https://schema.org",
       "@type": "EducationalOrganization",
+      "@id": `${SITE}/#organization`,
       name: "Vertical Immersive",
-      url: "https://verticalimmersive.life",
+      url: `${SITE}/`,
       description: page.description,
+      logo: LOGO,
+      ...(heroImage ? { image: sized(heroImage, 1500) } : {}),
+      email: "explore@thevertical.life",
       address: {
         "@type": "PostalAddress",
         streetAddress: "10330 N Meridian St, Ste 300",
@@ -37,12 +42,27 @@ const orgSchema = isHome
         postalCode: "46290",
         addressCountry: "US",
       },
+      areaServed: [
+        { "@type": "City", name: "Carmel, Indiana" },
+        { "@type": "State", name: "Indiana" },
+      ],
       sameAs: settings.social.map((s: any) => s.href),
+    }
+  : undefined;
+const websiteSchema = isHome
+  ? {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": `${SITE}/#website`,
+      name: "Vertical Immersive",
+      url: `${SITE}/`,
+      publisher: { "@id": `${SITE}/#organization` },
     }
   : undefined;
 
 const schema: Record<string, unknown>[] = [];
 if (orgSchema) schema.push(orgSchema);
+if (websiteSchema) schema.push(websiteSchema);
 if (!isHome) {
   schema.push({
     "@context": "https://schema.org",
@@ -60,7 +80,7 @@ if (faqItems.length) {
     mainEntity: faqItems.map((f: any) => ({
       "@type": "Question",
       name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: strip(f.answer) },
+      acceptedAnswer: { "@type": "Answer", text: plainText(f.answer) },
     })),
   });
 }

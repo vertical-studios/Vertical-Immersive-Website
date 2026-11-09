@@ -14,7 +14,7 @@ const schema = {
   "@type": "Blog",
   name: "Vertical Immersive Blog",
   url: `${site}/blog`,
-  publisher: { "@type": "EducationalOrganization", name: "Vertical Immersive", url: site },
+  publisher: { "@type": "EducationalOrganization", "@id": `${site}/#organization`, name: "Vertical Immersive", url: site },
   blogPost: posts.map((p) => ({
     "@type": "BlogPosting",
     headline: p.data.title,
@@ -24,7 +24,7 @@ const schema = {
 };
 ---
 <Base
-  title="Blog: College Alternatives, Calling and Careers | Vertical Immersive"
+  title="College Alternatives Blog for Families | Vertical Immersive"
   description="Straight answers for students and parents weighing college, cost, calling and career, from the team at Vertical Immersive in Carmel, Indiana."
   settings={settings}
   schema={schema}
@@ -37,8 +37,9 @@ const schema = {
     </div>
   </section>
 
-  <section class="section list">
+  <section class="section list" aria-labelledby="all-articles">
     <div class="wrap">
+      <h2 id="all-articles" class="visually-hidden">All articles</h2>
       {used.length > 1 && (
         <div class="filters" role="group" aria-label="Filter by topic">
           <button class="chip" aria-pressed="true" data-filter="all">All</button>
@@ -68,6 +69,7 @@ const schema = {
   .intro h1 { font-size: clamp(3rem, 7vw, 5.5rem); max-width: 16ch; }
   .lede { color: #e2e2e2; }
   .list { background: var(--paper-2); }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
   .chip { border: 2px solid var(--ink); background: transparent; border-radius: 999px; padding: 8px 18px; font: 600 0.92rem/1 var(--font-body); cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--ink); color: var(--yellow); }

@@ -22,3 +22,20 @@ export function richText(md?: string | null): string {
   if (!md || typeof md !== "string") return "";
   return marked.parse(md, { async: false }) as string;
 }
+
+// Plain text for JSON-LD (FAQPage answers etc.): strip tags and decode the
+// entities marked emits, so Google sees "don't", not "don&#39;t".
+const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+export function plainText(md?: string | null): string {
+  return richText(md)
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&(#x?[0-9a-f]+|[a-z]+);/gi, (m, e: string) => {
+      if (e[0] === "#") {
+        const code = e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+        return Number.isFinite(code) ? String.fromCodePoint(code) : m;
+      }
+      return ENTITIES[e.toLowerCase()] ?? m;
+    })
+    .replace(/\s+/g, " ")
+    .trim();
+}

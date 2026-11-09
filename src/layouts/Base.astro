@@ -33,9 +33,10 @@ const GTM_ID = import.meta.env.PUBLIC_GTM_ID || "GTM-WZ9MGJW9";
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
     <link rel="canonical" href={canonical} />
-    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"} />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Vertical Immersive" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={title} />
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
@@ -45,6 +46,8 @@ const GTM_ID = import.meta.env.PUBLIC_GTM_ID || "GTM-WZ9MGJW9";
     <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420181407-7LZ3AP7LRSVW4MXXNL4P/favicon.ico?format=100w" />
     <link rel="alternate" type="application/rss+xml" title="Vertical Immersive Blog" href="/rss.xml" />
     <link rel="preconnect" href="https://use.typekit.net" crossorigin />
+    <!-- The kit CSS @imports p.typekit.net (license ping); warm that hop too. -->
+    <link rel="preconnect" href="https://p.typekit.net" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://images.squarespace-cdn.com" />
