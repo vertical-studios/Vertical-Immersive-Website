@@ -21,6 +21,11 @@
       "heading": "Staff",
       "items": [
         {
+          "name": "Susan Rozzi",
+          "caption": "Chief Executive Officer",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ec0cb11b-5173-4dc6-8989-9b0d15d5083d/susan1.png"
+        },
+        {
           "name": "Brian Wheeler",
           "caption": "Chief Vision Officer",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/13c9fa04-e53d-4d8d-8670-f28d2b8766f9/brian1.png"
@@ -29,11 +34,6 @@
           "name": "Kaitlyn Smith",
           "caption": "Chief Operations Officer",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/73f1d9c3-a77c-4740-9d48-7443ef9aa14a/kaitlyn1.png"
-        },
-        {
-          "name": "Susan Rozzi",
-          "caption": "Chief Executive Officer",
-          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ec0cb11b-5173-4dc6-8989-9b0d15d5083d/susan1.png"
         },
         {
           "name": "Carinne Terry",

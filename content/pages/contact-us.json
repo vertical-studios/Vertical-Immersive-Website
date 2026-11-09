@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Request information",
-      "body": "Ask a question, set up a virtual admissions interview or request a tour time outside our regular schedule. Send the form and our team will follow up.",
+      "body": "Ask a question, set up a virtual admissions interview or request a tour time outside our regular schedule. Send the form and our team will follow up. Prefer email? Write to explore@thevertical.life. Our campus is at 10330 N Meridian St, Suite 300, Carmel, Indiana.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -28,7 +28,7 @@
     },
     {
       "_template": "embed",
-      "heading": "Or book a tour now",
+      "heading": "Prefer to book a tour now?",
       "kind": "booking",
       "widgetId": "bRSECyBy5dQQeP0EULtF",
       "height": 900,

@@ -37,7 +37,7 @@
     {
       "_template": "cards",
       "heading": "Champion giving levels",
-      "body": "Give once or pledge monthly. Either way, you're building the foundation our students stand on. Gifts go to the Vertical Immersive Foundation through Givebutter, so it's simple.",
+      "body": "Give once or pledge monthly. Either way, you're building the foundation our students stand on. Gifts go to the Vertical Immersive Foundation through Givebutter.",
       "tone": "light",
       "anchor": "ways",
       "items": [
@@ -111,7 +111,7 @@
         },
         {
           "title": "Mission trips",
-          "body": "Every student raises funds for our annual mission trip. The next one is Greece in March 2027, at $3,000 per student. Help them get there.",
+          "body": "Students who join our mission trip raise funds for it. The next one is Greece in March 2027, at $3,000 per student. Help them get there.",
           "linkLabel": "Support a student",
           "linkHref": "https://givebutter.com/verticalmissions/allmissions"
         }
@@ -119,7 +119,7 @@
     },
     {
       "_template": "imageText",
-      "heading": "Pour a lasting legacy into the Kingdom",
+      "heading": "Leave a lasting gift",
       "body": "You can give cash, stocks, bonds, real estate or donor-advised funds. We'll direct it to any of the areas above, use it where the need is greatest, or set it aside as an endowment. You choose.\n\nYou can also give a scholarship in memory of someone you love, and ask to help choose the student who receives it.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "imageAlt": "Vertical Immersive students gathered together",
@@ -136,7 +136,7 @@
       "_template": "richText",
       "heading": "What your giving has built",
       "tone": "dark",
-      "body": "Here's what Champions like you have already made possible:\n\n* 12 websites and marketing campaigns launched for small nonprofits\n* 3 testimonial videos to help ministries share their stories\n* A full marketing plan developed and carried out for a startup company\n* Students sent on international mission trips, including Morocco\n* Our first Vertical Teen Conference, equipping students to lead boldly\n* Multiple graduates placed in full-time roles at faith-focused companies\n* A student who pursued full-time ministry and is now in seminary\n* Over 100 young entrepreneurs (ages 6 to 17) trained through our [Makers Market](/makers-market)"
+      "body": "Here's what Champions like you have already made possible:\n\n* 12 websites and marketing campaigns launched for small nonprofits\n* 3 testimonial videos to help ministries share their stories\n* A full marketing plan developed and carried out for a startup company\n* Students sent on international mission trips\n* The 2024 Vertical Life Teen Summit, planned and produced by our students\n* Multiple graduates hired into full-time roles at faith-focused companies\n* A student who pursued full-time ministry and is now in seminary\n* Over 100 young entrepreneurs (ages 6 to 17) trained through our [Makers Market](/makers-market)"
     },
     {
       "_template": "ctaBanner",

@@ -10,7 +10,7 @@ faqs:
   - question: "Is immersive learning a good fit for students who haven't chosen a field yet?"
     answer: "Often, yes. Immersive programs put students in front of many career paths quickly, with access to professionals working in those fields. Students learn their strengths, then test-drive careers through real project work, which beats guessing at a major."
   - question: "How does Vertical Immersive personalize the experience?"
-    answer: "From the first semester, students work with mentors who help them identify their strengths, interests and potential career fits. Students build a personalized 5-year plan, and most start working in their chosen field during year two, many through a paid apprenticeship they secure with coaching from our team."
+    answer: "From the first semester, students work with mentors who help them identify their strengths, interests and potential career fits. Students build a personalized five-year plan, and most start working in their chosen field during year two, many through a paid apprenticeship they secure with coaching from our team."
   - question: "Is immersive learning right for every student?"
     answer: "Not always. Some students thrive in academic settings, and some careers require a specific degree or certification. For students who learn best by doing and want real responsibility now, immersive learning can be a faster path to direction."
 ---
@@ -39,7 +39,7 @@ How many times have you heard a teen say they plan to be a YouTuber, a streamer 
 
 In many traditional programs, hundreds of students follow identical curricula regardless of their strengths and interests. We build a personal plan for each one.
 
-That starts with individualized coaching and professional mentorship. From day one at Vertical Immersive, your student works closely with advisors who help them identify natural strengths, interests and possible career fits, and they build a personalized 5-year plan. Those relationships continue throughout the program as your student sharpens their direction.
+That starts with individualized coaching and professional mentorship. From day one at Vertical Immersive, your student works closely with advisors who help them identify natural strengths, interests and possible career fits, and they build a personalized five-year plan. Those relationships continue throughout the program as your student sharpens their direction.
 
 **Students can consider multiple career fields before specializing.** Instead of committing right away to a narrow major, they test-drive different areas through project work, job shadowing and informational interviews. We maintain a network of professionals, our [champions](/champions), who offer apprenticeships, hire graduates, teach classes, open their spaces and sponsor mission work. They support our students because they believe empowering the next generation creates immeasurable impact. Your student will meet these professionals at our events, which introduces them to careers they might not have known about. Our [career paths](/career-paths) page shows the range.
 
@@ -63,8 +63,8 @@ Clarity builds confidence. Once your child has delivered real work for a real cl
 
 Psychologists call it "career self-efficacy": confidence in your ability to succeed in a chosen field. It tends to reinforce itself through greater persistence and better performance.
 
-Parents tell us that seeing their child find genuine passion and purpose is worth more to them than a prestigious college name. **Imagine your child not just following a path, but pursuing a calling with their whole heart.**
+Parents tell us that seeing their child find genuine passion and purpose matters more to them than anything else. **Imagine your child not just following a path, but pursuing a calling with their whole heart.**
 
 Is immersive learning right for every student? We'd be the first to say no. Some thrive in theoretical, academic environments, and certain careers require a specific certification or degree. But if your child learns by doing and wants real responsibility now, immersive learning offers a faster, clearer path to purpose and the skills to pursue it.
 
-If your student is ready for more responsibility, not less, this could be the step you've been praying for. [Schedule a tour](/tour).
+If your student is ready for more responsibility, not less, come see it for yourself. [Schedule a tour](/tour).

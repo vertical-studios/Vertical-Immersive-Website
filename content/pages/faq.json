@@ -69,15 +69,15 @@
       "items": [
         {
           "question": "What is Vertical Immersive?",
-          "answer": "A two-year, Christ-centered immersive program in Carmel, Indiana, for young adults after high school who are ready for real responsibility. Year one combines discipleship, life skills, field trips and classes with real client projects from your first semester. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship, with classes on Fridays. It's demanding by design, and our mentors expect a lot. See [how the program works](/vertical-immersive-program)."
+          "answer": "A two-year, Christ-centered immersive program in Carmel, Indiana, for young adults after high school who are ready for real responsibility. Year one combines discipleship, life skills, field trips and classes with real client projects from your first semester. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship, with classes on Fridays. It's demanding by design, with a capstone to present every semester. See [how the program works](/vertical-immersive-program)."
         },
         {
           "question": "Is Vertical Immersive a college degree?",
           "answer": "No. Vertical Immersive is not a degree program, and we'd rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
         {
-          "question": "Is it accredited?",
-          "answer": "Vertical Immersive awards a Foundations Certificate, not a degree. If accreditation or transfer credit matters for your plans, ask us on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
+          "question": "Is it accredited? Will credits transfer?",
+          "answer": "Vertical Immersive awards a Foundations Certificate, not a degree, so don't plan on it working like credits from an accredited university. If accreditation or transfer credit matters for your plans, ask us directly on a [15-minute call](/call) and we'll walk you through exactly what the program does and doesn't include."
         },
         {
           "question": "How many hours a week is the program?",
@@ -115,12 +115,16 @@
           "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
         },
         {
+          "question": "What does year-two tuition cover?",
+          "answer": "Year two averages about 10 program hours a week, which leaves room for your apprenticeship. Tuition covers Friday classes each semester, including Introduction to Entrepreneurship, Tech Tools and User Experience, Sales and Business Development, Innovation and Product Design, and coaching courses for your apprenticeship and career. Our team coaches you through your apprenticeship search and keeps coaching you once you're on the job. Each apprenticeship starts with defined goals, reviewed at the midpoint and at the end, and the year closes with a capstone presentation on your growth and what you learned."
+        },
+        {
           "question": "Are there scholarships?",
           "answer": "Yes. Needs-based scholarships, studio work and apprenticeships lower the net cost for every student. Ask about scholarships and payment details on a [15-minute call](/call)."
         },
         {
           "question": "What isn't included in tuition?",
-          "answer": "Books for some classes, a personal computer, housing, transportation and food. See the [cost breakdown](/tuition)."
+          "answer": "Books for some classes, a personal computer, housing, transportation and food. The mission trip is optional, and students who go fundraise $3,000 for it (see the [Greece trip](/mission)). See the [cost breakdown](/tuition)."
         },
         {
           "question": "Can we use college savings for Vertical Immersive?",
@@ -162,7 +166,7 @@
         },
         {
           "question": "Who is the program for?",
-          "answer": "Young adults finishing high school, or recently graduated, who want responsibility, not lectures. They're ready to do real work for real clients, pursue a paid apprenticeship, learn from mentors who expect a lot and grow in their faith. Homeschool, public school and private school grads are all welcome."
+          "answer": "Young adults finishing high school, or recently graduated, who want responsibility, not lectures. They're ready to do real work for real clients, present a capstone every semester, pursue a paid apprenticeship and grow in their faith. Homeschool, public school and private school grads are all welcome."
         },
         {
           "question": "How do tours work?",
@@ -178,7 +182,7 @@
         },
         {
           "question": "When does the next semester start?",
-          "answer": "Dates for the next semester are shared during your tour and after acceptance. The fastest way to get current dates is a [15-minute call](/call)."
+          "answer": "For Fall 2026, orientation was August 17 and the first day of classes was August 19. We'll confirm Fall 2027 dates on your tour or a [15-minute call](/call)."
         }
       ],
       "anchor": "admissions"
@@ -212,7 +216,7 @@
       "items": [
         {
           "question": "Will I get a job?",
-          "answer": "We can't promise you a job, and we won't. Most students start working in their chosen field during year two, and that often leads to a full-time job at graduation or a business of their own. Graduates work in marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+          "answer": "We can't promise you a job, and we won't. Most students start working in their chosen field during year two, and for some that leads to a full-time job at graduation or a business of their own. Graduates have gone on to roles such as administrative coordinator, freelance videographer, director of digital sales, IT specialist and office manager. See [where graduates work](/career-paths)."
         },
         {
           "question": "Can I go to college afterward?",

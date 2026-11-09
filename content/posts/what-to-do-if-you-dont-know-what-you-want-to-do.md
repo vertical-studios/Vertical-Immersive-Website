@@ -1,6 +1,6 @@
 ---
-title: "Don't know what you want to do yet? How to find your lane"
-description: "Haven't found your lane yet? You don't need a perfect plan. Six ways to test-drive careers on real work before you put time and money into a major."
+title: "How to choose a career path: test-drive real work first"
+description: "Choosing a career path? You don't need a perfect plan. Six ways to test-drive careers on real work before you put time and money into a major."
 date: 2026-10-21
 author: "Vertical Immersive"
 category: "For Students"

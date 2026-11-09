@@ -25,17 +25,17 @@
         {
           "label": "Student life",
           "href": "/student-life",
-          "section": "Life at Vertical"
+          "section": "Life and faith"
         },
         {
           "label": "Faith and values",
           "href": "/values",
-          "section": "Life at Vertical"
+          "section": "Life and faith"
         },
         {
           "label": "Housing",
           "href": "/housing",
-          "section": "Life at Vertical"
+          "section": "Life and faith"
         },
         {
           "label": "High school classes",
@@ -259,11 +259,6 @@
       "section": "Families"
     },
     {
-      "label": "Blog",
-      "href": "/blog",
-      "section": "Families"
-    },
-    {
       "label": "Donate",
       "href": "/donate",
       "section": "Give"
@@ -289,6 +284,11 @@
       "section": "About"
     },
     {
+      "label": "Blog",
+      "href": "/blog",
+      "section": "About"
+    },
+    {
       "label": "For employers",
       "href": "/employers",
       "section": "About"
@@ -304,7 +304,7 @@
       "section": "About"
     }
   ],
-  "familyNote": "Vertical Immersive is part of <a href=\"https://www.thevertical.life/\" target=\"_blank\" rel=\"noopener\">Vertical Life</a>, a family of Kingdom-minded organizations working side by side at Vertical Life at the Atrium in Carmel.",
+  "familyNote": "Vertical Immersive is part of <a href=\"https://www.thevertical.life/\" target=\"_blank\" rel=\"noopener\">Vertical Life</a>. Our students work alongside its Kingdom-minded businesses and nonprofits at Vertical Life at the Atrium in Carmel.",
   "family": [
     {
       "label": "Vertical Life",

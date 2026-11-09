@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "RSVP for Visit Day",
-      "body": "See what a day at Vertical Immersive is really like. We're a two-year, Christ-centered immersive program where students do real work, learn from mentors who expect a lot and prepare for immeasurably more.",
+      "body": "See what a day at Vertical Immersive is really like. We're a two-year, Christ-centered immersive program where students do real client work, complete a capstone every semester and prepare for immeasurably more.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "buttons": [
         {
@@ -48,23 +48,27 @@
       "heading": "What graduates say",
       "items": [
         {
+          "name": "Montana Paul",
+          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work."
+        },
+        {
+          "name": "Michael",
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!"
+        },
+        {
           "name": "Nolan",
           "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!"
         },
         {
           "name": "Lydia",
           "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive."
-        },
-        {
-          "name": "Michael",
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!"
         }
       ]
     },
     {
       "_template": "ctaBanner",
       "heading": "Don't want to wait to learn more?",
-      "body": "A 15-minute call answers most questions. Tours run most Thursdays between 10 a.m. and 2 p.m.",
+      "body": "A 15-minute call answers most questions. Tours run most Thursdays between 10am and 2pm.",
       "buttons": [
         {
           "label": "Book a 15-minute call",

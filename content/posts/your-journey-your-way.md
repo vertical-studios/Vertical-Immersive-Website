@@ -13,7 +13,7 @@ faqs:
     answer: "No. Instead of locking into a major on day one, you can explore several areas and adjust your focus as you learn what you're good at and what you enjoy. That makes it much less likely you'll have to start over later."
 ---
 
-## Skip the "what am I doing here?" years
+## Start real work now
 
 Picture two years into college. You're taking classes, maybe even having a good time, but deep down you're wondering, "Wait, what am I actually doing here?"
 
@@ -51,7 +51,7 @@ Real work builds real confidence. Once you've delivered for an actual client, yo
 
 **Imagine being able to be picky about where you work when you graduate, because you have a resume with proven results.** And you won't be carrying a mountain of school debt. Tuition is $12,000 a year, and with part-time work in year one and, for students who secure one, a paid apprenticeship in year two, 99% of students graduate debt free. Our [tuition page](/tuition) shows how that works.
 
-Parents of our students tell us that seeing their kid find passion and purpose is worth more than any fancy college name. Imagine knowing you're not just going through the motions, but actually excited about what you're building.
+Parents of our students tell us that seeing their kid find passion and purpose matters more than anything else. Imagine knowing you're not just going through the motions, but actually excited about what you're building.
 
 Is immersive learning for everyone? Maybe not. Some people really love theory and academics. But if you learn by doing and want real responsibility now, it's a faster, clearer way to find your purpose and build the skills to pursue it.
 

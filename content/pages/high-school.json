@@ -48,7 +48,7 @@
       "_template": "richText",
       "heading": "How classes work",
       "tone": "dark",
-      "body": "Each Basecamp class is 60 minutes and meets on our campus. Whether you take one class or all four, you're welcome to stay the whole day. Hang out with friends, or head to the quiet zones for study hall.\n\nThe building is open from **8:15 a.m. to 4:15 p.m.**"
+      "body": "Each Basecamp class is 60 minutes and meets on our campus. Whether you take one class or all four, you're welcome to stay the whole day. Hang out with friends, or head to the quiet zones for study hall.\n\nThe building is open from **8:15am to 4:15pm**"
     },
     {
       "_template": "cards",
@@ -87,7 +87,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Thinking about life after high school?",
-      "body": "When high school wraps up, our two-year immersive program is the next climb: real client work, mentors who expect a lot and the opportunity to earn a paid apprenticeship in year two.",
+      "body": "When high school wraps up, our two-year immersive program is the next climb: real client work, a capstone every semester and the opportunity to earn a paid apprenticeship in year two.",
       "buttons": [
         {
           "label": "Schedule a tour",

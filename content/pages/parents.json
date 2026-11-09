@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Your student is ready to be stretched",
-      "body": "You've raised a capable young adult with a faith of their own, and you sense the four-year default isn't where they'll do their best work. Here they'll serve real clients from the first semester, answer to mentors who expect a lot and grow in a faith that shapes how they lead. Below are straight answers to what parents ask us most.",
+      "body": "You've raised a capable young adult with a faith of their own, and you sense the four-year default isn't where they'll do their best work. Here they'll take on real client work in their first semester, present a capstone at the end of every term and grow in a faith that shapes how they lead. Below are straight answers to what parents ask us most.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
@@ -28,7 +28,7 @@
       "items": [
         {
           "title": "Is it legit?",
-          "body": "Yes, and we'll show you. It's a two-year program built on a mission that dates to 2013, taught by working professionals, with an 11:1 student-to-facilitator ratio. It isn't a degree, and we say so up front. Graduates earn our Foundations Certificate and, more useful still, a resume of real client work.",
+          "body": "Yes, and we'll show you. Students have delivered websites, videos and brand guidelines for clients like Grace House and SoundPointe Music Academy. Montana Paul's apprenticeship at Domi Agency Real Estate in Carmel became a full-time job. Lydia Emerson, class of 2019, now teaches Personal Brand here. Classes are taught by working professionals, with an 11:1 student-to-facilitator ratio. It isn't a degree, and we say so up front.",
           "linkLabel": "How the program works",
           "linkHref": "/vertical-immersive-program"
         },
@@ -40,7 +40,7 @@
         },
         {
           "title": "Will they get a job?",
-          "body": "Most students start working in their chosen field during year two, and that often turns into a full-time job at graduation. Graduates work as office managers, IT specialists, videographers and a director of digital sales. Some have started businesses.",
+          "body": "Most students start working in their chosen field during year two, and for some, like Montana Paul, that work turns into a full-time job at graduation. Graduates have gone on to roles such as administrative coordinator, freelance videographer, director of digital sales, IT specialist and office manager. Some have started businesses.",
           "linkLabel": "Graduate outcomes",
           "linkHref": "/career-paths"
         },
@@ -63,16 +63,20 @@
       "heading": "What graduates say",
       "items": [
         {
-          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
-          "name": "Lydia"
+          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work.",
+          "name": "Montana Paul"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
         },
         {
           "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
           "name": "Nolan"
         },
         {
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
-          "name": "Michael"
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
         }
       ]
     },
@@ -103,7 +107,7 @@
       "items": [
         {
           "question": "Our student has strong options. Why would they choose this?",
-          "answer": "Because some capable students do their best work when the stakes are real. Here they serve real clients from the first semester, answer to mentors who expect a lot, and have the opportunity to earn a paid apprenticeship in year two. They finish in two years, and 99% graduate debt free. If their calling later requires a degree, they pursue it with a plan and real experience behind them. Direction before debt."
+          "answer": "Because some capable students do their best work when the stakes are real. Here they serve real clients from the first semester, get clear expectations and an honest look at their skills from staff, and have the opportunity to earn a paid apprenticeship in year two. They finish in two years, and 99% graduate debt free. If their calling later requires a degree, they pursue it with a plan and real experience behind them. Direction before debt."
         },
         {
           "question": "Is Vertical Immersive a degree?",
@@ -131,7 +135,7 @@
         },
         {
           "question": "What happens after graduation?",
-          "answer": "Most students start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Graduates work in roles like marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+          "answer": "Most students start working in their chosen field during year two, and for some that leads to a full-time job at graduation or a business of their own. Graduates have gone on to roles such as administrative coordinator, freelance videographer, director of digital sales, IT specialist and office manager. See [where graduates work](/career-paths)."
         },
         {
           "question": "How involved can parents be?",

@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "Who Champions are",
       "tone": "light",
-      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time. And they'd rather help equip the next generation for the work God has planned for them than worry about whether it's ready."
+      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time. And they'd rather help equip the next generation for the work God has planned for them, starting now."
     },
     {
       "_template": "cards",
@@ -53,7 +53,7 @@
         {
           "title": "Join a network of leaders",
           "body": "You'll meet business owners, ministry leaders and entrepreneurs who care about real impact in our communities. Expect new collaborations, and a few good friendships.",
-          "linkLabel": "Ask about Champion Days",
+          "linkLabel": "Join the network",
           "linkHref": "/contact-us"
         }
       ]
@@ -67,7 +67,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Ask about the next Champion Day",
+          "label": "Ask for the next Champion Day date",
           "href": "/contact-us",
           "style": "primary"
         },

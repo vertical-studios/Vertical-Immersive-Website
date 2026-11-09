@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Two immersive years. Real work from semester one.",
-      "body": "Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. You'll take on client projects in your first semester, learn from mentors who expect a lot, and go after a paid apprenticeship in year two with coaching from our team. Go beyond a degree: 99% of students graduate debt free, in half the time of a traditional degree.",
+      "body": "Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. You'll take on client projects in your first semester, complete a capstone every semester, and go after a paid apprenticeship in year two with coaching from our team. Go beyond a degree. You'll finish with real work on your resume, and 99% of students graduate debt free.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
@@ -33,7 +33,7 @@
         },
         {
           "title": "Scalers",
-          "body": "You'll have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you've chosen\n* Estimated take-home pay of $12,000 to $19,000 if you secure one\n* Goals set with your supervisor, reviewed at the midpoint and year end\n* Coaching from our team all year",
+          "body": "You'll have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you've chosen\n* Estimated take-home pay of $12,000 to $19,000\n* Goals set with your supervisor, reviewed at the midpoint and year end\n* Coaching from our team all year",
           "eyebrow": "Year 2"
         }
       ]
@@ -63,10 +63,10 @@
           "wed": "Paid work",
           "thu": "Paid work",
           "fri": "Classes",
-          "monInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
-          "tueInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
-          "wedInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
-          "thuInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "monInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "tueInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "wedInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "thuInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
           "friInfo": "Coaching for your apprenticeship and career, entrepreneurship, tech tools and UX, sales and business development, and a capstone each semester."
         }
       ],
@@ -89,11 +89,11 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students collaborating on a client project",
       "imageSide": "right",
-      "body": "You won't sit and watch. You'll run meetings, manage the work, collaborate on teams that cross disciplines and learn to pivot when something unexpected comes up. The projects are student led, and the clients are real, so the standard is too. Our facilitators tie it all back to leadership, storytelling, business development, marketing and visual communication.",
+      "body": "You won't sit and watch. You'll run meetings, manage the work, collaborate on teams that cross disciplines and learn to pivot when something unexpected comes up. The projects are student led, and the clients are real, so the standard is too. Our facilitators tie it all back to leadership, storytelling, business development, marketing and visual communication. You'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, and you'll have the chance to plan and produce events, lead worship and join a mission trip.",
       "buttons": [
         {
-          "label": "Student life",
-          "href": "/student-life",
+          "label": "See student work",
+          "href": "/student-work",
           "style": "secondary"
         }
       ]
@@ -117,15 +117,15 @@
         },
         {
           "title": "Leadership",
-          "body": "The people skills that make you easy to hire and promote.\n\n* Self awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
+          "body": "The people skills that make you easy to hire and promote.\n\n* Self-awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
         }
       ],
-      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. Your instructors are working professionals in the fields they teach, so you're learning from people who do it every day."
+      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. Your instructors are working professionals in the fields they teach, so you're learning from people who do it every day. When staff see you living out a competency, they say so, in writing."
     },
     {
       "_template": "richText",
       "heading": "What you leave with",
-      "body": "* **A resume of real, paid work.** Most students start working in their chosen field during year two, and that often leads to a full-time job at graduation.\n* **A portfolio** of client projects that proves what you can do.\n* **A professional network** you built through apprenticeships, field trips and events.\n* **A personalized five-year plan** for what comes next.\n* **Our Foundations Certificate** for completing the two-year program.\n\n**One honest note:** this isn't a degree program. If your career path requires a degree (nursing or engineering, for example), you can still start here. Graduates who go on to further school get there with a clear plan and real maturity.",
+      "body": "* **A resume of real, paid work.** Most students start working in their chosen field during year two, and for some, like Montana Paul at Domi Agency Real Estate, it becomes a full-time job at graduation.\n* **A portfolio** of client projects that proves what you can do.\n* **A professional network** you built through apprenticeships, field trips and events.\n* **A personalized five-year plan** for what comes next.\n* **Our Foundations Certificate** for completing the two-year program.\n\n**One honest note:** this isn't a degree program. If your career path requires a degree (nursing or engineering, for example), you can still start here. Graduates who go on to further school get there with a clear plan and real maturity.",
       "tone": "light",
       "buttons": [
         {
@@ -150,16 +150,20 @@
       "heading": "What graduates say",
       "items": [
         {
-          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
-          "name": "Lydia"
+          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work.",
+          "name": "Montana Paul"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
         },
         {
           "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
           "name": "Nolan"
         },
         {
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
-          "name": "Michael"
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
         }
       ]
     },
@@ -173,7 +177,7 @@
         },
         {
           "question": "What does a typical week look like?",
-          "answer": "In year one, the program runs Tuesday through Friday during the fall and spring semesters and averages about 25 hours a week. Most first-years also hold a part-time job on nights and weekends, and schedules leave time to volunteer, worship and rest. In year two, the program averages about 10 hours a week, with classes on Fridays, which leaves room for a 32-hour-a-week paid apprenticeship if you secure one."
+          "answer": "In year one, the program runs Tuesday through Friday during the fall and spring semesters and averages about 25 hours a week. Most first-years also hold a part-time job on nights and weekends, and schedules leave time to volunteer, worship and rest. In year two, the program averages about 10 hours a week, with classes on Fridays, which leaves room for a 32-hour-a-week paid apprenticeship."
         },
         {
           "question": "Do I have to pick a major?",
@@ -181,7 +185,7 @@
         },
         {
           "question": "Is it a degree?",
-          "answer": "No. We're not a degree program, and we'd rather you hear that from us up front. When you complete the two years, you'll earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
+          "answer": "No, and we'd rather you hear that from us up front. When you complete the two years, you'll earn our Foundations Certificate, plus a resume of real work, a portfolio and a professional network. See [our full answers on credentials and further school](/faq#program)."
         },
         {
           "question": "How big are classes?",

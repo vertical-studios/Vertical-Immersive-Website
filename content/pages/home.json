@@ -30,7 +30,7 @@
         },
         {
           "value": "32 hrs",
-          "label": "A week in a year-two paid apprenticeship, when you secure one"
+          "label": "A week in a year-two paid apprenticeship, earned with coaching from our team"
         },
         {
           "value": "11:1",
@@ -44,7 +44,7 @@
     },
     {
       "_template": "cards",
-      "heading": "Start where you are",
+      "heading": "Where do you want to start?",
       "tone": "sand",
       "items": [
         {
@@ -73,7 +73,7 @@
       "tone": "light",
       "items": [
         {
-          "title": "Learn by doing",
+          "title": "Real clients from semester one",
           "body": "Four days a week, **Tuesday through Friday**: life skills and discipleship, field trips to businesses and nonprofits, and classes built around real client projects. Most first-year students also hold a part-time job.",
           "eyebrow": "Year 1 · Climbers"
         },
@@ -83,7 +83,7 @@
           "eyebrow": "Year 2 · Scalers"
         }
       ],
-      "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work."
+      "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work. You'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, with the chance to plan and produce events, lead worship and join a mission trip."
     },
     {
       "_template": "weekSchedule",
@@ -110,10 +110,10 @@
           "wed": "Paid work",
           "thu": "Paid work",
           "fri": "Classes",
-          "monInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
-          "tueInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
-          "wedInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
-          "thuInfo": "A 32-hour-a-week paid apprenticeship, for students who secure one. You find it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "monInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "tueInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "wedInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
+          "thuInfo": "Your 32-hour-a-week paid apprenticeship. You earn it with coaching from our team, set goals with your supervisor and present what you learned in a year-end capstone.",
           "friInfo": "Coaching for your apprenticeship and career, entrepreneurship, tech tools and UX, sales and business development, and a capstone each semester."
         }
       ],
@@ -131,10 +131,31 @@
       ]
     },
     {
+      "_template": "imageText",
+      "heading": "Faith is the foundation, not an elective",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
+      "imageAlt": "Students in a discipleship class at Vertical Immersive",
+      "imageSide": "left",
+      "body": "Every class, project and conversation is built on Christian discipleship. You'll study what you believe and why, grow in Rooted small groups and have the chance to serve on a mission trip. We teach work as worship, so your faith shapes how you lead, whether you end up in a church, a startup or a hospital.",
+      "bullets": [
+        "Discipleship training and Rooted small groups",
+        "Opportunities to lead worship",
+        "Mission trip opportunities",
+        "Mentors who model faith at work"
+      ],
+      "buttons": [
+        {
+          "label": "Our faith and values",
+          "href": "/values",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
       "_template": "costCompare",
       "tone": "dark",
       "heading": "What it costs to finish",
-      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn.",
+      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn. The credentials differ too: a bachelor's degree, or our Foundations Certificate plus two years of real work.",
       "items": [
         {
           "label": "Vertical Immersive",
@@ -142,7 +163,7 @@
           "value": 24000,
           "display": "$24,000",
           "accent": true,
-          "note": "$12,000 a year. Students can offset it with part-time work in year one and, for those who secure one, a paid apprenticeship in year two. Housing and meals not included."
+          "note": "$12,000 a year. Students can offset it with part-time work in year one and a paid apprenticeship in year two, which they earn with coaching from our team. Housing and meals not included."
         },
         {
           "label": "Public college",
@@ -156,7 +177,7 @@
           "sublabel": "Four years, average of Taylor, Indiana Wesleyan and Anderson tuition",
           "value": 150611,
           "display": "$150,600",
-          "note": "Average of four years of 2026 to 2027 tuition at Taylor University ($41,300 a year), Indiana Wesleyan University, Marion ($34,058) and Anderson University ($37,600), from each school's published rates. Housing, meals and fees not included."
+          "note": "Average of four years of 2026 to 2027 tuition at Taylor University ($41,300 a year), Indiana Wesleyan University, Marion ($34,058) and Anderson University ($37,600), from each school's published rates. Scholarships and institutional aid lower what many families pay. Housing, meals and fees not included."
         }
       ],
       "buttons": [
@@ -177,9 +198,9 @@
       "heading": "Test-drive careers before you commit",
       "items": [
         {
-          "name": "Chaya",
-          "caption": "Project Management",
-          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/15c082a4-5b1a-4afb-b8d8-b25b97a0de09/chaya.png"
+          "name": "Andy",
+          "caption": "Cybersecurity and Game Design",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/efa4b769-800a-4384-80dd-35fab7ba9d6f/andy.png"
         },
         {
           "name": "Sawyer",
@@ -187,9 +208,9 @@
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b4f95c69-8e9d-4e5a-bf1e-7d0a7be65fa2/sawyer.png"
         },
         {
-          "name": "Sophia",
-          "caption": "Experiential Design",
-          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6c9ae522-ae71-4916-8918-d5dc7a8bedec/sophia.png"
+          "name": "Maddy",
+          "caption": "Photography and Video Editing",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1504d190-48e1-4217-bf36-7af9e6f7a726/maddy.png"
         },
         {
           "name": "Victoria",
@@ -197,9 +218,9 @@
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8f13b527-dd4b-427a-aa39-074f2752d3c2/victoria.png"
         },
         {
-          "name": "Noah",
-          "caption": "Videography",
-          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c56ee21a-fdb2-4441-b732-224565c747c1/noah.png"
+          "name": "Emmy",
+          "caption": "Worship Ministry and Mission Work",
+          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/e4971269-ca93-41cf-b8c2-727c884d618c/emmy.png"
         },
         {
           "name": "Alea",
@@ -227,41 +248,24 @@
       ]
     },
     {
-      "_template": "imageText",
-      "heading": "Faith is the foundation, not an elective",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
-      "imageAlt": "Students in a discipleship class at Vertical Immersive",
-      "imageSide": "left",
-      "body": "Every class, project and conversation is built on Christian discipleship. You'll study what you believe and why, grow in Rooted small groups and serve on mission trips. We teach work as worship, so your faith shapes how you lead, whether you end up in a church, a startup or a hospital.",
-      "bullets": [
-        "Discipleship training and Rooted small groups",
-        "Financial Peace University",
-        "Mission trip opportunities",
-        "Mentors who model faith at work"
-      ],
-      "buttons": [
-        {
-          "label": "Our faith and values",
-          "href": "/values",
-          "style": "secondary"
-        }
-      ]
-    },
-    {
       "_template": "testimonials",
       "heading": "What graduates say",
       "items": [
         {
-          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
-          "name": "Lydia"
+          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work.",
+          "name": "Montana Paul"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
         },
         {
           "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
           "name": "Nolan"
         },
         {
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
-          "name": "Michael"
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
         }
       ]
     },
@@ -292,11 +296,11 @@
       "items": [
         {
           "question": "Is Vertical Immersive a college degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
+          "answer": "No, and we'd rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus a resume of real work, a portfolio and a professional network. See [our full answers on credentials and further school](/faq#program)."
         },
         {
-          "question": "How much does it cost?",
-          "answer": "Tuition is $12,000 a year, or $24,000 for the two years, before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
+          "question": "Do I have to find my own apprenticeship?",
+          "answer": "Yes, with our help, and that's on purpose. You'll learn to network, research and land the role yourself, with mentoring and tools from our team the whole way. Owning that search is a skill you'll use for the rest of your career."
         },
         {
           "question": "Can students work and earn money?",

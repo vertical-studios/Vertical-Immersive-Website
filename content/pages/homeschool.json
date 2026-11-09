@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "A next step for families who choose on purpose",
-      "body": "You didn't homeschool because it was the default. You chose discipleship, excellence and an education that fit your student. Vertical Immersive carries that forward for two years after high school: real client work from the first semester, mentors who expect a lot and a faith that shapes how your student works and leads. No giant lecture halls, and no long-term debt.",
+      "body": "You didn't homeschool because it was the default. You chose discipleship, excellence and an education that fit your student. Vertical Immersive carries that forward for two years after high school: real client work from the first semester, a capstone every semester and a faith that shapes how your student works and leads. No giant lecture halls, and no long-term debt.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
       "buttons": [
         {
@@ -36,7 +36,7 @@
         },
         {
           "title": "Discipleship",
-          "body": "Students reorient their lives around God's will and learn to carry the light of Christ into whatever career they build."
+          "body": "Students study what they believe and why, grow in Rooted small groups and learn to treat their work as worship."
         },
         {
           "title": "Flexibility",
@@ -61,7 +61,7 @@
     {
       "_template": "imageText",
       "heading": "Know what comes next",
-      "body": "Plenty of graduates leave school with a diploma, a pile of debt and no clear next step. Your student can leave with a plan, a resume of real work and a professional network.\n\nEvery student builds a **personalized 5-year plan**. Most start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Some go on to further school when their path requires it (nursing, engineering) and arrive with maturity and intention.",
+      "body": "In two years, your student can finish with a resume of real work and a professional network, and 99% of our students graduate debt free.\n\nEvery student builds a **personalized five-year plan**. Most start working in their chosen field during year two, and for some that leads to a full-time job at graduation or a business of their own. Some go on to further school when their path requires it (nursing, engineering) and arrive with maturity and intention.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "imageAlt": "A student speaks into a microphone beside a slide titled Donor Personas during a client presentation",
       "imageSide": "right",
@@ -112,7 +112,7 @@
         },
         {
           "title": "Lydia's story",
-          "body": "A former homeschooler, now a Fractional COO, on what two years of real work built.",
+          "body": "A former homeschooler, now in operations leadership, on what two years of real work built.",
           "linkLabel": "Read Lydia's story",
           "linkHref": "/lydias-story"
         }
@@ -123,16 +123,20 @@
       "heading": "What our alumni say",
       "items": [
         {
-          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
-          "name": "Lydia"
+          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work.",
+          "name": "Montana Paul"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
         },
         {
           "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
           "name": "Nolan"
         },
         {
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
-          "name": "Michael"
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
         }
       ]
     },
