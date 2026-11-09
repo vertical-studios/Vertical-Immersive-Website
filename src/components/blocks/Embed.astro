@@ -5,7 +5,7 @@ const { heading, body, kind = "booking", widgetId, height, anchor } = Astro.prop
 const src = `https://api.leadconnectorhq.com/widget/${kind}/${widgetId}`;
 const h = height || 800;
 ---
-<section class="section embed" id={anchor}>
+<section class="section embed bg-white" id={anchor}>
   <div class="wrap inner">
     {heading && <h2>{heading}</h2>}
     {body && <p class="lede">{body}</p>}

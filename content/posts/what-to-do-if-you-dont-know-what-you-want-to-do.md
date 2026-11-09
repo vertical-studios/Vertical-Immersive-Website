@@ -14,7 +14,7 @@ faqs:
   - question: "How can I figure out what career is right for me?"
     answer: "Collect real experiences. Take a free interest assessment like the [O*NET Interest Profiler](https://onetinterestprofiler.org/), interview people in jobs that interest you, shadow them for a day, and try small projects. Notice what gives you energy and what drains you."
   - question: "What is a college alternative for students who are undecided?"
-    answer: "A college alternative is a structured program that replaces or delays traditional college. At Vertical Immersive, students don't pick a major. They test-drive careers in year one and work a paid apprenticeship in year two."
+    answer: "A college alternative is a structured program that replaces or delays traditional college. At Vertical Immersive, students don't pick a major. They test-drive careers in year one and have the opportunity to secure a paid apprenticeship in year two."
 ---
 
 If you don't know what to do after high school, you are in good company, and you don't need a perfect plan to take a good next step. The best way to find your direction is not to think harder about it. It is to test-drive real work, pay attention to what you learn, and narrow your options one experiment at a time.
@@ -115,7 +115,7 @@ Keep all your answers in one place. After a few months, you will have something 
 
 ## Where Vertical Immersive fits
 
-If you want structure around this process, that is exactly what [Vertical Immersive](/vertical-immersive-program) is built for. Students don't pick a major. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, starting with real client work in their first semester. In year two, most students work in their chosen field through a 32-hour-per-week paid apprenticeship. Along the way, each student builds a personalized five-year plan.
+If you want structure around this process, that is exactly what [Vertical Immersive](/vertical-immersive-program) is built for. Students don't pick a major. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, starting with real client work in their first semester. In year two, students have the opportunity to work in their chosen field through a 32-hour-per-week paid apprenticeship. Along the way, each student builds a personalized five-year plan.
 
 It is a two-year, Christ-centered college alternative near Carmel, Indiana. It is not a degree program, and some graduates go on to further school when their path requires it.
 

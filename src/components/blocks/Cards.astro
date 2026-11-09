@@ -3,7 +3,7 @@ import Buttons from "../Buttons.astro";
 import { richText } from "../../lib/richtext";
 const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.props;
 ---
-<section class:list={["section cards", tone, { "on-dark": tone === "dark" }]} id={anchor || undefined}>
+<section class:list={["section cards", tone, { "on-dark": tone === "dark", "bg-white": tone === "light" }]} id={anchor || undefined}>
   <div class="wrap">
     {heading && <h2>{heading}</h2>}
     {body && <p class="lede">{body}</p>}

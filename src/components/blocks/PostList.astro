@@ -5,7 +5,7 @@ const { heading, category, limit } = Astro.props;
 const posts = (await getPosts()).filter((p) => !category || p.data.category === category).slice(0, limit || 3);
 ---
 {posts.length > 0 && (
-  <section class="section posts">
+  <section class="section posts bg-white">
     <div class="wrap">
       <div class="head">
         {heading && <h2>{heading}</h2>}

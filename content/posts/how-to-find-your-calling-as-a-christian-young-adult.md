@@ -103,7 +103,7 @@ Psalm 119:105 says, "Your word is a lamp for my feet, a light on my path." A lam
 
 This is the heart of what we do at [Vertical Immersive](/vertical-immersive-program), a two-year, Christ-centered college alternative near Carmel, Indiana. Our mission, since 2013, is "To immerse students in a Kingdom mindset; cultivating and inspiring future leaders towards purposeful living."
 
-Students grow in faith through classes like Know What You Believe and Discipleship Training, while they test-drive careers through real client work and, in year two, a paid apprenticeship. There are also mission trips, retreats and time built into the schedule to worship, serve and rest. You can read more about it on the [student life page](/student-life).
+Students grow in faith through classes like Know What You Believe and Discipleship Training, while they test-drive careers through real client work and, in year two, the opportunity to secure a paid apprenticeship. There are also mission trips, retreats and time built into the schedule to worship, serve and rest. You can read more about it on the [student life page](/student-life).
 
 Brian Wheeler, our Chief Vision Officer, describes the goal this way: "Everything is intentional, integrated and wholistic. It's designed so each student will individually and collectively grow into their strengths, recognize their gifting from God and learn to step out of the boat of comfort and into a purpose filled life with God."
 

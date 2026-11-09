@@ -83,7 +83,7 @@ Vertical Immersive is one of these programs, and it was built with families like
 - **Small classes and personal attention**, with an 11:1 student-to-facilitator ratio
 - **Discipleship woven through everything**, including classes like Know What You Believe and Discipleship Training
 - **Real client work from the first semester**, guided by instructors who are working professionals
-- **A 32-hour-per-week paid apprenticeship** in year two
+- **The opportunity to secure a 32-hour-per-week paid apprenticeship** in year two
 - **Flexible schedules** that leave time to worship, work and earn money, volunteer and rest
 - **Community** through retreats, mission trips, field trips and Student Fun Days
 

@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Direction before debt.",
-      "body": "Vertical Immersive is a two-year immersive education program near Carmel, Indiana. Unlike a traditional college or a gap year, it integrates faith, work and learning into one path: real client work from your first semester, a paid apprenticeship in year two, and mentors who know your name.",
+      "body": "Vertical Immersive is a two-year immersive education program near Carmel, Indiana. Unlike a traditional college or a gap year, it integrates faith, work and learning into one path: real client work from your first semester, the opportunity to secure a paid apprenticeship in year two, and mentors who know your name.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
@@ -30,7 +30,7 @@
         },
         {
           "value": "32 hrs",
-          "label": "Paid apprenticeship per week in year two"
+          "label": "Hours a week in a year-two paid apprenticeship, for students who secure one"
         },
         {
           "value": "11:1",
@@ -78,8 +78,8 @@
           "eyebrow": "Year 1 · Climbers"
         },
         {
-          "title": "Get paid to grow",
-          "body": "A **32-hour-a-week paid apprenticeship** in a field you choose, with classes on Fridays. Estimated take-home pay is $12,000 to $19,000.",
+          "title": "Earn while you grow",
+          "body": "The opportunity to secure a **32-hour-a-week paid apprenticeship** in a field you're exploring, with classes on Fridays. Estimated take-home pay is $12,000 to $19,000.",
           "eyebrow": "Year 2 · Scalers"
         }
       ],
@@ -100,7 +100,7 @@
     {
       "_template": "costCompare",
       "tone": "dark",
-      "heading": "Direction before debt",
+      "heading": "What two years really cost",
       "body": "Half the time of a traditional degree, and students earn while they learn. Here's how the paths compare.",
       "items": [
         {
@@ -267,7 +267,7 @@
         },
         {
           "question": "Can students work and earn money?",
-          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
         }
       ],
       "buttons": [
@@ -285,8 +285,8 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Prepare for Immeasurably More",
-      "body": "\"Now to him who is able to do immeasurably more than all we ask or imagine.\" Ephesians 3:20. Come see what that looks like: tour the space, meet the team and ask anything.",
+      "heading": "See it for yourself",
+      "body": "Tour the space, meet the team and ask anything. Tours take 45 minutes, usually on Thursdays.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {

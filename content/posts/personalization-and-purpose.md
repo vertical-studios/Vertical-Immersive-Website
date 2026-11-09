@@ -10,7 +10,7 @@ faqs:
   - question: "Is immersive learning good for students who don't know what they want to do?"
     answer: "Yes. Immersive programs place students in an environment where they can explore a variety of career paths quickly, with access to professionals working in those fields. Students learn about their strengths and interests, then test-drive careers through real project work."
   - question: "How does Vertical Immersive personalize the experience?"
-    answer: "From the first semester, students work with mentors who help them identify their strengths, interests and potential career fits. Students build a personalized 5-year plan, and most start working in their chosen field during year two through a paid apprenticeship."
+    answer: "From the first semester, students work with mentors who help them identify their strengths, interests and potential career fits. Students build a personalized 5-year plan, and most start working in their chosen field during year two, many through a paid apprenticeship."
   - question: "Is immersive learning right for every student?"
     answer: "Not always. Some students thrive in academic environments, and some careers require a specific degree or certification. For students who are unsure of their calling or who learn best by doing, immersive learning can be a faster path to direction."
 ---

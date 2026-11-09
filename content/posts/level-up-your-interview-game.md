@@ -147,6 +147,6 @@ God gives each of us different gifts and paths. Maybe you're not great at standa
 
 **The greatest thing you can bring to any interview isn't experience. It's authenticity combined with enthusiasm.** Be real about who you are and genuinely interested in how you can contribute. That combination is rarer than you'd think, and valuable.
 
-You've got this. The fact that you're reading this guide shows you care about growing, and that's exactly the kind of person most places want to hire. At Vertical Immersive, students get real interview practice before their year-two paid apprenticeships. Learn more on our [program overview](/vertical-immersive-program).
+You've got this. The fact that you're reading this guide shows you care about growing, and that's exactly the kind of person most places want to hire. At Vertical Immersive, students get real interview practice before they apply for year-two paid apprenticeships. Learn more on our [program overview](/vertical-immersive-program).
 
 Now go get 'em. And if you want to see how we prepare students for interviews, [schedule a tour](/tour).

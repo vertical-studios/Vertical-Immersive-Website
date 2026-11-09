@@ -32,13 +32,8 @@
         },
         {
           "name": "Susan Rozzi",
-          "caption": "Director of Leadership Development",
+          "caption": "Chief Executive Officer",
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ec0cb11b-5173-4dc6-8989-9b0d15d5083d/susan1.png"
-        },
-        {
-          "name": "Tom Dillow",
-          "caption": "Director of Programming",
-          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1037846a-f247-4b2a-9f26-baded169df86/tom1.png"
         },
         {
           "name": "Carinne Terry",
@@ -53,33 +48,9 @@
       ]
     },
     {
-      "_template": "cards",
-      "heading": "Who you'll talk to",
-      "tone": "sand",
-      "items": [
-        {
-          "title": "Kaitlyn Smith",
-          "body": "Recruiting, finances, curriculum and schedules. Kaitlyn walks with students from before they join all the way to graduation."
-        },
-        {
-          "title": "Carinne Terry",
-          "body": "Keeps in touch with incoming students and parents during the application process, plans events and joins students on field trips."
-        },
-        {
-          "title": "Shelby Cadwell",
-          "body": "You'll likely meet Shelby on your tour or at a college fair or homeschool event. She also runs our Homeschool Makers Market."
-        }
-      ]
-    },
-    {
       "_template": "people",
       "heading": "Class facilitators",
       "items": [
-        {
-          "name": "Tom Dillow",
-          "caption": "Life Applications: Community",
-          "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c0f2f5f7-274f-4156-92a9-da3fdc73797d/tom.png"
-        },
         {
           "name": "Lydia Emerson",
           "caption": "Personal Brand",

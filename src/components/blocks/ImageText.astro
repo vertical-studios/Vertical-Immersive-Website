@@ -4,7 +4,7 @@ import { richText } from "../../lib/richtext";
 import { sized, srcset } from "../../lib/img";
 const { heading, body, bullets = [], image, imageAlt, imageSide = "right", buttons } = Astro.props;
 ---
-<section class="section it">
+<section class="section it bg-white">
   <div class:list={["wrap grid", { flip: imageSide === "left" }]}>
     <div class="copy">
       {heading && <h2>{heading}</h2>}

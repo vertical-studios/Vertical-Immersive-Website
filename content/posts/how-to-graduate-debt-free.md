@@ -12,7 +12,7 @@ faqs:
   - question: "Should my student work during school?"
     answer: "A moderate, consistent work schedule can pay a meaningful share of costs and build a resume at the same time. The key is a schedule that leaves room for classes and rest. Programs built around paid work, like apprenticeships, make this easier because the work is part of the learning."
   - question: "How does Vertical Immersive help students avoid debt?"
-    answer: "Year two includes a 32-hour-per-week paid apprenticeship with estimated take-home pay of $12,000 to $19,000, and first-year students can work up to 25 hours a week outside programming. According to our [tuition page](/tuition), 99% of students graduate debt free and the average net cost is about $4,500 a year."
+    answer: "Students who secure a year-two, 32-hour-per-week paid apprenticeship have estimated take-home pay of $12,000 to $19,000, and first-year students can work up to 25 hours a week outside programming. According to our [tuition page](/tuition), 99% of students graduate debt free and the average net cost is about $4,500 a year."
   - question: "Is community college a good way to save money?"
     answer: "Often, yes. The [College Board](https://research.collegeboard.org/trends/college-pricing/highlights) puts average published tuition and fees for 2026 to 2027 at $4,210 for public two-year colleges (in-district), compared with $12,290 at public four-year schools (in-state). Confirm in writing which credits will transfer to the four-year school your student is aiming for, so savings are not lost to repeated courses."
 ---
@@ -84,13 +84,13 @@ There is a bonus: a student whose own paycheck goes toward tuition has real skin
 
 ## How does a paid-apprenticeship model change the math?
 
-Some programs are built so that earning money is part of the design, not something squeezed in around classes. Vertical Immersive is one example: a two-year, Christ-centered college alternative near Carmel, Indiana, where year two is a 32-hour-per-week paid apprenticeship with classes on Fridays.
+Some programs are built so that earning money is part of the design, not something squeezed in around classes. Vertical Immersive is one example: a two-year, Christ-centered college alternative near Carmel, Indiana, where second-year students have the opportunity to secure a 32-hour-per-week paid apprenticeship, with classes on Fridays.
 
 Here is how the numbers work, using the estimates published on our [tuition page](/tuition):
 
 | | Year one | Year two |
 |---|---|---|
-| Schedule | Immersive classes Tuesday to Friday | 32-hour-per-week paid apprenticeship, classes on Fridays |
+| Schedule | Immersive classes Tuesday to Friday | Opportunity to secure a 32-hour-per-week paid apprenticeship, classes on Fridays |
 | Estimated student earnings | Optional part-time work paying $5,000 to $11,000 | Estimated take-home pay of $12,000 to $19,000 |
 | Work allowance | Up to 25 hours a week outside first-year programming | Apprenticeship is part of the program |
 

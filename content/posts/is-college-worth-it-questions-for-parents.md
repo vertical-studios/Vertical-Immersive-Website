@@ -96,7 +96,7 @@ If the answers above point away from a four-year degree right now, you have more
 - **Working full time** while taking a class or two
 - **A structured college alternative** that combines learning, mentoring and paid work
 
-Vertical Immersive is one of those structured alternatives. It is a two-year, Christ-centered program near Carmel, Indiana, where students work with real clients from the first semester and spend year two in a 32-hour-per-week paid apprenticeship. Students do not pick a major. They test-drive careers in fields like business, ministry, technology, healthcare and the arts, then build a personalized five-year plan.
+Vertical Immersive is one of those structured alternatives. It is a two-year, Christ-centered program near Carmel, Indiana, where students work with real clients from the first semester and have the opportunity to spend year two in a 32-hour-per-week paid apprenticeship. Students do not pick a major. They test-drive careers in fields like business, ministry, technology, healthcare and the arts, then build a personalized five-year plan.
 
 Here is the honest trade-off: Vertical Immersive is not a degree program. If your student is set on nursing or engineering, they will still need a degree, and some of our graduates go on to exactly that kind of further schooling when their path requires it. What the program offers is clarity, work experience and spiritual formation first, at a maximum two-year investment of $24,000 before apprenticeship earnings, scholarships or tuition assistance. You can see the full breakdown on our [tuition page](/tuition).
 

@@ -67,7 +67,7 @@ That confidence is reinforced by mentors. When respected professionals in your f
 
 The result is graduates who walk into interviews as **emerging professionals ready to contribute**, not students hoping for a chance. That matters to employers: in a [2024 Intelligent.com survey](https://www.intelligent.com/1-in-6-companies-are-hesitant-to-hire-recent-college-graduates/), 53% of hiring managers said recent college graduates are unprepared for the workforce.
 
-Vertical Immersive students spend two years building workforce skills, business application and leadership competencies alongside faith and life skills, supported by individualized coaching. Year two includes a 32-hour-per-week paid apprenticeship. By graduation, they are ready for the expectations of employers and clients. See how it fits together on the [program overview](/vertical-immersive-program).
+Vertical Immersive students spend two years building workforce skills, business application and leadership competencies alongside faith and life skills, supported by individualized coaching. In year two, students have the opportunity to secure a 32-hour-per-week paid apprenticeship. By graduation, they are ready for the expectations of employers and clients. See how it fits together on the [program overview](/vertical-immersive-program).
 
 ## Four ways to make the most of an immersive program
 

@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "What it costs, and what it pays",
-      "body": "Most programs only tell you what you'll spend. Here you also earn: part-time work in year one and a paid apprenticeship in year two can offset most or all of tuition.",
+      "body": "Most programs only tell you what you'll spend. Here you also earn: part-time work in year one and, for students who secure one, a paid apprenticeship in year two can offset most or all of tuition.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
       "buttons": [
         {
@@ -91,12 +91,12 @@
       "items": [
         {
           "title": "Foundation building",
-          "body": "* Full-time immersive learning\n* Spiritual development, business fundamentals and professional development\n* Prepare for and secure your year-two apprenticeship\n* **Part-time work can pay $5,000 to $11,000**",
+          "body": "* Full-time immersive learning\n* Spiritual development, business fundamentals and professional development\n* Prepare and apply for year-two apprenticeships\n* **Part-time work can pay $5,000 to $11,000**",
           "eyebrow": "Year 1"
         },
         {
           "title": "Paid apprenticeship",
-          "body": "* 32 hours a week of paid work experience\n* **Estimated take-home pay: $12,000 to $19,000**\n* Earnings can offset most or all of tuition\n* Build your resume while you learn",
+          "body": "* The opportunity to secure 32 hours a week of paid work experience\n* **Estimated take-home pay: $12,000 to $19,000**\n* Earnings can offset most or all of tuition\n* Build your resume while you learn",
           "eyebrow": "Year 2"
         }
       ],
@@ -129,7 +129,7 @@
         },
         {
           "question": "Can students work while in the program?",
-          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
         },
         {
           "question": "Are there scholarships or financial aid?",

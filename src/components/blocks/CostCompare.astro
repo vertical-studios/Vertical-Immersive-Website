@@ -4,7 +4,7 @@ const { heading, body, items = [], footnote, buttons, tone = "dark" } = Astro.pr
 const max = Math.max(1, ...items.map((i: any) => Number(i.valueMax || i.value) || 0));
 const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) / 10);
 ---
-<section class:list={["section cost", tone, { "on-dark": tone === "dark" }]} data-cost>
+<section class:list={["section cost", tone, { "on-dark": tone === "dark", "bg-white": tone === "light" }]} data-cost>
   <div class="wrap">
     {heading && <h2>{heading}</h2>}
     {body && <p class="lede">{body}</p>}

@@ -14,7 +14,7 @@ faqs:
   - question: "Does Vertical Immersive give you a degree?"
     answer: "No. Vertical Immersive is a two-year, Christ-centered college alternative, not a degree program. Students build skills, a resume and paid work experience, and some go on to further school later when their chosen field requires it, such as nursing or engineering."
   - question: "Can you get paid while training after high school in Indiana?"
-    answer: "Yes. Registered apprenticeships are paid jobs with training built in, the military pays you while you train, and some programs, including Vertical Immersive, include paid apprenticeships. At Vertical Immersive, year two is a 32-hour-per-week paid apprenticeship."
+    answer: "Yes. Registered apprenticeships are paid jobs with training built in, the military pays you while you train, and some programs, including Vertical Immersive, include paid apprenticeships. At Vertical Immersive, second-year students have the opportunity to secure a 32-hour-per-week paid apprenticeship."
 ---
 
 The best college alternatives in Indiana are community college at Ivy Tech, trade school and registered apprenticeships, the military, a structured gap year, going straight into work, and immersive programs like Vertical Immersive. None of them is automatically better than a four-year degree. The right choice depends on what you already know about yourself, how you learn best, and whether the career you want requires a specific credential.
@@ -90,7 +90,7 @@ An immersive program blends classes, real work and mentoring into one structured
 Here is how it works:
 
 - **Year one:** classes Tuesday through Friday in faith and life skills, workforce skills, business application and leadership. Students work with real clients from the first semester and explore career interests.
-- **Year two:** a 32-hour-per-week paid apprenticeship, plus classes on Fridays.
+- **Year two:** the opportunity to secure a 32-hour-per-week paid apprenticeship, plus classes on Fridays.
 
 Students do not pick a major. They test-drive careers in areas like business, ministry, the arts, technology, healthcare, education and entrepreneurship, then build a personalized five-year plan. You can see where graduates have landed on the [career paths page](/career-paths).
 
