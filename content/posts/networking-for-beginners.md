@@ -4,7 +4,7 @@ description: "Networking isn't about being impressive. A real-talk guide for stu
 date: 2025-04-22
 author: "Vertical Immersive"
 category: "For Students"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f0b836ea51214f46001c/1747843299170/Networking+for+Beginners.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f0b836ea51214f46001c/1747843299170/Networking+for+Beginners.png"
 imageAlt: "Title graphic reading Networking for Beginners over a mountain landscape"
 faqs:
   - question: "Should high school students network?"

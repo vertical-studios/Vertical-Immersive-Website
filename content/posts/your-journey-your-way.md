@@ -4,7 +4,7 @@ description: "Want real work now, not four more years of theory? Immersive learn
 date: 2025-04-22
 author: "Vertical Immersive"
 category: "For Students"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807efcd7869c808d47390e7/1745350605123/Your+Journey+Your+Way.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807efcd7869c808d47390e7/1745350605123/Your+Journey+Your+Way.png"
 imageAlt: "Title graphic reading Your Journey, Your Way over a mountain landscape"
 faqs:
   - question: "What if I haven't picked a career yet?"

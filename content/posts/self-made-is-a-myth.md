@@ -4,8 +4,8 @@ description: "On the Self-Made is a Myth podcast, Brian Wheeler shares his entre
 date: 2024-06-29
 author: "Vertical Studios"
 category: "News and Stories"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66802ef55eee29446102b71d/1719676830353/maxresdefault-2-300x169.jpg"
-imageAlt: "Brian Wheeler on the Self-Made is a Myth podcast"
+image: "/uploads/students-laptop.jpg"
+imageAlt: "Two Vertical Immersive students working together at a laptop"
 ---
 
 In an episode of the podcast series "Self-Made is a Myth: Make a Difference Together," host Coach Tim Campsall talks with Brian Wheeler, an entrepreneur from Indiana, about his story and a belief at the center of it: no one succeeds alone.

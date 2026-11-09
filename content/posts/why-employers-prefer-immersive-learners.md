@@ -4,7 +4,7 @@ description: "Many hiring managers say recent grads aren't ready for work. See t
 date: 2025-04-22
 author: "Vertical Immersive"
 category: "Careers & Money"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f2ac002095413033e2e1/1745351340336/Why+Employers+Prefer+Immersive+Learners.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f2ac002095413033e2e1/1745351340336/Why+Employers+Prefer+Immersive+Learners.png"
 imageAlt: "Title graphic reading Why Employers Prefer Immersive Learners over a mountain landscape"
 ---
 

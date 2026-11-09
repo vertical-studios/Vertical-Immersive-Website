@@ -4,7 +4,7 @@ description: "Use AI as a thinking partner, not a shortcut. A five-minute studen
 date: 2025-07-07
 author: "Vertical Immersive"
 category: "For Students"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/686b562f0ca01d00cb8f4482/1751864879547/How+to+Use+AI+the+Right+Way.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/686b562f0ca01d00cb8f4482/1751864879547/How+to+Use+AI+the+Right+Way.png"
 imageAlt: "Title graphic reading How to Use AI the Right Way over a mountain landscape"
 faqs:
   - question: "Is it okay for students to use AI for schoolwork?"

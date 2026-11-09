@@ -4,7 +4,7 @@ description: "Why wait four years for real responsibility? See how immersive lea
 date: 2025-05-27
 author: "Vertical Immersive"
 category: "For Parents"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/67f3e3ace77b0f74eee9f801/1744809458282/Personalization+and+Purpose.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/67f3e3ace77b0f74eee9f801/1744809458282/Personalization+and+Purpose.png"
 imageAlt: "Title graphic reading Personalization and Purpose over a mountain landscape"
 faqs:
   - question: "Is immersive learning a good fit for students who haven't chosen a field yet?"

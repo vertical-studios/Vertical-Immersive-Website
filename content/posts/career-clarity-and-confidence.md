@@ -4,7 +4,7 @@ description: "How real projects, a work portfolio and a clear sense of purpose g
 date: 2025-04-22
 author: "Vertical Immersive"
 category: "Careers & Money"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f20a7869c808d473941c/1745351178530/Career+Clarity+and+Confidence.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f20a7869c808d473941c/1745351178530/Career+Clarity+and+Confidence.png"
 imageAlt: "Title graphic reading Career Clarity and Confidence over a mountain landscape"
 faqs:
   - question: "How does immersive learning help in job interviews?"

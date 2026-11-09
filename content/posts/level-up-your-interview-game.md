@@ -4,7 +4,7 @@ description: "A first-interview guide for students with little experience: prep,
 date: 2025-04-22
 author: "Vertical Immersive"
 category: "For Students"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f11e002095413033e102/1745350942679/Level+Up+Your+Interview+Game.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f11e002095413033e102/1745350942679/Level+Up+Your+Interview+Game.png"
 imageAlt: "Title graphic reading Level Up Your Interview Game over a mountain landscape"
 faqs:
   - question: "How do I answer interview questions if I have no work experience?"

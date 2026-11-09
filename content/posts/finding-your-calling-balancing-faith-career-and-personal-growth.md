@@ -4,8 +4,8 @@ description: "Brian Wheeler and Dr. Cindy Briggs talk about finding your calling
 date: 2024-06-29
 author: "Vertical Studios"
 category: "Faith & Calling"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66803181f4b8dd2e2ad962be/1719677394725/maxresdefault-1-300x169.jpg"
-imageAlt: "Brian Wheeler and Dr. Cindy Briggs in a video conversation about calling"
+image: "/uploads/values-wall.jpg"
+imageAlt: "A wall of signed competency awards recognizing Vertical Immersive students for perseverance, customer focus and self-awareness"
 ---
 
 In a video conversation with Dr. Cindy Briggs, Brian Wheeler, an entrepreneur and the Chief Vision Officer at Vertical Immersive, took on a topic that stresses out a lot of young adults: finding your calling.

@@ -4,8 +4,8 @@ description: "Brian Wheeler shares a gas station story about following the Holy 
 date: 2024-06-29
 author: "Vertical Studios"
 category: "Faith & Calling"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66802c3395852d512bc8de6a/1719676183594/maxresdefault-300x169.jpg"
-imageAlt: "Brian Wheeler telling a story on video"
+image: "/uploads/field-trip.jpg"
+imageAlt: "Vertical Immersive students together on a community service field trip"
 ---
 
 In this video, Brian Wheeler, a serial entrepreneur who integrates his Christian faith into his business, shares a story about listening to the Holy Spirit's prompting.

@@ -4,7 +4,7 @@ description: "What to actually say when networking: icebreakers for events and e
 date: 2025-06-09
 author: "Vertical Immersive"
 category: "For Students"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/68465830b91f060aa51f7ad9/1751864584077/Level+up+conversation+skills.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/68465830b91f060aa51f7ad9/1751864584077/Level+up+conversation+skills.png"
 imageAlt: "Title graphic reading Level Up Your Conversation Skills over a mountain landscape"
 faqs:
   - question: "How do I start a conversation at a networking event?"

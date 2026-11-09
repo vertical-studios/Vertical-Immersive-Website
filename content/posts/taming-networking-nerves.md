@@ -4,7 +4,7 @@ description: "Networking makes almost everyone nervous. Fifteen practical tips o
 date: 2025-06-09
 author: "Vertical Immersive"
 category: "For Students"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/682e2a4a7ce215740f8e445f/1749436143570/Taming+Networking+Nerves.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/682e2a4a7ce215740f8e445f/1749436143570/Taming+Networking+Nerves.png"
 imageAlt: "Title graphic reading Taming Networking Nerves over a mountain landscape"
 faqs:
   - question: "Why does networking feel so stressful?"

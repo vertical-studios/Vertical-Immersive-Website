@@ -4,8 +4,8 @@ description: "On the Bricks and Mortar Leadership Podcast, Brian Wheeler explain
 date: 2024-06-29
 author: "Vertical Studios"
 category: "Faith & Calling"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66802dc6ba0e3760563266b9/1719676505054/channels4_profile.jpg"
-imageAlt: "Bricks and Mortar Leadership Podcast logo"
+image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg"
+imageAlt: "Vertical Immersive students at work in the program space"
 ---
 
 In an episode of the Bricks and Mortar Leadership Podcast, host Kyle welcomes serial entrepreneur Brian Wheeler, who shares how his Christian faith has guided him through a series of business ventures.

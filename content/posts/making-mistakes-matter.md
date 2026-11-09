@@ -4,7 +4,7 @@ description: "Why immersive learning lets students fail safely on real projects,
 date: 2025-04-22
 author: "Vertical Immersive"
 category: "For Parents"
-image: "http://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f19c002095413033e194/1745351068574/Making+Mistakes+Matter.png"
+image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6807f19c002095413033e194/1745351068574/Making+Mistakes+Matter.png"
 imageAlt: "Title graphic reading Making Mistakes Matter over a mountain landscape"
 faqs:
   - question: "Why is it good for students to fail?"
