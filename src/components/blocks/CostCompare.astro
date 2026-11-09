@@ -34,25 +34,15 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
 </section>
 
 <script>
-  // Tap a row on touch screens to open its popup; tap elsewhere to close.
-  document.querySelectorAll<HTMLElement>("[data-cost] .row.has").forEach((row) => {
-    row.addEventListener("click", (e) => {
-      const was = row.classList.contains("is-open");
-      document.querySelectorAll("[data-cost] .row.is-open").forEach((r) => r.classList.remove("is-open"));
-      if (!was) row.classList.add("is-open");
-      e.stopPropagation();
-    });
-  });
-  document.addEventListener("click", () => document.querySelectorAll("[data-cost] .row.is-open").forEach((r) => r.classList.remove("is-open")));
-  // Bars grow and numbers count up the first time the chart scrolls into view.
+  import { initPopups, onReveal } from "../../lib/popup";
+  // Bars grow and numbers count up the first time the chart is on screen.
   // Without JS, or with reduced motion, the finished chart simply shows.
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.querySelectorAll<HTMLElement>("[data-cost]").forEach((el) => {
+    initPopups(el, ".row.has");
     if (reduce || !("IntersectionObserver" in window)) return;
     el.classList.add("armed");
-    const io = new IntersectionObserver((entries) => {
-      if (!entries.some((e) => e.isIntersecting)) return;
-      io.disconnect();
+    onReveal(el, () => {
       el.classList.add("play");
       el.querySelectorAll<HTMLElement>(".value[data-count]").forEach((v, i) => {
         const end = Number(v.dataset.count) || 0;
@@ -68,8 +58,7 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
         };
         requestAnimationFrame(tick);
       });
-    }, { threshold: 0.35 });
-    io.observe(el);
+    });
   });
 </script>
 
@@ -84,15 +73,29 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
   .row.has { cursor: help; }
   .row.has .label strong::after { content: "+"; margin-left: 8px; color: var(--green); }
   .light .row.has .label strong::after { color: var(--green-medium); }
+  /* Popups open above the row; the script flips them below (.tip-below) when
+     the sticky header would cover them and nudges them sideways (--tip-x). */
   .tip {
-    position: absolute; left: 0; bottom: calc(100% + 10px); z-index: 5; width: min(420px, 90vw); padding: 14px 16px;
+    position: absolute; left: 0; bottom: calc(100% + 10px); z-index: 5; width: min(420px, calc(100vw - 32px)); padding: 14px 16px;
+    translate: var(--tip-x, 0px) 0;
     background: var(--white); color: var(--black); border-top: 4px solid var(--green); border-radius: var(--radius);
     font: 400 0.95rem/1.5 var(--font-body); opacity: 0; visibility: hidden; transform: translateY(6px);
-    transition: opacity 0.15s ease, transform 0.15s ease; pointer-events: none;
+    transition: opacity 0.15s ease, transform 0.15s ease, visibility 0s linear 0.15s; pointer-events: none;
   }
+  /* Invisible bridge over the gap so the pointer can move onto the popup. */
+  .tip::before { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; }
+  .tip-below .tip { bottom: auto; top: calc(100% + 10px); transform: translateY(-6px); }
+  .tip-below .tip::before { top: auto; bottom: 100%; }
   .light .tip { background: var(--black); color: var(--white); }
   .tip b { display: block; margin-bottom: 4px; }
-  .row.has:hover .tip, .row.has:focus-visible .tip, .row.is-open .tip { opacity: 1; visibility: visible; transform: none; }
+  .row.has:focus-visible .tip, .row.is-open .tip {
+    opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+  @media (hover: hover) {
+    .row.has:hover .tip { opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.15s ease, transform 0.15s ease; }
+  }
+  /* Escape hides the popup until the pointer or focus moves on. */
+  .row.tip-off .tip { opacity: 0; visibility: hidden; pointer-events: none; }
   .track { position: relative; height: 44px; }
   .fill, .range { position: absolute; left: 0; top: 0; bottom: 0; transform-origin: left center; }
   .fill { background: var(--white); }

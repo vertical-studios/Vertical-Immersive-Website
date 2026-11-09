@@ -4,13 +4,15 @@ const { items = [] } = Astro.props;
 <section class="stats on-dark" data-stats>
   <ul class="wrap">
     {items?.map((s: any) => (
-      <li><strong>{s.value}</strong><span>{s.label}</span></li>
+      <li><strong aria-hidden="true">{s.value}</strong><span class="sr-only">{s.value}</span><span>{s.label}</span></li>
     ))}
   </ul>
 </section>
 
 <script>
-  // Numbers count up the first time the row scrolls into view.
+  import { onReveal } from "../../lib/popup";
+  // Numbers count up the first time the row scrolls into view. Screen readers
+  // get the final value from the hidden copy, never the moving number.
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.querySelectorAll<HTMLElement>("[data-stats]").forEach((sec) => {
     if (reduce || !("IntersectionObserver" in window)) return;
@@ -23,9 +25,7 @@ const { items = [] } = Astro.props;
     }).filter(Boolean) as any[];
     if (!els.length) return;
     els.forEach((o) => (o.el.textContent = o.pre + "0" + o.post));
-    const io = new IntersectionObserver((entries) => {
-      if (!entries.some((e) => e.isIntersecting)) return;
-      io.disconnect();
+    onReveal(sec, () => {
       const t0 = performance.now();
       const tick = (t: number) => {
         const p = Math.min(1, (t - t0) / 1200), k = 1 - Math.pow(1 - p, 3);
@@ -37,8 +37,7 @@ const { items = [] } = Astro.props;
         if (p < 1) requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
-    }, { threshold: 0.4 });
-    io.observe(sec);
+    });
   });
 </script>
 

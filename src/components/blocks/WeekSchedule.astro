@@ -30,7 +30,7 @@ const uid = Math.random().toString(36).slice(2, 8);
             const info = r[k + "Info"];
             const id = `wk-${uid}-${ri}-${ci}`;
             return info ? (
-              <button type="button" class:list={["cell", kind(text), `c${ci}`]} style={`--d:${ri * 350 + ci * 110}ms`} aria-describedby={id} aria-label={`${r.label}, ${DAYS[ci]}: ${text}`}>
+              <button type="button" class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`} aria-describedby={id} aria-label={`${r.label}, ${DAYS[ci]}: ${text}`}>
                 <span class="txt">{text}</span>
                 <span class="tip" role="tooltip" id={id}><strong>{DAYS[ci]}: {text}</strong>{info}</span>
               </button>
@@ -52,28 +52,15 @@ const uid = Math.random().toString(36).slice(2, 8);
 </section>
 
 <script>
+  import { initPopups, onReveal } from "../../lib/popup";
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.querySelectorAll<HTMLElement>("[data-week]").forEach((el) => {
-    // Tap to open a popup on touch screens; tap elsewhere or Escape closes it.
-    const cells = [...el.querySelectorAll<HTMLButtonElement>("button.cell")];
-    const close = () => cells.forEach((c) => c.classList.remove("is-open"));
-    cells.forEach((c) =>
-      c.addEventListener("click", (e) => {
-        const was = c.classList.contains("is-open");
-        close();
-        if (!was) c.classList.add("is-open");
-        e.stopPropagation();
-      })
-    );
-    document.addEventListener("click", close);
-    document.addEventListener("keydown", (e) => e.key === "Escape" && close());
-
+    initPopups(el, "button.cell");
+    // Cells rise in once the schedule is on screen. Without JS, or with
+    // reduced motion, the finished grid simply shows.
     if (reduce || !("IntersectionObserver" in window)) return;
     el.classList.add("armed");
-    const io = new IntersectionObserver((e) => {
-      if (e.some((x) => x.isIntersecting)) { el.classList.add("play"); io.disconnect(); }
-    }, { threshold: 0.3 });
-    io.observe(el);
+    onReveal(el, () => el.classList.add("play"));
   });
 </script>
 
@@ -89,7 +76,8 @@ const uid = Math.random().toString(36).slice(2, 8);
     hyphens: auto; overflow-wrap: anywhere;
   }
   button.cell { cursor: pointer; transition: transform 0.15s ease; }
-  button.cell:hover, button.cell:focus-visible, button.cell.is-open { transform: translateY(-3px); z-index: 5; }
+  button.cell:focus-visible, button.cell.is-open { transform: translateY(-3px); z-index: 5; }
+  @media (hover: hover) { button.cell:hover { transform: translateY(-3px); z-index: 5; } }
   button.cell .txt::after { content: "+"; display: inline-block; margin-left: 6px; font-weight: 700; opacity: 0.7; }
   .class { background: var(--green); color: var(--black); }
   .work { background: var(--green-medium); color: var(--black); }
@@ -97,21 +85,33 @@ const uid = Math.random().toString(36).slice(2, 8);
   .field { background: var(--black); color: var(--white); }
   .free { background: var(--white); color: var(--black); border: 2px dashed var(--line); font-weight: 500; }
 
+  /* Popups open above the cell; the script flips them below (.tip-below) when
+     the sticky header would cover them and nudges them sideways (--tip-x) so
+     they stay on screen from 360px up. */
   .tip {
-    position: absolute; bottom: calc(100% + 12px); left: 50%; transform: translate(-50%, 6px);
-    width: min(300px, 80vw); padding: 16px 18px; text-align: left;
+    position: absolute; z-index: 6; bottom: calc(100% + 12px); left: 50%;
+    width: min(300px, calc(100vw - 32px)); padding: 16px 18px; text-align: left;
+    translate: calc(-50% + var(--tip-x, 0px)) 0;
     background: var(--black); color: var(--white); border-top: 4px solid var(--green); border-radius: var(--radius);
     font: 400 0.95rem/1.5 var(--font-body); hyphens: manual; overflow-wrap: normal;
-    opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.15s ease, transform 0.15s ease;
+    opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(6px);
+    transition: opacity 0.15s ease, transform 0.15s ease, visibility 0s linear 0.15s;
   }
   .tip strong { display: block; margin-bottom: 6px; font: 600 1.35rem/1.05 var(--font-display); text-transform: capitalize; color: var(--green); }
-  .tip::after { content: ""; position: absolute; top: 100%; left: 50%; margin-left: -8px; border: 8px solid transparent; border-top-color: var(--black); }
-  .c0 .tip { left: 0; transform: translate(0, 6px); }
-  .c0 .tip::after { left: 32px; }
-  .c4 .tip { left: auto; right: 0; transform: translate(0, 6px); }
-  .c4 .tip::after { left: auto; right: 24px; }
-  button.cell:hover .tip, button.cell:focus-visible .tip, button.cell.is-open .tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
-  .c0:hover .tip, .c0:focus-visible .tip, .c0.is-open .tip, .c4:hover .tip, .c4:focus-visible .tip, .c4.is-open .tip { transform: none; }
+  .tip::after { content: ""; position: absolute; top: 100%; left: calc(50% - var(--tip-x, 0px)); margin-left: -8px; border: 8px solid transparent; border-top-color: var(--black); }
+  /* Invisible bridge over the gap so the pointer can move onto the popup. */
+  .tip::before { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 14px; }
+  .tip-below .tip { bottom: auto; top: calc(100% + 12px); transform: translateY(-6px); }
+  .tip-below .tip::after { top: auto; bottom: 100%; border-top-color: transparent; border-bottom-color: var(--black); }
+  .tip-below .tip::before { top: auto; bottom: 100%; }
+  button.cell.is-open .tip, button.cell:focus-visible .tip {
+    opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+  @media (hover: hover) {
+    button.cell:hover .tip { opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.15s ease, transform 0.15s ease; }
+  }
+  /* Escape hides the popup until the pointer or focus moves on. */
+  button.cell.tip-off .tip { opacity: 0; visibility: hidden; pointer-events: none; }
 
   .key { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 0; margin: 20px 0 0; font-size: 0.92rem; }
   .key i { display: inline-block; width: 16px; height: 16px; border-radius: 2px; margin-right: 8px; vertical-align: -3px; }
@@ -123,10 +123,5 @@ const uid = Math.random().toString(36).slice(2, 8);
     .head span:first-child { display: none; }
     .cell { min-height: 64px; font-size: 0.72rem; padding: 6px 3px; }
     button.cell .txt::after { display: none; }
-    .c1 .tip, .c2 .tip, .c3 .tip { left: 50%; }
-    .c1 .tip { left: 0; transform: translate(-20%, 6px); }
-    .c3 .tip { left: auto; right: 0; transform: translate(20%, 6px); }
-    .c1:hover .tip, .c1.is-open .tip, .c1:focus-visible .tip { transform: translate(-20%, 0); }
-    .c3:hover .tip, .c3.is-open .tip, .c3:focus-visible .tip { transform: translate(20%, 0); }
   }
 </style>
