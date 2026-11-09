@@ -23,7 +23,7 @@ export const GET: APIRoute = async () => {
   <channel>
     <title>Vertical Immersive Blog</title>
     <link>${SITE}/blog</link>
-    <description>Straight answers about college alternatives, calling and careers for students and parents.</description>
+    <description>Straight answers about calling, careers, faith and the path after high school, for students and parents.</description>
     <language>en-us</language>
 ${items}
   </channel>

@@ -1,12 +1,12 @@
 {
-  "title": "Christian College Alternative in Carmel, IN | Vertical Immersive",
-  "description": "A two-year, Christ-centered college alternative near Carmel, IN. Do paid, real-world work, test-drive careers and graduate debt free.",
+  "title": "Two-Year Immersive Program in Carmel, IN | Vertical Immersive",
+  "description": "A two-year, Christ-centered immersive program in Carmel, IN. Real client work, mentors who expect a lot and the opportunity to earn a paid apprenticeship.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "A two-year college alternative where faith meets real work",
-      "body": "Vertical Immersive is a Christ-centered program in Carmel, Indiana, for young adults who want direction before debt. You'll take hands-on classes, work with real clients from your first semester, and have the opportunity to earn a paid apprenticeship in year two. Then you graduate with a resume, a network and, like 99% of our students, no debt.",
+      "headline": "A two-year path for young adults ready to lead now",
+      "body": "Vertical Immersive is a two-year immersive program in Carmel, Indiana, for young adults who want more responsibility, not less. You'll do real client work from your first semester, train under mentors who expect a lot, and grow in a faith that shapes how you work and lead. In year two, you'll have the opportunity to earn a paid apprenticeship. Most students finish with a portfolio, a professional network and no debt.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
@@ -26,11 +26,11 @@
       "items": [
         {
           "value": "2 years",
-          "label": "Two-year program, half the time of a degree"
+          "label": "Half the time of a four-year degree"
         },
         {
           "value": "32 hrs",
-          "label": "Hours a week in a year-two paid apprenticeship, for students who secure one"
+          "label": "A week in a year-two paid apprenticeship, when you secure one"
         },
         {
           "value": "11:1",
@@ -49,19 +49,19 @@
       "items": [
         {
           "title": "I'm a student",
-          "body": "Not sure what you want to do yet? Good. You'll test-drive real careers, build a resume that impresses employers and grow in your faith with people who get it.",
+          "body": "You're ready for real responsibility now. Here you'll take on client work, test-drive careers and grow in your faith alongside people who push you.",
           "linkLabel": "How the program works",
           "linkHref": "/vertical-immersive-program"
         },
         {
           "title": "I'm a parent",
-          "body": "You want your kid grounded, employable and not buried in debt. Here are straight answers on cost, faith, outcomes and what happens after graduation.",
+          "body": "You've raised someone capable. Here's how we stretch them, with straight answers on cost, faith, outcomes and life after the two years.",
           "linkLabel": "Answers for parents",
           "linkHref": "/parents"
         },
         {
           "title": "Just exploring",
-          "body": "Start with the questions families ask us most, from \"Is it a degree?\" to \"Where do students live?\"",
+          "body": "Most families haven't heard of a path like this. Start with the questions they ask us first, from \"Is it a degree?\" to \"Where do students live?\"",
           "linkLabel": "Read the FAQ",
           "linkHref": "/faq"
         }
@@ -74,7 +74,7 @@
       "items": [
         {
           "title": "Learn by doing",
-          "body": "Immersive classes **Tuesday through Friday**. You work on real client projects, explore careers through field trips and networking, and prepare for your apprenticeship. Plenty of students also work part time.",
+          "body": "Four days a week, **Tuesday through Friday**: life skills and discipleship, field trips to businesses and nonprofits, and classes built around real client projects. Most first-year students also hold a part-time job.",
           "eyebrow": "Year 1 · Climbers"
         },
         {
@@ -217,7 +217,7 @@
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c7fa2530-f984-43d1-9422-cdcf701a8d4a/shiloh.png"
         }
       ],
-      "body": "Students don't pick a major here. They explore business, ministry, the arts, technology, healthcare, education and entrepreneurship, then build a personalized five-year plan. Whether you have no idea what you want to do or already have a path in mind, you'll leave with the skills every career needs.",
+      "body": "Students don't pick a major here. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship through real work, then build a personalized five-year plan. You leave knowing where you're headed, with the skills to get there.",
       "buttons": [
         {
           "label": "See career paths and graduate outcomes",
@@ -232,9 +232,9 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "imageAlt": "Students in a discipleship class at Vertical Immersive",
       "imageSide": "left",
-      "body": "Every class, project and conversation is built on Christian discipleship. Students take discipleship training and classes like *Know What You Believe*, grow in real community with peers, and can join mission trips. We teach that work as worship, whether you end up in a church, a startup or a hospital.",
+      "body": "Every class, project and conversation is built on Christian discipleship. You'll study what you believe and why, grow in Rooted small groups and serve on mission trips. We teach work as worship, so your faith shapes how you lead, whether you end up in a church, a startup or a hospital.",
       "bullets": [
-        "Discipleship training in year one",
+        "Discipleship training and Rooted small groups",
         "Financial Peace University",
         "Mission trip opportunities",
         "Mentors who model faith at work"
@@ -318,7 +318,7 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "See it for yourself",
+      "heading": "Come see the path for yourself",
       "body": "Tour the space, meet the team and ask anything. Tours take 45 minutes, usually on Thursdays.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [

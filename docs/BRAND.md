@@ -36,3 +36,16 @@ Only these six colors. Never introduce another, not even "close enough".
 
 ## Copy checks
 - Run the li-human detector on new page copy (`detect.py`). Target PASS: 70+ overall, no check under 55. Keep protected brand wording (mission, values, signature phrases, scripture, quotes) even when the lexicon flags it.
+
+## Positioning (November 2026)
+**What we are:** a two-year immersive program. Faith, real work and mentorship in one path. Never call Vertical Immersive a "college alternative", an "alternative to college" or "instead of college". Contrast with the traditional path is fine when it's calm and paired with what we offer.
+
+**Who it's for (never say this outright, let it resonate):** driven, capable young adults with a real faith who want to lead and build now. They already sense a lecture hall isn't where they'll do their best work, but nobody has shown them a serious path that isn't a four-year degree. Parents: they've raised a capable, faith-filled kid and want them stretched, not stalled.
+
+**The core move:** reveal the path. "There's another serious option, and here's what it looks like." Then prove it with specifics: real clients from semester one, the opportunity to earn a paid apprenticeship, mentors who expect a lot, faith that shapes how you work and lead.
+
+**Write toward:** responsibility, ownership, standard, excellence, lead, build, earn, prove, stewardship, calling, mentors, Kingdom mindset, ready now, capable now, the climb.
+
+**Write away from (remedial framing):** lost, burned out, unsure, struggling, "no idea what to do", "not cut out for college", "figure out your life", "if college didn't work out", gap year. The reader is ahead, not behind. Lydia's real quote ("I didn't know what I wanted to do whatsoever") stays as her story, but don't build headlines on uncertainty.
+
+**Tone check:** would a valedictorian with a strong faith, who chose not to go to college, feel respected reading this? Would their parent feel proud, not relieved?
