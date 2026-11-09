@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Invest in the future of Kingdom-minded professionals",
-      "body": "Your gift helps cover tuition, programming and support for students who are hungry to grow in faith, leadership and purpose but can't always afford to get there.",
+      "body": "Our students are driven young adults with real faith who want to lead and build now. Your gift covers tuition, programming and support, so cost doesn't decide who gets to start.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8c1d3c99-aee5-4beb-9e06-edc9d271bcbd/teensummitbg.png",
       "buttons": [
         {
@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "The Next 100 Students campaign",
       "tone": "yellow",
-      "body": "We're looking for 100 Champions who'll give monthly to support 100 students. Your gift also funds up to 10 marketing projects each semester for nonprofits, church plants and missionary organizations around the world.\n\nHere's what it takes:\n\n* 40 people at $50 a month\n* 25 people at $100 a month\n* 15 people at $250 a month\n* 12 people at $500 a month\n* 6 people at $850 a month\n* 2 people at $2,000 a month",
+      "body": "We're looking for 100 Champions who'll give monthly to support 100 students. Together, those gifts also fund up to 10 marketing projects each semester for nonprofits, church plants and missionary organizations around the world.\n\nHere's what it takes:\n\n* 40 people at $50 a month\n* 25 people at $100 a month\n* 15 people at $250 a month\n* 12 people at $500 a month\n* 6 people at $850 a month\n* 2 people at $2,000 a month",
       "buttons": [
         {
           "label": "Become a Champion",
@@ -37,7 +37,7 @@
     {
       "_template": "cards",
       "heading": "Champion giving levels",
-      "body": "Give once or pledge monthly. Either way, you're building the foundation our students stand on. We take gifts through Givebutter for the Vertical Immersive Foundation, so it's simple.",
+      "body": "Give once or pledge monthly. Either way, you're building the foundation our students stand on. Gifts go to the Vertical Immersive Foundation through Givebutter, so it's simple.",
       "tone": "light",
       "anchor": "ways",
       "items": [
@@ -88,7 +88,7 @@
     {
       "_template": "cards",
       "heading": "Give once to something specific",
-      "body": "Want your gift to land somewhere specific? One-time gifts go straight to students: life-changing experiences, scholarships and hands-on projects that serve local and global nonprofits.",
+      "body": "One-time gifts go straight to students: life-changing experiences, scholarships and hands-on projects that serve local and global nonprofits. Pick where yours goes.",
       "tone": "sand",
       "items": [
         {
@@ -111,7 +111,7 @@
         },
         {
           "title": "Mission trips",
-          "body": "Every student raises funds for our annual mission trip. This year it's Greece in March 2027, at $3,000 per student. Help them get there.",
+          "body": "Every student raises funds for our annual mission trip. The next one is Greece in March 2027, at $3,000 per student. Help them get there.",
           "linkLabel": "Support a student",
           "linkHref": "https://givebutter.com/verticalmissions/allmissions"
         }
@@ -134,9 +134,9 @@
     },
     {
       "_template": "richText",
-      "heading": "What giving has made possible",
+      "heading": "What your giving has built",
       "tone": "dark",
-      "body": "* 12 websites and marketing campaigns launched for small nonprofits\n* 3 testimonial videos to help ministries share their stories\n* A full marketing plan developed and carried out for a startup company\n* Students sent on international mission trips\n* Our first Vertical Teen Conference, equipping students to lead boldly\n* Graduates placed in full-time roles at faith-focused companies\n* A student who pursued full-time ministry and is now in seminary\n* Over 100 young entrepreneurs (ages 6 to 17) trained through our [Makers Market](/makers-market)"
+      "body": "Here's what Champions like you have already made possible:\n\n* 12 websites and marketing campaigns launched for small nonprofits\n* 3 testimonial videos to help ministries share their stories\n* A full marketing plan developed and carried out for a startup company\n* Students sent on international mission trips, including Morocco\n* Our first Vertical Teen Conference, equipping students to lead boldly\n* Multiple graduates placed in full-time roles at faith-focused companies\n* A student who pursued full-time ministry and is now in seminary\n* Over 100 young entrepreneurs (ages 6 to 17) trained through our [Makers Market](/makers-market)"
     },
     {
       "_template": "ctaBanner",
