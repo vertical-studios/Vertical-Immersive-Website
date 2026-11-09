@@ -474,6 +474,23 @@ export default defineConfig({
             ],
           },
           {
+            type: "string",
+            name: "familyNote",
+            label: "Footer: Vertical Life note (HTML link allowed)",
+            ui: { component: "textarea" },
+          },
+          {
+            type: "object",
+            name: "family",
+            label: "Footer: Vertical Life family links",
+            list: true,
+            ui: { itemProps: (i: any) => ({ label: i?.label }) },
+            fields: [
+              { type: "string", name: "label", label: "Label" },
+              { type: "string", name: "href", label: "Link" },
+            ],
+          },
+          {
             type: "object",
             name: "navCta",
             label: "Menu button",

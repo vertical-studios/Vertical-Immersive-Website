@@ -110,6 +110,16 @@
       ]
     },
     {
+      "_template": "testimonials",
+      "heading": "How one apprenticeship turned into a job",
+      "items": [
+        {
+          "quote": "My apprenticeship was at Domi Agency Real Estate in Carmel, Indiana. I started in July 2024 and continued full-time there after graduation. I chose that apprenticeship because it was an exploration into a field of work I was very interested in, and it was a people-facing job, which I desired. I also found it completely on my own by networking, which made it nice to see the fruits of my hard work.",
+          "name": "Montana Paul"
+        }
+      ]
+    },
+    {
       "_template": "ctaBanner",
       "heading": "Real work, real success",
       "body": "Lydia was a homeschooler from Cincinnati with no idea what she wanted to do. Three apprenticeships later, she'd found operations. Here's how she got there.",

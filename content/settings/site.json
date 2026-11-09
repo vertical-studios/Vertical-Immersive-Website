@@ -260,5 +260,20 @@
       "label": "Contact us",
       "href": "/contact-us"
     }
+  ],
+  "familyNote": "Vertical Immersive is part of <a href=\"https://www.thevertical.life/\" target=\"_blank\" rel=\"noopener\">Vertical Life</a>, a family of Kingdom-minded organizations working side by side at Vertical Life at the Atrium in Carmel.",
+  "family": [
+    {
+      "label": "Vertical Life",
+      "href": "https://www.thevertical.life/"
+    },
+    {
+      "label": "Vertical Studios",
+      "href": "https://www.verticalstudios.life/"
+    },
+    {
+      "label": "Vertical Wealth",
+      "href": "https://www.verticalwealth.life/"
+    }
   ]
 }

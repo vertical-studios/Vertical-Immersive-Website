@@ -7,6 +7,7 @@ const year = new Date().getFullYear();
     <div>
       <p class="tag">Prepare for<br />Immeasurably More</p>
       <p class="addr">{settings.locationNote}<br />{settings.address}</p>
+      {settings.familyNote && <p class="family" set:html={settings.familyNote} />}
     </div>
     <div class="ctas">
       <a class="btn btn-primary" href="/tour">Schedule a Tour</a>
@@ -28,12 +29,32 @@ const year = new Date().getFullYear();
       ))}
     </ul>
   </div>
+  {settings.family?.length > 0 && (
+    <div class="sub">
+      <div class="wrap subin">
+        <span class="part">Part of Vertical Life</span>
+        <ul>
+          {settings.family.map((l: any) => (
+            <li><a href={l.href} target="_blank" rel="noopener">{l.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )}
 </footer>
 
 <style>
   .site-footer { background: var(--ink); color: var(--paper); padding-top: 80px; border-top: 3px solid var(--green); }
   .grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: end; }
   .tag { font-family: var(--font-display); text-transform: capitalize; font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 0.92; color: var(--yellow-light); margin: 0 0 24px; }
+  .family { color: var(--muted-on-dark); max-width: 46ch; margin-top: 14px; }
+  .family :global(a) { color: var(--white); text-decoration-color: var(--green); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .sub { background: var(--white); color: var(--black); border-top: 4px solid var(--yellow); }
+  .subin { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 14px; }
+  .part { font: 600 1.25rem/1 var(--font-display); text-transform: capitalize; }
+  .sub ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 0; padding: 0; }
+  .sub a { display: inline-block; padding-block: 12px; font: 600 1.25rem/1 var(--font-display); color: var(--black); text-decoration: none; border-bottom: 3px solid transparent; }
+  .sub a:hover, .sub a:focus-visible { border-bottom-color: var(--yellow); }
   .addr { color: var(--muted-on-dark); max-width: 42ch; }
   .ctas { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
   .ctas .btn { width: 100%; justify-content: center; }

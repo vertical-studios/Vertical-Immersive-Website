@@ -88,14 +88,14 @@
     {
       "_template": "weekSchedule",
       "heading": "A week at Vertical Immersive",
-      "body": "Year one is built around immersive classes with room to work. Year two shifts to real work, with classes on Fridays.",
+      "body": "Year one mixes life skills, time in the community and classes. Year two shifts to real work, with classes on Fridays.",
       "rows": [
         {
           "label": "Year 1 · Climbers",
           "mon": "Open",
-          "tue": "Classes",
-          "wed": "Classes",
-          "thu": "Classes",
+          "tue": "Life skills",
+          "wed": "Field trips",
+          "thu": "Life skills",
           "fri": "Classes"
         },
         {
@@ -107,7 +107,7 @@
           "fri": "Classes"
         }
       ],
-      "footnote": "Year two shows a 32-hour-a-week paid apprenticeship for students who secure one. Apprenticeship days vary by employer.",
+      "footnote": "Year 1 averages about 25 hours a week in class, on projects or on field trips, and most first-year students hold a part-time job on nights and weekends. Year 2 averages about 10 program hours a week, which leaves room for an apprenticeship. Students find their own apprenticeships with coaching from our team, and apprenticeship days vary by employer.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -142,12 +142,12 @@
         },
         {
           "label": "Private Christian college",
-          "sublabel": "Four years, private college tuition and fees",
-          "value": 185400,
-          "display": "$185,400"
+          "sublabel": "Four years, average of Taylor, Indiana Wesleyan and Anderson tuition",
+          "value": 150611,
+          "display": "$150,600"
         }
       ],
-      "footnote": "Vertical Immersive tuition is $12,000 a year. College figures are four times the 2026 to 2027 national averages for published tuition and fees ($12,290 public in-state, $46,350 private nonprofit) from College Board, Trends in College Pricing 2026. Housing, meals and books are not included for any path, and grant aid lowers what many families pay.",
+      "footnote": "Vertical Immersive tuition is $12,000 a year. Private Christian college is the average of four years of 2026 to 2027 tuition at Taylor University ($41,300 a year), Indiana Wesleyan University, Marion ($34,058) and Anderson University ($37,600), from each school's published rates. Public college is four years of the national average in-state tuition and fees ($12,290, College Board, Trends in College Pricing 2026). Housing, meals, fees and books are not included for any path, and grant aid lowers what many families pay.",
       "buttons": [
         {
           "label": "See the full cost breakdown",

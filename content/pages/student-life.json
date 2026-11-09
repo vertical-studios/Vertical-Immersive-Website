@@ -27,11 +27,11 @@
         },
         {
           "title": "Field trips",
-          "body": "Visit local nonprofits and businesses to see a range of careers up close, and the skills each one takes."
+          "body": "Most Wednesdays you're out visiting businesses, churches and nonprofits, like Traders Point Church, Cabin Coffee and Hope Center, and asking their leaders direct questions."
         },
         {
           "title": "Committees",
-          "body": "Every student joins one of three committees: **Events**, **Culture** or **MarComm**. It's leadership practice with your friends."
+          "body": "Every student joins one of two committees: **Marketing & Communications** or **Culture**. You learn new skills and work alongside your friends."
         },
         {
           "title": "Mission trips",
@@ -41,6 +41,21 @@
       "body": "Plus retreats, Student Fun Days and professional networking events."
     },
     {
+      "_template": "imageText",
+      "heading": "Wednesdays happen out in the community",
+      "image": "/uploads/field-trip.jpg",
+      "imageAlt": "Vertical Immersive students on a community service field trip",
+      "imageSide": "right",
+      "body": "Each visit shows you how a business, nonprofit or ministry actually runs. You come back with notes, contacts and a clearer picture of the work.",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        }
+      ]
+    },
+    {
       "_template": "verse",
       "text": "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community.",
       "reference": "Kaitlyn Smith, COO"
@@ -48,8 +63,8 @@
     {
       "_template": "imageText",
       "heading": "Leadership you practice, not just study",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ad90bc21-7ebe-4a56-bda7-a4683c36a042/PXL_20250926_190618998.MP.jpg",
-      "imageAlt": "Vertical Immersive students together at a student event",
+      "image": "/uploads/students-laptop.jpg",
+      "imageAlt": "Two Vertical Immersive students working together at laptops",
       "imageSide": "left",
       "body": "Students get clear expectations, an honest look at their current skill level, and focused ways to improve. Then they apply it, in class, in their committees and in their apprenticeships. That's how confidence gets built.",
       "buttons": [

@@ -41,14 +41,14 @@
     {
       "_template": "weekSchedule",
       "heading": "A week at Vertical Immersive",
-      "body": "Year one is built around immersive classes with room to work. Year two shifts to real work, with classes on Fridays.",
+      "body": "Year one mixes life skills, time in the community and classes. Year two shifts to real work, with classes on Fridays.",
       "rows": [
         {
           "label": "Year 1 · Climbers",
           "mon": "Open",
-          "tue": "Classes",
-          "wed": "Classes",
-          "thu": "Classes",
+          "tue": "Life skills",
+          "wed": "Field trips",
+          "thu": "Life skills",
           "fri": "Classes"
         },
         {
@@ -60,7 +60,7 @@
           "fri": "Classes"
         }
       ],
-      "footnote": "Year two shows a 32-hour-a-week paid apprenticeship for students who secure one. Apprenticeship days vary by employer.",
+      "footnote": "Year 1 averages about 25 hours a week in class, on projects or on field trips, and most first-year students hold a part-time job on nights and weekends. Year 2 averages about 10 program hours a week, which leaves room for an apprenticeship. Students find their own apprenticeships with coaching from our team, and apprenticeship days vary by employer.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -71,6 +71,28 @@
           "label": "See what it costs",
           "href": "/tuition",
           "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "tone": "light",
+      "heading": "Inside a first-year week",
+      "items": [
+        {
+          "eyebrow": "Tuesday and Thursday",
+          "title": "Life skills and discipleship",
+          "body": "These days produce the most visible growth.\n\n* Sessions with Brian Wheeler on habits, growth and Working Genius\n* Dave Ramsey's Financial Peace University\n* Leadership development and career goals\n* Microsoft 365, ClickUp and basic AI tools\n* Committees: Marketing & Communications or Culture\n* Rooted, a small group built around seven rhythms of discipleship"
+        },
+        {
+          "eyebrow": "Wednesday",
+          "title": "Out in the community",
+          "body": "You visit businesses, churches and nonprofits and ask leaders direct questions. Past visits include Traders Point Church, Cabin Coffee and Hope Center. On weeks without a visit, guest speakers come to us."
+        },
+        {
+          "eyebrow": "Friday",
+          "title": "Classes and capstones",
+          "body": "Hard skills, professional communication and a biblical worldview, taught through discussion and hands-on work. Every semester ends with a capstone project that goes in your portfolio."
         }
       ]
     },
@@ -158,6 +180,10 @@
       "_template": "faq",
       "heading": "Program questions",
       "items": [
+        {
+          "question": "Do I have to find my own apprenticeship?",
+          "answer": "Yes, with our help, and that's on purpose. You'll learn to network, research and land the role yourself, with mentoring and tools from our team the whole way. Owning that search is a skill you'll use for the rest of your career."
+        },
         {
           "question": "What does a typical week look like?",
           "answer": "In year one, your classes run Tuesday through Friday during the fall and spring semesters. That leaves you room to work (up to 25 hours a week), volunteer, worship and rest. In year two, you'll have the opportunity to secure a 32-hour-a-week paid apprenticeship, and you'll come in for classes on Fridays."
