@@ -81,4 +81,4 @@ Start with these small steps to build confidence:
 
 Confidence isn't instant. It's built through small, manageable steps, proving to yourself you can do it and celebrating small wins. Vertical Immersive students practice this at networking events with professionals throughout the [program](/vertical-immersive-program), and our [networking for beginners](/blog/networking-for-beginners) guide has more ideas. You've got this. **Now go talk to people.**
 
-Come see if Vertical Immersive is right for you: [schedule a tour](/tour).
+Want a place to practice with professionals who want you to succeed? [Schedule a tour](/tour).

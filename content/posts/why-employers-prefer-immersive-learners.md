@@ -24,7 +24,7 @@ In immersive programs like Vertical Immersive, students build the skills employe
 
 - **Practical problem solving** comes from tackling real challenges for actual clients. When a business will actually use your solution, you think differently than when you're preparing for an exam.
 - **Teamwork and collaboration** grow naturally when students work on projects with teammates from different backgrounds, just as they will at work.
-- **Communication** grows through regular client interactions, team presentations and honest feedback. Students learn to express themselves clearly, persuasively and professionally. Poor communication skills were among the most common reasons hires didn't work out in the Intelligent.com survey.
+- **Communication** grows through regular client interactions, team presentations and honest feedback. Students learn to express themselves clearly, persuasively and professionally. Poor communication skills were among the most common reasons hires didn't work out in the [Intelligent.com survey](https://www.intelligent.com/1-in-6-companies-are-hesitant-to-hire-recent-college-graduates/).
 
 Vertical Immersive students practice email correspondence with clients, make cold calls to invite professionals to events, run meetings, and give talks and presentations at networking events and workshops. They learn to think on their feet by managing events and activities before their first apprenticeship. All of it builds confidence and competence, and with them **adaptability** and **resilience**.
 
@@ -34,7 +34,7 @@ When technology changes fast, the ability to learn, unlearn and relearn is worth
 
 Immersive learning also develops something more fundamental: character. Qualities like **integrity, perseverance and humility** matter a great deal at work.
 
-**Work ethic and personal responsibility** grow when students face real deadlines and deliverables that affect other people. Those qualities are hard to build when the only consequence of a missed deadline is a lower grade. (In the same survey, 55% of hiring managers said recent graduates lack a work ethic.)
+**Work ethic and personal responsibility** grow when students face real deadlines and deliverables that affect other people. Those qualities are hard to build when the only consequence of a missed deadline is a lower grade. (In the [same survey](https://www.intelligent.com/1-in-6-companies-are-hesitant-to-hire-recent-college-graduates/), 55% of hiring managers said recent graduates lack a work ethic.)
 
 **Leadership** grows when students are given increasing responsibility on real projects. They learn to inspire others, address conflict directly and accomplish goals through influence rather than authority.
 

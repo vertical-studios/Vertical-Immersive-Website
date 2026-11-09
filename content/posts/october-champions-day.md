@@ -20,4 +20,4 @@ Champions are the professionals and organizations who invest in our students. Th
 
 We are grateful for our champions' impact and look forward to continued growth as we work together.
 
-Want to invest in the next generation? Become a Champion: [request information](/contact-us).
+Want to invest in the next generation? [Become a Champion](/champions).

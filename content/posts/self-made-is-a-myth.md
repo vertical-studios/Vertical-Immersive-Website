@@ -14,7 +14,7 @@ Brian, a father of six and a grandparent, shares stories about his family and hi
 
 ## An early start in business
 
-Brian's entrepreneurial streak started early, thanks to a family with a business background. He started his first business at 16 and has since worked across several industries, including wealth management and real estate. Today that includes Vertical Immersive, a college alternative built on practical, faith-based learning where students work on real-world projects to gain tangible skills and experience. You can see how it works on our [program overview](/vertical-immersive-program).
+Brian's entrepreneurial streak started early, thanks to a family with a business background. He started his first business at 16 and has since worked across several industries, including wealth management and real estate. Today that includes Vertical Immersive, a two-year immersive program built on practical, faith-based learning, where students do real client work and build skills and experience employers can see. You can see how it works on our [program overview](/vertical-immersive-program).
 
 ## What students can take from it
 

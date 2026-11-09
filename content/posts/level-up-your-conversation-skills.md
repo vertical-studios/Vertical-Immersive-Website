@@ -113,4 +113,4 @@ You'll meet people who are older and younger, with different jobs, experiences, 
 
 The winning combination? **Genuine curiosity plus basic respect.** It builds bridges far better than faking a style or trying to impress. At Vertical Immersive, students practice these skills constantly with clients, at networking events and in apprenticeships. See how on our [program overview](/vertical-immersive-program).
 
-Come see if Vertical Immersive is right for you: [schedule a tour](/tour).
+Ready to try these with real clients and professionals? [Schedule a tour](/tour).

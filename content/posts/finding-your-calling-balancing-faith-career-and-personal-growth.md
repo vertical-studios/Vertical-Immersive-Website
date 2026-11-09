@@ -22,7 +22,7 @@ He also described "work as worship": the idea that any job can be a form of wors
 
 ## What this means for students and parents
 
-For students, the message is a reminder that it's okay not to have all the answers right away. Exploring different interests and leaning into the ways you are uniquely gifted can lead you toward God's purpose. If that sounds like you, read our guide on [what to do if you don't know what you want to do](/blog/what-to-do-if-you-dont-know-what-you-want-to-do).
+For students, the message is that you don't need every answer before you start. Exploring different interests and leaning into the ways you're uniquely gifted can lead you toward God's purpose. For practical ways to test your options, read our guide to [finding your lane](/blog/what-to-do-if-you-dont-know-what-you-want-to-do).
 
 For parents, Brian's discussion reinforces the value of guiding children through faith and encouraging them to seek God's direction, rather than simply fitting into society's expectations.
 

@@ -17,13 +17,13 @@ faqs:
     answer: "For many, yes. Homeschool families tend to appreciate the small classes, discipleship focus, flexible schedules and personalized five-year plans. Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. It isn't a degree program, so students who need a degree for their career plan for that as a later step."
 ---
 
-After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and readiness, not on how they were schooled. Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
+After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and where they'll be stretched most, not on how they were schooled. Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
 
-Homeschool families tend to think carefully about what comes next. You have spent years shaping your student's education around who they're. It makes sense to bring that same intentionality to the step after graduation.
+Homeschool families tend to think carefully about what comes next. You've spent years shaping your student's education around who they are. Bring that same intentionality to the step after graduation. It pays off.
 
 ## Start with the paperwork: transcripts and records
 
-Before you compare options, gather the documents almost every school, program or employer will ask for. Homeschool parents usually act as the school, so this falls to you.
+Before you compare options, gather the documents almost every school, program or employer will ask for. You're the school, so this falls to you.
 
 Put together:
 
@@ -38,11 +38,11 @@ Check your state's homeschool laws for anything you need to keep on file. Keep d
 
 ## Is college the right next step after homeschool?
 
-For many homeschoolers it's, particularly if they're aiming at a career that requires a degree, such as nursing, engineering, teaching or law. Colleges admit homeschool graduates all the time, and many have specific guidance for them.
+For many homeschoolers it is, particularly if they're aiming at a career that requires a degree, such as nursing, engineering, teaching or law. Colleges admit homeschool graduates all the time. Many have specific guidance for you.
 
 ### How college admissions work for homeschoolers
 
-Most colleges look for the same things they want from any applicant, just presented differently:
+Most colleges want the same things from your student that they want from any applicant, just presented differently:
 
 - A transcript and course descriptions that show rigor
 - Test scores, where the school requires or considers them
@@ -53,17 +53,17 @@ Visit each school's admissions website and look for a homeschool page. If there 
 
 ### Federal aid for homeschool graduates
 
-Families often ask whether homeschooling affects financial aid. According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement for federal aid. Schools must participate in federal aid programs for that to apply, so confirm with each one.
+You may be wondering whether homeschooling affects financial aid. It's one of the most common questions we hear. According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement for federal aid. Schools must participate in federal aid programs for that to apply, so confirm with each one you're considering.
 
 ## What about dual credit and community college?
 
-Dual credit lets students earn college credit while still in high school, often through a local community college or an online program. Community college after graduation is another low-cost way to knock out general education courses.
+Dual credit lets your student earn college credit while still in high school, often through a local community college or an online program. Community college after graduation is another low-cost way to knock out general education courses.
 
-Both can save money and help a student test the waters of college-level work. The big caution: confirm in writing which credits will transfer to the four-year school your student may eventually attend. Credits only save money if they count.
+Both can save you money and let your student test college-level work. The big caution: confirm in writing which credits will transfer to the four-year school your student may eventually attend. Credits only save money if they count.
 
 ## Should my homeschooler work for a year first?
 
-Working full time for a year is a legitimate choice, not a failure to launch. It builds responsibility, a resume and savings. It also answers questions a classroom can't, like "do I actually enjoy this kind of work?"
+Working full time for a year is a legitimate choice. It builds responsibility, a resume and savings. It also answers questions a classroom can't, like "do I actually enjoy this kind of work?"
 
 To make a work year count:
 
@@ -87,7 +87,7 @@ Vertical Immersive is one of these programs, and it was built with families like
 - **Flexible schedules** that leave time to worship, work and earn money, volunteer and rest
 - **Community** through retreats, mission trips, field trips and Student Fun Days
 
-Students don't choose a major. They test-drive careers in fields like business, ministry, technology, healthcare, education and the arts, then build a personalized five-year plan. Most start working in their chosen field during year two.
+Your student won't choose a major. They'll test-drive careers in fields like business, ministry, technology, healthcare, education and the arts, then build a personalized five-year plan. Most start working in their chosen field during year two.
 
 The honest trade-off: Vertical Immersive isn't a degree program. If your student's path requires a degree, they'll still need one. Some graduates go on to further schooling, like nursing or engineering, and arrive with more maturity and a clearer reason for being there.
 
@@ -101,7 +101,7 @@ Today she works in operations leadership and teaches the Personal Brand class at
 
 ## How do we choose between these options?
 
-Sit down with your graduate and work through a few questions together:
+Sit down with your graduate and work through these together. Write the answers down:
 
 1. **Does the career they're considering require a degree?** If yes, plan the most affordable route to it.
 2. **How much real work have they seen up close?** If not much, let them test careers before making expensive commitments.

@@ -17,19 +17,19 @@ faqs:
     answer: "In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship, with classes on Fridays and estimated take-home pay of $12,000 to $19,000. Students find their own apprenticeships through networking and informational interviews, with coaching from our team. For details, [book a 15-minute call](/call)."
 ---
 
-The main difference between a paid apprenticeship and an internship is purpose. An apprenticeship is a job designed to train someone into a specific role over months or years, with steady pay and a mentor. An internship is usually a shorter, more exploratory experience that may or may not be paid. Both can be valuable, but they solve different problems.
+The main difference between a paid apprenticeship and an internship is purpose. An apprenticeship is a job designed to train you into a specific role over months or years, with steady pay and a mentor. An internship is usually a shorter, more exploratory experience that may or may not be paid. Both can be valuable, but they solve different problems.
 
-If your student is weighing a paid apprenticeship vs internship, the details below will help you compare offers and spot the good ones.
+Whether you're the student weighing a paid apprenticeship vs internship or the parent helping them decide, the details below will help you compare offers and spot the good ones.
 
-## What's an apprenticeship?
+## What is an apprenticeship?
 
-An apprenticeship is paid, structured, on-the-job training. The apprentice works alongside experienced people, takes on more responsibility as skills grow, and usually combines work with some form of classroom learning.
+An apprenticeship is paid, structured, on-the-job training. You work alongside experienced people, take on more responsibility as your skills grow, and usually combine work with some form of classroom learning.
 
 Apprenticeships are most often associated with skilled trades like electrical work and plumbing, but they now show up in healthcare, IT, business, marketing and many other fields.
 
 ### Registered vs. informal apprenticeships
 
-Here's an important distinction many families miss. A **registered apprenticeship** is a specific, formal category in the United States. According to [Apprenticeship.gov](https://www.apprenticeship.gov/employers/registered-apprenticeship-program), registered apprenticeships are approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency, and they include:
+Here's an important distinction many families miss, and it's worth knowing before you compare offers. A **registered apprenticeship** is a specific, formal category in the United States. According to [Apprenticeship.gov](https://www.apprenticeship.gov/employers/registered-apprenticeship-program), registered apprenticeships are approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency, and they include:
 
 - A paid job with progressive wage increases as skills grow
 - Structured on-the-job learning with an experienced mentor
@@ -40,9 +40,9 @@ The Department of Labor also reports that [over 93% of registered apprenticeship
 
 Many other programs use the word "apprenticeship" without being registered. That doesn't make them bad. Plenty of informal or program-based apprenticeships offer excellent pay, mentoring and experience. It just means they don't carry the formal registration or the national credential, so you should ask directly what a given program includes.
 
-## What's an internship?
+## What is an internship?
 
-An internship is a temporary work experience, often over a summer or a single semester, that lets a student try out a field or company. Interns may help with projects, shadow staff, or do entry-level tasks.
+An internship is a temporary work experience, often over a summer or a single semester, that lets you try out a field or company. You might help with projects, shadow staff or do entry-level tasks.
 
 Internships are great for exploration and networking. They're often shorter and less structured than apprenticeships, and the quality varies a lot from one employer to the next.
 
@@ -50,7 +50,7 @@ Internships are great for exploration and networking. They're often shorter and 
 
 Not always. The U.S. Department of Labor's [Fact Sheet #71](https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships) explains that courts use a "primary beneficiary test" to decide whether an intern at a for-profit company is actually an employee under the Fair Labor Standards Act. The test looks at the economic reality of the relationship: who benefits more, the intern or the employer? If the employer is the primary beneficiary, the intern is likely an employee who must be paid.
 
-In practice, this means unpaid internships should be genuinely educational. If an unpaid "intern" is simply doing a regular employee's job, that's a warning sign.
+In practice, this means an unpaid internship should be genuinely educational. If you're offered an unpaid "internship" that's really a regular employee's job, treat it as a warning sign.
 
 ## Paid apprenticeship vs internship: side-by-side comparison
 
@@ -68,7 +68,7 @@ In practice, this means unpaid internships should be genuinely educational. If a
 
 ## Which is right for my student?
 
-Think about where your student is right now.
+Think about where your student is right now, and what they want the next year to build. If you're the student, answer for yourself.
 
 **An internship may fit if your student:**
 
@@ -83,11 +83,11 @@ Think about where your student is right now.
 - Is ready to commit to building skills over a longer stretch
 - Wants a mentor and a clear progression
 
-Many students benefit from both at different stages. If your student hasn't settled on a field yet, our guide to [finding your lane](/blog/what-to-do-if-you-dont-know-what-you-want-to-do) offers practical ways to test careers first.
+Many students benefit from both at different stages, and you don't have to choose one forever. If your student hasn't settled on a field yet, our guide to [finding your lane](/blog/what-to-do-if-you-dont-know-what-you-want-to-do) offers practical ways to test careers first.
 
 ## What should we look for in a good program?
 
-Whether it's called an apprenticeship or an internship, quality comes down to a few things. Ask:
+Whether it's called an apprenticeship or an internship, quality comes down to a few things. Before you say yes, ask:
 
 - **What will my student actually do each week?** Look for real responsibilities, not just errands.
 - **Who is the mentor, and how often will they meet?** A named person with regular check-ins is a strong sign.
@@ -98,7 +98,7 @@ Whether it's called an apprenticeship or an internship, quality comes down to a 
 
 ## What are the red flags?
 
-Watch for these warning signs:
+Walk away, or at least slow down, if you see these:
 
 - Unpaid work that looks like a regular job with no real learning
 - Vague descriptions like "help out where needed" with no defined projects

@@ -1,6 +1,6 @@
 ---
 title: "Fall 2025 capstones: first-year students serve real clients"
-description: "Our first-year students took on fall 2025 capstone projects for Wisdom Builders, Soundpointe and Vertical Life. Here is what each team built and learned."
+description: "Our first-year students took on fall 2025 capstone projects for Wisdom Builders, Soundpointe and Vertical Life. Here is what each team took on and learned."
 date: 2025-11-25
 author: "Vertical Studios"
 category: "News and Stories"

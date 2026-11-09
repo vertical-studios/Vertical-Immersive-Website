@@ -4,8 +4,8 @@ description: "Weighing a gap year vs a college alternative? Compare structure, c
 date: 2026-10-28
 author: "Vertical Immersive"
 category: "For Students"
-image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/4901fe66-438a-46db-bc2d-4bc5f23efcd6/03+%281%29.jpg"
-imageAlt: "Vertical Immersive students spending time together"
+image: "/uploads/students-sticky-notes.jpg"
+imageAlt: "Vertical Immersive students mapping out goals on a wall of sticky notes, with one reading Direction"
 faqs:
   - question: "What's the difference between a gap year and a structured program?"
     answer: "A gap year is a year, usually right after high school, that you design yourself. A structured program, like a two-year immersive program, gives you a schedule, instructors, a cohort, real work and a defined finish line."
@@ -56,13 +56,13 @@ Be honest about how you do your best work. If you thrive with a blank calendar a
 
 ## Which one costs less?
 
-It depends on what you do with the gap year. Working full time while living at home can cost almost nothing and even let you save. Organized gap year programs and travel can cost a lot.
+It depends on what you do with the gap year. Working full time while living at home can cost almost nothing. You might even save. Organized gap year programs and travel can cost a lot.
 
 A structured program has a price tag, but it can also pay you back. At Vertical Immersive, tuition is $12,000 a year. First-year students can work part time, typically earning $5,000 to $11,000, and students who secure a year-two apprenticeship have an estimated take-home of $12,000 to $19,000. Those earnings can offset most or all of tuition, and 99% of students graduate debt free. The full breakdown is on the [tuition page](/tuition).
 
 ## What about momentum?
 
-This is the quiet difference most people miss. After high school, you have routines: waking up, showing up, finishing what you start. A year off can be restful, but routines fade fast.
+This is the quiet difference most people miss. After high school, you have routines: waking up, showing up, finishing what you start. Routines fade fast.
 
 A structured program keeps your momentum going while you aim it somewhere new. You're still learning, still showing up, still around people who are moving forward. That doesn't make a gap year wrong. It just means a gap year needs a plan with real checkpoints.
 
@@ -98,7 +98,7 @@ A structured program is a strong choice if you:
 
 ## Can you combine a gap year and a structured program?
 
-Yes, and for some students it's the best of both. You might work full time for a year and save money, then enroll in a structured program with a sharper idea of what you want to test. Or you might choose a program that already leaves room for life outside class.
+Yes. For some students it's the best of both. You might work full time for a year and save money, then enroll in a structured program with a sharper idea of what you want to test. Or you might choose a program that already leaves room for life outside class.
 
 At Vertical Immersive, the schedule is built to leave time to worship, work and earn money, volunteer and rest. First-year students can work up to 25 hours a week outside program hours. That means you keep some of what makes a gap year appealing (a paycheck, service, room to breathe) while you build something.
 

@@ -85,9 +85,9 @@ If an interview goes well, ask if you can shadow them for half a day. Watching r
 
 Pick one career from your list and do a small version of it.
 
-- Curious about marketing? Run social media for a local nonprofit or church event.
-- Curious about video? Film and edit a two-minute story about someone you admire.
-- Curious about business? Sell something small and track every dollar.
+- Curious about marketing? Run Instagram for a local nonprofit or a church event for 14 days and track what gets shared.
+- Curious about video? Film and edit a 2-minute story about someone you admire.
+- Curious about business? Sell something small on Etsy or at a farmers market and track every dollar in Google Sheets.
 - Curious about teaching or ministry? Help lead a youth group lesson.
 
 The goal isn't to be great. The goal is to notice whether you want to get better.
@@ -115,7 +115,7 @@ Keep all your answers in one place. After a few months, you'll have something mo
 
 ## Where Vertical Immersive fits
 
-If you want a serious structure for this process, with real clients and real stakes, that's what [Vertical Immersive](/vertical-immersive-program) is built for. Students don't pick a major. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, starting with real client work in their first semester. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship in their chosen field. They find it themselves, through networking and informational interviews, with coaching from our team. Along the way, each student builds a personalized five-year plan.
+If you want a serious structure for this process, with real clients and real stakes, that's what [Vertical Immersive](/vertical-immersive-program) is built for. Students don't pick a major. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, starting with real client work in their first semester. On Wednesdays, first-year students visit places like Traders Point Church, Cabin Coffee and Hope Center and ask the leaders who run them direct questions. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship in their chosen field. They find it themselves, through networking and informational interviews, with coaching from our team. Along the way, each student builds a personalized five-year plan.
 
 It's a two-year, Christ-centered immersive program in Carmel, Indiana. It isn't a degree program, and some graduates go on to further school when their path requires it.
 

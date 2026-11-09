@@ -13,13 +13,13 @@ faqs:
     answer: "Not exactly. Your primary calling is to follow Christ, and that calling goes with you into every job, relationship and season. Your career is one important place where you live that calling out, and it may change several times."
   - question: "What if I pick the wrong career?"
     answer: "God is not hiding a single right answer and waiting for you to miss it. Proverbs 16:9 says we plan our course while the Lord establishes our steps. Faithful work in a role that turns out to be temporary is never wasted."
-  - question: "Can a Christian college alternative help me discern my calling?"
-    answer: "It can. At Vertical Immersive, students test-drive careers through real client work and paid apprenticeships while growing in faith through classes like Know What You Believe and Discipleship Training. It is a place to try, reflect and grow in community."
+  - question: "Can a Christian immersive program help me discern my calling?"
+    answer: "It can. At Vertical Immersive, a two-year immersive program in Carmel, Indiana, students test-drive careers through real client work and, in year two, the opportunity to secure a paid apprenticeship, while growing in faith through classes like Know What You Believe and Discipleship Training. It's a place to work hard, reflect and grow in community."
 ---
 
 To find your calling as a Christian, start with what God has already made clear in Scripture, then take faithful next steps: serve where you are, use the gifts you have, and treat your work as worship. Calling is rarely a single bolt of lightning. For most believers, it comes into focus over time, through obedience, real-world experience and the counsel of people who know you well.
 
-If you are 17 or 18 and feel pressure to know your exact purpose right now, take a breath. That pressure usually doesn't come from God. Here is a more freeing way to think about it.
+If you're 17 or 18, ready to get moving, and feel pressure to know your exact purpose before you take a step, take a breath. That pressure usually doesn't come from God. Here's a more freeing way to think about it.
 
 *Scripture quotations in this article are from the New International Version (NIV).*
 
@@ -89,9 +89,9 @@ Colossians 3:23 says, "Whatever you do, work at it with all your heart, as worki
 
 This changes the question. Instead of only asking "What is my calling?", you can also ask "How do I honor God in the work in front of me today?" The second question is one you can answer right now.
 
-## What if you feel stuck?
+## What if the next step isn't clear?
 
-Feeling stuck is common, and it is not a sign that God has forgotten you. A few things help:
+It happens to faithful people at every age, and it isn't a sign that God has forgotten you. A few things help:
 
 - **Take the next obvious step.** Finish what you started. Apply for the job. Have the conversation.
 - **Narrow your options by trying them.** Experience gives clarity that thinking alone can't.
@@ -101,7 +101,7 @@ Psalm 119:105 says, "Your word is a lamp for my feet, a light on my path." A lam
 
 ## Discerning your calling in community
 
-This is the heart of what we do at [Vertical Immersive](/vertical-immersive-program), a two-year, Christ-centered college alternative near Carmel, Indiana. Our mission, since 2013, is "To immerse students in a Kingdom mindset; cultivating and inspiring future leaders towards purposeful living."
+This is the heart of what we do at [Vertical Immersive](/vertical-immersive-program), a two-year, Christ-centered immersive program in Carmel, Indiana. Our mission, since 2013, is "To immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living."
 
 Students grow in faith through classes like Know What You Believe and Discipleship Training, while they test-drive careers through real client work and, in year two, the opportunity to secure a paid apprenticeship. There are also mission trips, retreats and time built into the schedule to worship, serve and rest. You can read more about it on the [student life page](/student-life).
 
@@ -109,4 +109,4 @@ Brian Wheeler, our Chief Vision Officer, describes the goal this way: "Everythin
 
 ## Take one faithful step
 
-You don't have to see the whole path today. Pray, serve, try something, and ask for counsel. If you would like to explore your calling alongside other young believers, [schedule a tour](/tour), come to a [visit day](/visitday), or book a [15-minute call](/call). We would love to meet you.
+You don't have to see the whole path today. Pray, serve, try something and ask for counsel. If you'd like to discern your calling alongside other young believers doing real work, we'd love to meet you. Come to a [visit day](/visitday), [book a 15-minute call](/call), or [schedule a tour](/tour).

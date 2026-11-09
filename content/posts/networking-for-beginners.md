@@ -21,7 +21,7 @@ Maybe just reading that word makes your stomach drop a little. Or maybe it sound
 
 But here's the truth: **networking isn't about being impressive or saying the perfect thing.** It's about making connections with real people who can help you learn, grow and figure out what's next, and maybe open a few unexpected doors along the way.
 
-And yes, **you can absolutely do this**, even if you're introverted, unsure or still figuring out your path.
+And yes, **you can absolutely do this**, even if you're introverted or still choosing your lane.
 
 Let's break it down, real-talk style.
 
@@ -64,7 +64,7 @@ We get it. Meeting new people, especially professionals, can feel terrifying. He
 
 **Prep your intro.** Write and practice a short version of who you are, what you're interested in and what you're exploring. Something like:
 
-*"Hey, I'm Jamie. I'm a senior in high school, and I'm really interested in marketing and storytelling. I'm trying to figure out what paths are out there that don't involve sitting in lectures for four years straight."*
+*"Hey, I'm Jamie. I'm a senior in high school, and I'm really interested in marketing and storytelling. I'm looking for ways to do real work in that field now, not just read about it."*
 
 Boom. You're ready.
 
@@ -107,7 +107,7 @@ Conversations are where it all happens. You don't need a script. You need a mind
 
 **Practice active listening.** Really listen instead of planning what to say next. Nod. React. Ask follow-ups. People remember how you made them feel, not just what you said.
 
-**You can bring something too.** Yes, even if you're 17 and still figuring it out. You bring a fresh perspective. You know what your generation cares about. You might be tech-savvy, creative or just a great listener. That matters.
+**You can bring something too.** Yes, even at 17. You bring a fresh perspective. You know what your generation cares about. You might be tech-savvy, creative or just a great listener. That matters.
 
 ## Following up without being awkward
 

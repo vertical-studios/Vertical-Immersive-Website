@@ -27,7 +27,7 @@ Fast-forward a few years. Employers want people who can think analytically, come
 
 ## Never ask AI to do something you couldn't do halfway decently yourself
 
-It's tempting to think AI can instantly level up your skills on a topic you know nothing about. **Beware.** If you don't understand the basics of a task, whether that's drafting a business email or balancing a chemical equation, you can't judge whether AI's answer is helpful, partly right or flat-out wrong. It's like sitting in a first-class seat and assuming you're now qualified to fly the plane. You saw the fancy controls, but you have no idea what they do.
+It's tempting to think AI can instantly level up your skills on a topic you know nothing about. **Beware.** If you don't understand the basics of a task, whether that's drafting a business email or balancing a chemical equation, you can't judge whether AI's answer is helpful, partly right or flat-out wrong. It's like sitting in a first-class seat and assuming you're now qualified to fly the plane. You saw the fancy controls, but you don't know what any of them do.
 
 **Ever heard of the Dunning-Kruger effect?** It's a cognitive bias where people with little knowledge in an area overestimate their competence. You don't know how little you know, so you think you're an expert. It shows up with AI when you lack the expertise to spot errors or subtle flaws, and you can't tell whether a confident, well-written answer is brilliant or plain wrong. You may assume it's correct because AI is great at writing things that *sound* right. You become, in the words of Kruger and Dunning's [1999 paper](https://pubmed.ncbi.nlm.nih.gov/10626367/), "unskilled and unaware of it." You can't judge information you don't understand, and you can't give the AI the right feedback to improve it. And never assume AI's answer is the best one. There's usually plenty of room for improvement, however impressive it looks at first.
 
@@ -91,4 +91,4 @@ Students who use AI to amplify their learning, who stay curious, sharpen their c
 
 Your future self will thank you. And honestly, actually learning and growing is far more satisfying than any shortcut. At Vertical Immersive, AI Integration is one of the classes students take, alongside real client work where these habits get tested. See the full list on our [program overview](/vertical-immersive-program).
 
-Come see if Vertical Immersive is right for you: [schedule a tour](/tour).
+Want to see how students put AI to work on real client projects? [Schedule a tour](/tour).
