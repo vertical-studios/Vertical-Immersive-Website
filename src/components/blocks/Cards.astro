@@ -32,7 +32,7 @@ const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.pro
   .yellow { background: var(--yellow); }
   .grid { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
   .n2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-  .card { display: flex; flex-direction: column; padding: 28px 26px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--yellow); color: var(--ink); }
+  .card { position: relative; display: flex; flex-direction: column; padding: 28px 26px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--yellow); color: var(--ink); }
   .sand .card { border-color: transparent; border-top-color: var(--yellow); }
   .dark .card { background: var(--ink-2); border-color: #2c2c2c; border-top-color: var(--yellow); color: var(--paper); }
   .yellow .card { border-top-color: var(--ink); }
@@ -42,7 +42,15 @@ const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.pro
   .text { flex: 1; }
   .text :global(ul) { padding-left: 1.1em; margin: 0 0 1em; }
   .text :global(p:last-child), .text :global(ul:last-child) { margin-bottom: 0; }
-  .more { margin-top: 20px; font-weight: 700; text-decoration: none; color: inherit; border-bottom: 2px solid var(--yellow-deep); align-self: flex-start; padding-bottom: 2px; }
+  .more { margin-top: 12px; font-weight: 700; text-decoration: none; color: inherit; border-bottom: 2px solid var(--yellow-deep); align-self: flex-start; padding: 12px 0 4px; }
+  /* The whole card is the tap target; links inside the body text stay clickable above it. */
+  .more::after { content: ""; position: absolute; inset: 0; }
+  .text :global(a) { position: relative; z-index: 1; }
+  .card:has(.more) { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .card:has(.more):hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgb(0 0 0 / 0.1); }
+  .card:has(.more:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .dark .card:has(.more:focus-visible) { outline-color: var(--yellow); }
+  .more:focus-visible { outline: none; }
   .dark .more { border-color: var(--yellow); }
   .lede { max-width: 62ch; }
 </style>

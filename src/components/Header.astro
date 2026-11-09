@@ -10,16 +10,19 @@ const logo =
     <a href="/" class="logo" aria-label="Vertical Immersive home">
       <img src={logo} alt="Vertical Immersive" width="220" height="44" />
     </a>
+    <a class="btn btn-primary bar-cta" href={settings.navCta?.href || "/tour"}>
+      <span class="long">{settings.navCta?.label || "Schedule a Tour"}</span><span class="short">Book a tour</span>
+    </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
       <span class="sr">Menu</span><span class="burger" aria-hidden="true"></span>
     </button>
     <nav id="site-nav" aria-label="Main">
       <ul class="menu">
-        {settings.nav.map((group: any) =>
+        {settings.nav.map((group: any, gi: number) =>
           group.links && group.links.length > 0 ? (
             <li class="group">
-              <button class="group-btn" aria-expanded="false">{group.label}</button>
-              <ul class="drop">
+              <button class="group-btn" aria-expanded="false" aria-controls={`drop-${gi}`}>{group.label}</button>
+              <ul class="drop" id={`drop-${gi}`}>
                 {group.links.map((l: any) => (
                   <li><a href={l.href} aria-current={isCurrent(l.href) ? "page" : undefined}>{l.label}</a></li>
                 ))}
@@ -38,23 +41,34 @@ const logo =
 <script>
   const toggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
   const nav = document.getElementById("site-nav");
-  toggle?.addEventListener("click", () => {
-    const open = toggle.getAttribute("aria-expanded") === "true";
-    toggle.setAttribute("aria-expanded", String(!open));
-    nav?.classList.toggle("open", !open);
-  });
-  document.querySelectorAll<HTMLButtonElement>(".group-btn").forEach((btn) => {
+  const groupBtns = document.querySelectorAll<HTMLButtonElement>(".group-btn");
+  const closeGroups = () => groupBtns.forEach((b) => b.setAttribute("aria-expanded", "false"));
+  const setMenu = (open: boolean) => {
+    toggle?.setAttribute("aria-expanded", String(open));
+    nav?.classList.toggle("open", open);
+    document.documentElement.classList.toggle("menu-open", open);
+  };
+  toggle?.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+  groupBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const open = btn.getAttribute("aria-expanded") === "true";
-      document.querySelectorAll(".group-btn").forEach((b) => b.setAttribute("aria-expanded", "false"));
+      closeGroups();
       btn.setAttribute("aria-expanded", String(!open));
     });
   });
+  // Tapping any link in the menu closes it (also covers same-page anchors).
+  nav?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { setMenu(false); closeGroups(); }));
   document.addEventListener("click", (e) => {
-    if (!(e.target as Element).closest(".group")) {
-      document.querySelectorAll(".group-btn").forEach((b) => b.setAttribute("aria-expanded", "false"));
-    }
+    if (!(e.target as Element).closest(".group")) closeGroups();
   });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    const openGroup = document.querySelector<HTMLButtonElement>('.group-btn[aria-expanded="true"]');
+    if (openGroup) { closeGroups(); openGroup.focus(); return; }
+    if (toggle?.getAttribute("aria-expanded") === "true") { setMenu(false); toggle.focus(); }
+  });
+  // Leaving mobile width with the menu open should not leave the page locked.
+  matchMedia("(min-width: 1061px)").addEventListener("change", (m) => m.matches && setMenu(false));
 </script>
 
 <style>
@@ -90,7 +104,9 @@ const logo =
   .drop a { display: block; padding: 9px 20px; text-decoration: none; font-size: 0.95rem; }
   .drop a:hover { background: rgb(252 198 2 / 0.12); color: var(--yellow); }
   .nav-cta { padding: 0.75em 1.2em; font-size: 0.8rem; }
-  .menu-toggle { display: none; background: none; border: 0; padding: 12px; cursor: pointer; }
+  .bar-cta { display: none; }
+  .menu-toggle { display: none; background: none; border: 0; padding: 12px; cursor: pointer; min-width: 48px; min-height: 48px; place-items: center; }
+  .logo { display: inline-flex; align-items: center; min-height: 44px; }
   .burger, .burger::before, .burger::after {
     display: block; width: 26px; height: 2px; background: var(--paper); position: relative; content: "";
   }
@@ -99,17 +115,35 @@ const logo =
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
   @media (max-width: 1060px) {
-    .menu-toggle { display: block; }
+    .bar { gap: 12px; }
+    .logo { margin-right: auto; }
+    .menu-toggle { display: grid; margin-right: -12px; }
+    /* Header CTA stays one tap away on phones, outside the hamburger. */
+    .bar-cta { display: inline-flex; padding: 0.6em 1em; font-size: 0.78rem; white-space: nowrap; }
+    .bar-cta .short { display: none; }
     nav {
       position: fixed; inset: 75px 0 0 0; background: var(--ink);
       flex-direction: column; align-items: stretch; gap: 0;
-      padding: 16px var(--gutter) 40px; overflow-y: auto;
-      transform: translateX(100%); transition: transform 0.25s ease;
+      padding: 16px var(--gutter) 40px; overflow-y: auto; overscroll-behavior: contain;
+      transform: translateX(100%); visibility: hidden;
+      transition: transform 0.25s ease, visibility 0s linear 0.25s;
     }
-    nav.open { transform: none; }
+    /* visibility keeps the closed, off-screen links out of the tab order */
+    nav.open { transform: none; visibility: visible; transition: transform 0.25s ease, visibility 0s; }
+    :global(html.menu-open) { overflow: hidden; }
+    .drop a { padding-block: 12px; }
     .menu { flex-direction: column; }
     .group-btn, .top-link { width: 100%; text-align: left; font-size: 1.05rem; padding: 16px 0; border-bottom: 1px solid #2a2a2a; justify-content: space-between; }
     .drop { position: static; box-shadow: none; border: 0; background: transparent; padding: 4px 0 12px 12px; }
-    .nav-cta { margin-top: 24px; justify-content: center; }
+    .nav-cta { margin-top: 24px; justify-content: center; min-height: 48px; font-size: 0.9rem; }
+  }
+  @media (max-width: 520px) {
+    .logo img { width: 148px; }
+    .bar-cta .long { display: none; }
+    .bar-cta .short { display: inline; }
+  }
+  @media (max-width: 350px) {
+    .logo img { width: 120px; }
+    .bar-cta { padding-inline: 0.75em; }
   }
 </style>

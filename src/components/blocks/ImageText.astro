@@ -36,5 +36,7 @@ const { heading, body, bullets = [], image, imageAlt, imageSide = "right", butto
     .grid { grid-template-columns: 1fr; }
     .flip .media { order: 0; }
     .media img { aspect-ratio: 4 / 3; }
+    /* The offset frame must stay inside the 16px phone gutter. */
+    .media::before, .flip .media::before { inset: 10px -10px -10px 10px; }
   }
 </style>
