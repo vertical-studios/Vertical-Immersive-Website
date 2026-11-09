@@ -1,0 +1,31 @@
+# Vertical Immersive brand rules (website summary)
+
+Source: Vertical Immersive Brand Guidelines 03 (Purpose), 04 (Messaging), 05 (Voice and Tone), 07 (Color Palette). When in doubt, the guideline docs win.
+
+## Color (doc 07)
+Only these six colors. Never introduce another, not even "close enough".
+
+| Token | Hex | Use |
+| --- | --- | --- |
+| `--black` | #000000 | Text, hero and high-impact sections |
+| `--white` | #FFFFFF | Default background |
+| `--green` | #8AC34A | Immersive Bright Green: primary buttons, accents, one full-bleed band per page |
+| `--green-medium` | #549C52 | Immersive Medium Green: hovers, underlines, checkmarks |
+| `--yellow` | #FCC602 | Bold Yellow: Vertical Life anchor (logo, steps band) |
+| `--yellow-light` | #F4D75F | Light Yellow: big numbers on black (AAA) |
+
+- Flat fills only. No gradients or drop shadows on brand colors.
+- No gray as a color. Black or white at reduced opacity is allowed only for hairlines and secondary text.
+- Never pair yellow on white or white on yellow. Avoid green text on white at small sizes.
+- Purple and red belong to other Vertical Life brands. Don't use them here.
+
+## Words (docs 03 to 05)
+- Mission, word for word: "To immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living."
+- Tagline: Prepare for Immeasurably More (Ephesians 3:20, NIV). One verse per piece.
+- Five Vertical Values: Intention, Service, Innovation, Transformation, Achievement.
+- Signature phrases: Direction before debt. Formation over information. Real-world experience. Work as worship. Kingdom mindset. Go beyond a degree. Climbers and Scalers.
+- Never write "The Vertical Life". The parent ecosystem is "Vertical Life", no article.
+- Voice: direct, grounded, confident, clear, thoughtful, unhyped. "We" for the brand, "you" for the reader.
+- Students: direct and coaching. Parents: warm, story led, backed by evidence.
+- Every piece ends with a CTA: Schedule a tour, Book a call, Request information, Apply now, Become a Champion.
+- No em dashes. Headings in sentence case.

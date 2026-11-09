@@ -18,18 +18,18 @@ const { heading, leftTitle, leftNote, leftItems = [], rightTitle, rightNote, rig
 </section>
 
 <style>
-  .cmp { background: var(--paper-2); }
+  .cmp { background: var(--paper); }
   .title { max-width: 18ch; margin-bottom: 48px; }
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .col { padding: clamp(28px, 4vw, 48px); border-radius: var(--radius); }
   .col h3 span { font-family: var(--font-body); font-size: 0.9rem; letter-spacing: 0.04em; font-weight: 400; }
   .old { background: var(--paper); border: 1px solid var(--line); color: var(--muted); }
-  .new { background: var(--ink); color: var(--paper); box-shadow: 10px 10px 0 var(--yellow); }
-  .new h3 { color: var(--yellow); }
+  .new { background: var(--ink); color: var(--paper); outline: 4px solid var(--green); outline-offset: 6px; }
+  .new h3 { color: var(--green); }
   ol { margin: 0; padding: 0; list-style: none; counter-reset: s; }
-  li { counter-increment: s; display: grid; grid-template-columns: 2.2em 1fr; padding: 12px 0; border-top: 1px solid rgb(127 127 127 / 0.2); }
+  li { counter-increment: s; display: grid; grid-template-columns: 2.2em 1fr; padding: 12px 0; border-top: 1px solid currentColor; }
   li::before { content: counter(s, decimal-leading-zero); font-family: var(--font-display); font-size: 1.3rem; line-height: 1.2; }
-  .new li::before { color: var(--yellow); }
-  .old li { text-decoration: line-through; text-decoration-color: rgb(92 92 92 / 0.35); }
+  .new li::before { color: var(--green); }
+  .old li { text-decoration: line-through; text-decoration-color: currentColor; }
   @media (max-width: 760px) { .cols { grid-template-columns: 1fr; } }
 </style>

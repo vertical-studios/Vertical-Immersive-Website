@@ -5,8 +5,8 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Real work. Real faith. No mountain of debt.",
-      "body": "Vertical Immersive is a two-year, Christ-centered college alternative near Carmel, Indiana. You'll do real work for real clients from your first semester, land a paid apprenticeship in year two, and figure out your calling before you bet four years on a major.",
+      "headline": "Direction before debt.",
+      "body": "Vertical Immersive is a two-year immersive education program near Carmel, Indiana. Unlike a traditional college or a gap year, it integrates faith, work and learning into one path: real client work from your first semester, a paid apprenticeship in year two, and mentors who know your name.",
       "eyebrow": "Christ-centered college alternative · Carmel, Indiana",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
@@ -92,7 +92,7 @@
           "eyebrow": "Optional year 3"
         }
       ],
-      "body": "Two years. One integrated program. Faith, workforce skills, business application and leadership are woven through every class.",
+      "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work.",
       "buttons": [
         {
           "label": "Explore the program",
@@ -198,7 +198,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "imageAlt": "Students in a discipleship class at Vertical Immersive",
       "imageSide": "left",
-      "body": "Every class, project and conversation is built on Christian discipleship. Students take discipleship training and classes like *Know What You Believe*, grow in real community with peers, and can join mission trips. We teach that work is worship, whether you end up in a church, a startup or a hospital.",
+      "body": "Every class, project and conversation is built on Christian discipleship. Students take discipleship training and classes like *Know What You Believe*, grow in real community with peers, and can join mission trips. We teach that work as worship, whether you end up in a church, a startup or a hospital.",
       "bullets": [
         "Discipleship training in year one",
         "Financial Peace University",
@@ -292,8 +292,8 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Come see it for yourself",
-      "body": "Tour the space, meet the team and ask anything. Tours take 45 minutes, usually on Thursdays.",
+      "heading": "Prepare for Immeasurably More",
+      "body": "\"Now to him who is able to do immeasurably more than all we ask or imagine.\" Ephesians 3:20. Come see what that looks like: tour the space, meet the team and ask anything.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {

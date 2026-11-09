@@ -27,11 +27,11 @@ const { heading, body, bullets = [], image, imageAlt, imageSide = "right", butto
   .flip .media { order: -1; }
   .media { margin: 0; position: relative; }
   .media img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
-  .media::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 3px solid var(--yellow); z-index: -1; border-radius: var(--radius); }
+  .media::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 3px solid var(--green); z-index: -1; border-radius: var(--radius); }
   .flip .media::before { inset: 18px 18px -18px -18px; }
   .ticks { list-style: none; padding: 0; margin: 0; }
   .ticks li { position: relative; padding: 14px 0 14px 36px; border-bottom: 1px solid var(--line); font-size: 1.1rem; font-weight: 500; }
-  .ticks li::before { content: ""; position: absolute; left: 0; top: 22px; width: 18px; height: 10px; border-left: 3px solid var(--yellow-deep); border-bottom: 3px solid var(--yellow-deep); transform: rotate(-45deg); }
+  .ticks li::before { content: ""; position: absolute; left: 0; top: 22px; width: 18px; height: 10px; border-left: 3px solid var(--green-medium); border-bottom: 3px solid var(--green-medium); transform: rotate(-45deg); }
   @media (max-width: 860px) {
     .grid { grid-template-columns: 1fr; }
     .flip .media { order: 0; }

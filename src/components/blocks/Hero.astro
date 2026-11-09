@@ -35,9 +35,9 @@ const Tag = first ? "h1" : "h2";
   .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
   .hero.has-img::after {
     content: ""; position: absolute; inset: 0; z-index: -1;
-    background: linear-gradient(180deg, rgb(13 13 13 / 0.25) 0%, rgb(13 13 13 / 0.85) 70%);
+    background: rgb(0 0 0 / 0.62);
   }
   .inner { position: relative; }
   .inner :global(h1), .inner :global(h2) { max-width: 14ch; }
-  .lede { color: #e9e9e9; }
+  .lede { color: var(--muted-on-dark); }
 </style>

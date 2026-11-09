@@ -1,13 +1,26 @@
-/* Vertical Immersive design tokens. Change brand values here, nowhere else. */
+/* Vertical Immersive design tokens (Brand Guidelines 07, Color Palette).
+   Only these six colors are brand. Never add another, not even "close enough".
+   Greens are Vertical Immersive's own colors; black, white and the yellows tie
+   it to the Vertical Life ecosystem. Flat fills only: no gradients or drop
+   shadows on brand colors. Black and white at reduced opacity are used only
+   for hairlines and secondary text, never as a primary gray. */
 :root {
-  --yellow: #fcc602;
-  --yellow-deep: #e0ae00;
-  --ink: #0d0d0d;
-  --ink-2: #1c1c1c;
-  --paper: #ffffff;
-  --paper-2: #f6f4ee;
-  --muted: #5c5c5c;
-  --line: #e4e1d8;
+  --black: #000000;
+  --white: #ffffff;
+  --yellow: #fcc602;        /* Bold Yellow: Vertical Life anchor */
+  --yellow-light: #f4d75f;  /* Light Yellow: best contrast on black (AAA) */
+  --green: #8ac34a;         /* Immersive Bright Green: primary brand applications */
+  --green-medium: #549c52;  /* Immersive Medium Green: depth and secondary accents */
+
+  /* Roles */
+  --ink: var(--black);
+  --paper: var(--white);
+  --ink-2: var(--black);
+  --paper-2: var(--white);
+  --muted: rgb(0 0 0 / 0.68);
+  --line: rgb(0 0 0 / 0.14);
+  --muted-on-dark: rgb(255 255 255 / 0.78);
+  --line-on-dark: rgb(255 255 255 / 0.18);
 
   --font-display: "bebas-neue-pro", "Arial Narrow", sans-serif;
   --font-body: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -62,7 +75,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   text-transform: uppercase;
   letter-spacing: 0.14em;
   font-size: 0.8rem;
-  color: var(--yellow);
+  color: var(--green);
   margin-bottom: 1rem;
 }
 .lede { font-size: clamp(1.1rem, 1.6vw, 1.3rem); max-width: 60ch; }
@@ -82,20 +95,20 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   font-weight: 700; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase;
   text-decoration: none;
   border-radius: var(--radius);
-  border: 2px solid var(--yellow);
+  border: 2px solid var(--green);
   transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn-primary { background: var(--yellow); color: var(--ink); }
-.btn-primary:hover { background: var(--yellow-deep); border-color: var(--yellow-deep); }
+.btn-primary { background: var(--green); color: var(--ink); }
+.btn-primary:hover { background: var(--green-medium); border-color: var(--green-medium); }
 .btn-secondary { background: transparent; color: currentColor; border-color: currentColor; }
 .on-dark .btn-secondary { color: var(--paper); }
 
 .skip {
   position: fixed; left: 16px; top: 12px; z-index: 100;
-  background: var(--yellow); color: var(--ink);
+  background: var(--green); color: var(--ink);
   padding: 12px 18px; font-weight: 700; text-decoration: none;
-  border-radius: var(--radius); box-shadow: 0 6px 20px rgb(0 0 0 / 0.35);
+  border-radius: var(--radius); 
   transform: translateY(-200%);
 }
 .skip:focus, .skip:focus-visible { transform: none; outline: 3px solid var(--ink); outline-offset: 2px; }
@@ -114,11 +127,3 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .btn:hover { transform: none; }
 }
 
-/* Wide tables in articles scroll sideways on phones; a soft edge hints at it. */
-.prose table {
-  background:
-    linear-gradient(to right, var(--paper) 30%, transparent) left / 40px 100% no-repeat local,
-    linear-gradient(to left, var(--paper) 30%, transparent) right / 40px 100% no-repeat local,
-    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.18), transparent) left / 14px 100% no-repeat scroll,
-    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.18), transparent) right / 14px 100% no-repeat scroll;
-}

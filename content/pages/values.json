@@ -1,12 +1,12 @@
 {
   "title": "Faith and Values | Vertical Immersive",
-  "description": "Work is worship. See how Vertical Immersive puts Christian discipleship at the center of a two-year, hands-on education for young adults.",
+  "description": "Work as worship. See how Vertical Immersive puts Christian discipleship at the center of a two-year, hands-on education for young adults.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Work is worship",
-      "body": "Since 2013, our mission has been to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
+      "headline": "Work as worship",
+      "body": "Our mission since 2013: \"To immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.\"",
       "eyebrow": "Faith and values",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "buttons": [
@@ -25,26 +25,36 @@
     },
     {
       "_template": "cards",
-      "heading": "The Vertical Life",
+      "heading": "The five Vertical Values",
       "tone": "sand",
       "items": [
         {
-          "title": "Rooted",
-          "body": "Live purposefully, rooted in faith that honors the Lord."
+          "eyebrow": "01",
+          "title": "Intention",
+          "body": "Live purposefully, rooted in faith that honors the Lord.\n\nFocused, prioritized and faithfully aligned. Not perfectionism or rigid control."
         },
         {
-          "title": "Servant-hearted",
-          "body": "Have a servant's heart of generosity and excellence."
+          "eyebrow": "02",
+          "title": "Service",
+          "body": "Carry a servant's heart of generosity and excellence.\n\nSacrificial, consistent and other-focused. Not people-pleasing or performative volunteering."
         },
         {
-          "title": "Growing",
-          "body": "Pursue creativity, innovation and growth."
+          "eyebrow": "03",
+          "title": "Innovation",
+          "body": "Pursue creativity, innovation and growth as image-bearers of the Creator.\n\nKingdom-first creativity and real problem-solving. Not novelty for its own sake."
         },
         {
-          "title": "Storytellers",
-          "body": "Be transformative storytellers who bring people to an abundant life in Christ."
+          "eyebrow": "04",
+          "title": "Transformation",
+          "body": "Be transformative storytellers who bring people to an abundant life in Christ.\n\nOngoing, Spirit-led and rooted in identity. Not self-help or willpower."
+        },
+        {
+          "eyebrow": "05",
+          "title": "Achievement",
+          "body": "Achieve immeasurably more according to His power at work within us.\n\nFaithful stewardship and measurable impact. Not pride or performance-based identity."
         }
-      ]
+      ],
+      "body": "These are the values we live by and develop in every student. Each one is a test for whether something fits, not a slogan."
     },
     {
       "_template": "imageText",

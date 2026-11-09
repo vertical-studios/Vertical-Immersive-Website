@@ -27,30 +27,31 @@ const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.pro
 
 <style>
   .light { background: var(--paper); }
-  .sand { background: var(--paper-2); }
+  .sand { background: var(--green); }
   .dark { background: var(--ink); color: var(--paper); }
   .yellow { background: var(--yellow); }
   .grid { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
   .n2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-  .card { position: relative; display: flex; flex-direction: column; padding: 28px 26px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--yellow); color: var(--ink); }
-  .sand .card { border-color: transparent; border-top-color: var(--yellow); }
-  .dark .card { background: var(--ink-2); border-color: #2c2c2c; border-top-color: var(--yellow); color: var(--paper); }
+  .card { position: relative; display: flex; flex-direction: column; padding: 28px 26px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--green); color: var(--ink); }
+  .sand .card { border-color: transparent; border-top-color: var(--black); }
+  .sand .more { border-color: var(--black); }
+  .dark .card { background: var(--ink-2); border-color: var(--line-on-dark); border-top-color: var(--green); color: var(--paper); }
   .yellow .card { border-top-color: var(--ink); }
   .kicker { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-  .dark .kicker { color: var(--yellow); }
+  .dark .kicker { color: var(--green); }
   h3 { font-size: clamp(1.7rem, 2.6vw, 2.1rem); font-weight: 600; margin-bottom: 12px; }
   .text { flex: 1; }
   .text :global(ul) { padding-left: 1.1em; margin: 0 0 1em; }
   .text :global(p:last-child), .text :global(ul:last-child) { margin-bottom: 0; }
-  .more { margin-top: 12px; font-weight: 700; text-decoration: none; color: inherit; border-bottom: 2px solid var(--yellow-deep); align-self: flex-start; padding: 12px 0 4px; }
+  .more { margin-top: 12px; font-weight: 700; text-decoration: none; color: inherit; border-bottom: 2px solid var(--green-medium); align-self: flex-start; padding: 12px 0 4px; }
   /* The whole card is the tap target; links inside the body text stay clickable above it. */
   .more::after { content: ""; position: absolute; inset: 0; }
   .text :global(a) { position: relative; z-index: 1; }
-  .card:has(.more) { transition: transform 0.15s ease, box-shadow 0.15s ease; }
-  .card:has(.more):hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgb(0 0 0 / 0.1); }
+  .card:has(.more) { transition: transform 0.15s ease; }
+  .card:has(.more):hover { transform: translateY(-3px); }
   .card:has(.more:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
-  .dark .card:has(.more:focus-visible) { outline-color: var(--yellow); }
+  .dark .card:has(.more:focus-visible) { outline-color: var(--green); }
   .more:focus-visible { outline: none; }
-  .dark .more { border-color: var(--yellow); }
+  .dark .more { border-color: var(--green); }
   .lede { max-width: 62ch; }
 </style>

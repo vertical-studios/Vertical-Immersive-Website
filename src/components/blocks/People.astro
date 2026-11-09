@@ -27,13 +27,13 @@ const { heading, body, items = [], buttons } = Astro.props;
 <style>
   .people { background: var(--ink); color: var(--paper); }
   .head { display: grid; grid-template-columns: 1fr 1.3fr; gap: 48px; align-items: end; margin-bottom: 56px; }
-  .head .lede { color: #cfcfcf; margin: 0; }
+  .head .lede { color: var(--muted-on-dark); margin: 0; }
   .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
   li { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--ink-2); }
   img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform 0.4s ease; }
   li:hover img { transform: scale(1.04); }
-  .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 14px; background: linear-gradient(transparent, rgb(0 0 0 / 0.85)); display: flex; flex-direction: column; }
+  .cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 14px; background: rgb(0 0 0 / 0.78); padding-top: 14px; display: flex; flex-direction: column; }
   .cap strong { font-family: var(--font-display); font-size: 1.6rem; font-weight: 400; line-height: 1; }
-  .cap span { color: var(--yellow); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+  .cap span { color: var(--green); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
   @media (max-width: 900px) { .head { grid-template-columns: 1fr; } .grid { grid-template-columns: repeat(2, 1fr); } }
 </style>

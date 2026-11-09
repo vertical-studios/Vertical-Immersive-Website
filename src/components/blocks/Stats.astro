@@ -12,9 +12,9 @@ const { items = [] } = Astro.props;
 <style>
   .stats { background: var(--ink); color: var(--paper); padding-block: 56px; }
   ul { list-style: none; margin-inline: auto; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; }
-  li { border-left: 3px solid var(--yellow); padding-left: 20px; }
-  strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 6vw, 4.5rem); line-height: 1; color: var(--yellow); }
-  span { color: #cfcfcf; font-size: 0.95rem; display: block; line-height: 1.4; }
+  li { border-left: 3px solid var(--green); padding-left: 20px; }
+  strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 6vw, 4.5rem); line-height: 1; color: var(--yellow-light); }
+  span { color: var(--muted-on-dark); font-size: 0.95rem; display: block; line-height: 1.4; }
   /* Two-up on phones so four stats fit in one screen instead of four. */
   @media (max-width: 600px) {
     .stats { padding-block: 44px; }

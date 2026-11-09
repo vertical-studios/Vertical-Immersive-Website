@@ -17,11 +17,11 @@ const { heading, items = [], buttons } = Astro.props;
 <style>
   .steps { background: var(--yellow); }
   ol { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; border-top: 3px solid var(--ink); }
-  li { padding: 28px 28px 8px 0; border-right: 1px solid rgb(13 13 13 / 0.2); margin-right: 28px; }
+  li { padding: 28px 28px 8px 0; border-right: 1px solid rgb(0 0 0 / 0.25); margin-right: 28px; }
   li:last-child { border-right: 0; }
   .n { font-family: var(--font-display); font-size: clamp(4rem, 8vw, 6rem); line-height: 0.9; display: block; }
   p { font-weight: 700; font-size: 1.2rem; max-width: 18ch; }
   .steps :global(.btn-primary) { background: var(--ink); color: var(--yellow); border-color: var(--ink); }
   .steps :global(.btn-secondary) { color: var(--ink); }
-  @media (max-width: 700px) { li { border-right: 0; border-bottom: 1px solid rgb(13 13 13 / 0.2); margin-right: 0; } }
+  @media (max-width: 700px) { li { border-right: 0; border-bottom: 1px solid rgb(0 0 0 / 0.25); margin-right: 0; } }
 </style>

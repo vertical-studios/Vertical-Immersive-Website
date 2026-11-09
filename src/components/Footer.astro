@@ -31,23 +31,23 @@ const year = new Date().getFullYear();
 </footer>
 
 <style>
-  .site-footer { background: var(--ink); color: var(--paper); padding-top: 80px; border-top: 3px solid var(--yellow); }
+  .site-footer { background: var(--ink); color: var(--paper); padding-top: 80px; border-top: 3px solid var(--green); }
   .grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: end; }
-  .tag { font-family: var(--font-display); font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 0.92; color: var(--yellow); margin: 0 0 24px; }
-  .addr { color: #bdbdbd; max-width: 42ch; }
+  .tag { font-family: var(--font-display); font-size: clamp(2.6rem, 6vw, 4.5rem); line-height: 0.92; color: var(--yellow-light); margin: 0 0 24px; }
+  .addr { color: var(--muted-on-dark); max-width: 42ch; }
   .ctas { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
   .ctas .btn { width: 100%; justify-content: center; }
-  .news { color: var(--yellow); font-weight: 600; margin-top: 4px; padding-block: 10px; text-decoration: none; }
-  .flinks { margin-top: 56px; padding-top: 32px; border-top: 1px solid #2a2a2a; }
+  .news { color: var(--green); font-weight: 600; margin-top: 4px; padding-block: 10px; text-decoration: none; }
+  .flinks { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line-on-dark); }
   .flinks ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px 24px; }
   .flinks ul { gap: 0 24px; }
-  .flinks a { color: #d6d6d6; text-decoration: none; display: inline-block; padding-block: 10px; }
-  .flinks a:hover { color: var(--yellow); }
+  .flinks a { color: var(--white); text-decoration: none; display: inline-block; padding-block: 10px; }
+  .flinks a:hover { color: var(--green); }
   .flinks + .base { margin-top: 32px; }
-  .base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 40px 0; margin-top: 56px; border-top: 1px solid #2a2a2a; color: #9a9a9a; font-size: 0.9rem; }
+  .base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 40px 0; margin-top: 56px; border-top: 1px solid var(--line-on-dark); color: var(--muted-on-dark); font-size: 0.9rem; }
   .base ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
   .base a { text-decoration: none; display: inline-block; padding-block: 10px; }
   .base { align-items: center; }
-  .base a:hover { color: var(--yellow); }
+  .base a:hover { color: var(--green); }
   @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
 </style>
