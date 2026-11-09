@@ -49,7 +49,7 @@ Most colleges look for the same things they want from any applicant, just presen
 - Letters of recommendation from someone other than a parent (a co-op teacher, employer, pastor or mentor)
 - Evidence of initiative, such as work, service or independent projects
 
-Visit each school's admissions website and look for a homeschool page. If there is not one, call the admissions office and ask what they want to see.
+Visit each school's admissions website and look for a homeschool page. If there isn't one, call the admissions office and ask what they want to see.
 
 ### Federal aid for homeschool graduates
 

@@ -5,7 +5,7 @@ date: 2026-10-17
 author: "Vertical Immersive"
 category: "Careers & Money"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg"
-imageAlt: "A student and a mentor working together in an office"
+imageAlt: "A professional speaking on a panel with two other guests at Vertical Immersive"
 faqs:
   - question: "Is an apprenticeship better than an internship?"
     answer: "Neither is better in every case. An apprenticeship is usually longer, paid and built to train someone for a specific role, while an internship is usually shorter and more exploratory. Students who want deep skills and steady income often prefer apprenticeships; students sampling a field may prefer an internship."
@@ -14,7 +14,7 @@ faqs:
   - question: "What is a registered apprenticeship?"
     answer: "A registered apprenticeship is a program approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency. It includes a paid job, structured on-the-job learning with a mentor, classroom instruction and a portable, nationally recognized credential. Many good apprenticeships are not registered, so ask any program which kind it offers."
   - question: "How does the Vertical Immersive apprenticeship work?"
-    answer: "In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship and attend classes on Fridays, with estimated take-home pay of $12,000 to $19,000. For details on placements, [book a 15-minute call](/call)."
+    answer: "In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship, with classes on Fridays and estimated take-home pay of $12,000 to $19,000. Students find their own apprenticeships through networking and informational interviews, with coaching from our team. For details, [book a 15-minute call](/call)."
 ---
 
 The main difference between a paid apprenticeship and an internship is purpose. An apprenticeship is a job designed to train someone into a specific role over months or years, with steady pay and a mentor. An internship is usually a shorter, more exploratory experience that may or may not be paid. Both can be valuable, but they solve different problems.
@@ -29,7 +29,7 @@ Apprenticeships are most often associated with skilled trades like electrical wo
 
 ### Registered vs. informal apprenticeships
 
-Here is an important distinction many families miss. A **registered apprenticeship** is a specific, formal category in the United States. According to [Apprenticeship.gov](https://www.apprenticeship.gov/employers/registered-apprenticeship-program), registered apprenticeships are approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency, and they include:
+Here's an important distinction many families miss. A **registered apprenticeship** is a specific, formal category in the United States. According to [Apprenticeship.gov](https://www.apprenticeship.gov/employers/registered-apprenticeship-program), registered apprenticeships are approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency, and they include:
 
 - A paid job with progressive wage increases as skills grow
 - Structured on-the-job learning with an experienced mentor
@@ -38,7 +38,7 @@ Here is an important distinction many families miss. A **registered apprenticesh
 
 The Department of Labor also reports that [over 93% of registered apprenticeship completers](https://www.apprenticeship.gov/educators/apprenticeship-for-young-people) are retained as employees.
 
-Many other programs use the word "apprenticeship" without being registered. That does not make them bad. Plenty of informal or program-based apprenticeships offer excellent pay, mentoring and experience. It just means they do not carry the formal registration or the national credential, so you should ask directly what a given program includes.
+Many other programs use the word "apprenticeship" without being registered. That doesn't make them bad. Plenty of informal or program-based apprenticeships offer excellent pay, mentoring and experience. It just means they don't carry the formal registration or the national credential, so you should ask directly what a given program includes.
 
 ## What is an internship?
 
@@ -50,7 +50,7 @@ Internships are great for exploration and networking. They are often shorter and
 
 Not always. The U.S. Department of Labor's [Fact Sheet #71](https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships) explains that courts use a "primary beneficiary test" to decide whether an intern at a for-profit company is actually an employee under the Fair Labor Standards Act. The test looks at the economic reality of the relationship: who benefits more, the intern or the employer? If the employer is the primary beneficiary, the intern is likely an employee who must be paid.
 
-In practice, this means unpaid internships should be genuinely educational. If an unpaid "intern" is simply doing a regular employee's job, that is a warning sign.
+In practice, this means unpaid internships should be genuinely educational. If an unpaid "intern" is simply doing a regular employee's job, that's a warning sign.
 
 ## Paid apprenticeship vs internship: side-by-side comparison
 
@@ -83,11 +83,11 @@ Think about where your student is right now.
 - Is ready to commit to building skills over a longer stretch
 - Wants a mentor and a clear progression
 
-Many students benefit from both at different stages. If your student is not sure what direction to take, our article on [what to do if you don't know what you want to do](/blog/what-to-do-if-you-dont-know-what-you-want-to-do) offers a good starting point.
+Many students benefit from both at different stages. If your student hasn't settled on a field yet, our guide to [finding your lane](/blog/what-to-do-if-you-dont-know-what-you-want-to-do) offers practical ways to test careers first.
 
 ## What should we look for in a good program?
 
-Whether it is called an apprenticeship or an internship, quality comes down to a few things. Ask:
+Whether it's called an apprenticeship or an internship, quality comes down to a few things. Ask:
 
 - **What will my student actually do each week?** Look for real responsibilities, not just errands.
 - **Who is the mentor, and how often will they meet?** A named person with regular check-ins is a strong sign.
@@ -105,22 +105,26 @@ Watch for these warning signs:
 - No named supervisor or mentor
 - Pressure to commit before you understand pay and hours
 - Claims of credentials or certifications the program cannot explain or document
-- A program that says it is registered but cannot tell you with whom
+- A program that says it's registered but cannot tell you with whom
 
 ## How does the Vertical Immersive apprenticeship fit?
 
-Vertical Immersive is a two-year, Christ-centered college alternative near Carmel, Indiana, and paid work is built into the design. It is worth being clear about what it is and is not.
+Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana, and paid work is built into the design. Here's what that looks like, and what it isn't.
 
-In **year one**, students take immersive classes Tuesday through Friday, work with real clients from the first semester, explore career interests, and prepare to secure their year-two apprenticeship. They can also work up to 25 hours a week outside first-year programming.
+In **year one**, students take classes Tuesday through Friday, work with real clients from the first semester, explore career interests and prepare for their year-two apprenticeship. Most also hold a part-time job; first-year schedules leave room for up to 25 hours a week of outside work.
 
-In **year two**, students have the opportunity to secure a **32-hour-per-week paid apprenticeship** and attend classes on Fridays. Our [tuition page](/tuition) lists estimated take-home pay of $12,000 to $19,000 for that year.
+In **year two**, students have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays. Our [tuition page](/tuition) lists estimated take-home pay of $12,000 to $19,000 for that year.
+
+The apprenticeship isn't handed out. Students find their own through informational interviews, research and networking, with mentoring and tools from our team. That's on purpose: owning the search teaches you to network and spot opportunities, a skill you'll use for the rest of your career. Each apprenticeship starts with defined goals, which are reviewed at the midpoint and at the end, and the year closes with a capstone presentation on what the student learned.
+
+Montana Paul landed her apprenticeship at Domi Agency Real Estate in Carmel and continued there full time after graduation. In her words: "I also found it completely on my own by networking, which made it nice to see the fruits of my hard work."
 
 Apprenticeships are paired with ongoing classes in faith and life skills, workforce skills, business application and leadership, taught by instructors who are working professionals. As alum Nolan put it: "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors."
 
-What it is not: Vertical Immersive does not describe its apprenticeships as U.S. Department of Labor registered apprenticeships, and it is not a degree program. If those things matter for your student's plans, ask about them directly when you talk with our team. You can see the career fields students explore on our [career paths page](/career-paths).
+What it isn't: Vertical Immersive doesn't describe its apprenticeships as U.S. Department of Labor registered apprenticeships, and it isn't a degree program. If those things matter for your student's plans, ask about them directly when you talk with our team. You can see the career fields students explore on our [career paths page](/career-paths).
 
 ## The takeaway
 
 A paid apprenticeship is a job built to train someone over time. An internship is a shorter look at a field that may or may not pay. Neither label guarantees quality, so ask about pay, structure, mentoring and what happens at the end.
 
-If you would like to understand how apprenticeships work at Vertical Immersive, including how students find their placements, book a [15-minute call](/call) or come to a [visit day](/visitday). We are glad to answer questions.
+Want to know how students land apprenticeships at Vertical Immersive, and what the coaching looks like? Come to a [visit day](/visitday) or [book a 15-minute call](/call).
