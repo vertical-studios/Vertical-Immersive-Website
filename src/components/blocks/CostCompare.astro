@@ -95,7 +95,7 @@ const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) 
     .row.has:hover .tip { opacity: 1; visibility: visible; pointer-events: auto; transform: none; transition: opacity 0.15s ease, transform 0.15s ease; }
   }
   /* Escape hides the popup until the pointer or focus moves on. */
-  .row.tip-off .tip { opacity: 0; visibility: hidden; pointer-events: none; }
+  .row.has.tip-off .tip { opacity: 0; visibility: hidden; pointer-events: none; }
   .track { position: relative; height: 44px; }
   .fill, .range { position: absolute; left: 0; top: 0; bottom: 0; transform-origin: left center; }
   .fill { background: var(--white); }

@@ -20,7 +20,11 @@ marked.use({
 
 export function richText(md?: string | null): string {
   if (!md || typeof md !== "string") return "";
-  return marked.parse(md, { async: false }) as string;
+  const html = marked.parse(md, { async: false }) as string;
+  // Same treatment as blog tables (astro.config.mjs): a focusable scroll box.
+  return html
+    .replace(/<table>/g, '<div class="table-scroll" role="region" tabindex="0" aria-label="Table"><table>')
+    .replace(/<\/table>/g, "</table></div>");
 }
 
 // Plain text for JSON-LD (FAQPage answers etc.): strip tags and decode the

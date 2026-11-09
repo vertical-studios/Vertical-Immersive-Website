@@ -286,6 +286,8 @@ const costCompare: Template = {
         { type: "number", name: "value", label: "Value (number, e.g. 24000)", required: true },
         { type: "number", name: "valueMax", label: "Upper end of a range (optional, e.g. 120000)" },
         { type: "string", name: "display", label: "Text shown when finished (e.g. $80,000 to $120,000+)", required: true },
+        { type: "string", name: "prefix", label: "Count-up prefix (optional, default $)" },
+        { type: "string", name: "suffix", label: "Count-up suffix (optional, e.g. hrs)" },
         { type: "boolean", name: "accent", label: "Highlight in Immersive green" },
       ],
     },

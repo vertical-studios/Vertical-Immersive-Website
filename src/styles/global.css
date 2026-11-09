@@ -63,6 +63,9 @@ h1, h2, h3, h4 {
   letter-spacing: 0;
   margin: 0 0 0.4em;
   text-wrap: balance;
+  /* A long word (e.g. "entrepreneurship") breaks instead of pushing the page
+     sideways on a 360px phone, mainly if the web font fails to load. */
+  overflow-wrap: break-word;
 }
 h1 { font-size: clamp(3.25rem, 9vw, 7rem); }
 h2 { font-size: clamp(2.5rem, 5.5vw, 4.25rem); }
@@ -85,8 +88,11 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: 0.35em; }
 .prose h3 { margin-top: 1.4em; }
-/* Wide tables scroll sideways on phones; give columns a readable minimum
-   so cells do not collapse into one-word-per-line towers. */
+/* Wide tables scroll sideways on phones inside a focusable wrapper (added at
+   build time) so keyboard users can scroll them too. Columns get a readable
+   minimum so cells do not collapse into one-word-per-line towers. */
+.table-scroll { overflow-x: auto; margin: 1.5em 0; }
+.table-scroll > table { margin: 0; }
 .prose table th, .prose table td { min-width: 9rem; }
 .prose table th:first-child, .prose table td:first-child { min-width: 8rem; font-weight: 600; }
 

@@ -85,8 +85,18 @@ const logo =
   document.addEventListener("click", (e) => {
     if (!(e.target as Element).closest(".group")) closeGroups();
   });
+  // Tabbing out of an open dropdown closes it.
+  document.querySelectorAll<HTMLElement>(".group").forEach((g) => {
+    g.addEventListener("focusout", (e) => {
+      const next = e.relatedTarget as Node | null;
+      if (next && !g.contains(next)) g.querySelector(".group-btn")?.setAttribute("aria-expanded", "false");
+    });
+    g.addEventListener("mouseleave", () => g.classList.remove("esc"));
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
+    // A dropdown shown by hover hides until the pointer leaves (WCAG 1.4.13).
+    document.querySelectorAll(".group:hover").forEach((g) => g.classList.add("esc"));
     const openGroup = document.querySelector<HTMLButtonElement>('.group-btn[aria-expanded="true"]');
     if (openGroup) { closeGroups(); openGroup.focus(); return; }
     if (toggle?.getAttribute("aria-expanded") === "true") { setMenu(false); toggle.focus(); }
@@ -125,6 +135,7 @@ const logo =
   @media (hover: hover) and (min-width: 1361px) {
     .group:hover .drop { display: block; }
     .group:hover .drop.mega { display: grid; }
+    .group.esc:hover .group-btn[aria-expanded="false"] + .drop { display: none; }
     .group:last-child .drop, .group:nth-last-child(2) .drop { left: auto; right: 0; }
   }
   .drop ul { list-style: none; margin: 0; padding: 0; }
