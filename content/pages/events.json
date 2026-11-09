@@ -1,0 +1,91 @@
+{
+  "title": "Events and Academic Calendar | Vertical Immersive",
+  "description": "Open houses, Visit Days, Champion Days and semester dates at Vertical Immersive in Indianapolis. RSVP for the Winter Open House on December 2.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Events",
+      "headline": "Upcoming events",
+      "body": "Come see Vertical Immersive up close. Meet students and staff, ask your questions and see how the two-year program works.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/28810da5-bf33-478f-ab3f-f10897e67648/FB_IMG_1762531327043.jpg",
+      "buttons": [
+        {
+          "label": "RSVP for the open house",
+          "href": "#rsvp",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Winter Open House: Wednesday, December 2, 4 to 7 p.m.",
+      "body": "A relaxed, drop-in evening for students and families. Tour our space, meet current students and staff, and see how our two-year program works: hands-on learning, real career skills, faith, and paid apprenticeships in year two, all without the debt of a traditional four-year degree.\n\nStop by anytime between 4 and 7 p.m. and stay as long as you like. Bring your questions.\n\n**Free event. Registration required.**",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/924d08cf-e545-4060-a0ea-3dbf5dfbf79f/Screenshot+2026-11-09+at+1.11.54%E2%80%AFPM.png",
+      "imageAlt": "Winter Open House announcement graphic",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "RSVP for December 2",
+          "href": "#rsvp",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "embed",
+      "heading": "RSVP for the Winter Open House",
+      "kind": "form",
+      "widgetId": "qx2xicp6owA3fXaVpl3V",
+      "height": 800,
+      "anchor": "rsvp"
+    },
+    {
+      "_template": "cards",
+      "heading": "Other ways to visit",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Visit Day",
+          "body": "Spend a day with us: meet staff and students, see a class and have lunch on us.",
+          "linkLabel": "See Visit Day dates",
+          "linkHref": "/visitday"
+        },
+        {
+          "title": "Campus tour",
+          "body": "A 45-minute tour, generally on Thursdays between 10 a.m. and 2 p.m.",
+          "linkLabel": "Schedule a tour",
+          "linkHref": "/tour"
+        },
+        {
+          "title": "Champion Days",
+          "body": "Monthly 2-hour events for business and ministry leaders: networking, updates and time with students and staff.",
+          "linkLabel": "About Champions",
+          "linkHref": "/champions"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Fall 2026 semester calendar",
+      "tone": "dark",
+      "body": "* **August 17:** Orientation\n* **August 18:** Retreat\n* **August 19:** First day of classes\n* **October 19 to 23:** Fall break\n* **November 26 to 27:** Thanksgiving break\n* **December 18:** Capstone Day (end of semester)"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Come and see if Vertical Immersive is right for you",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

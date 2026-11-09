@@ -1,0 +1,154 @@
+{
+  "title": "Business Sponsor Talent Pipeline | Vertical Immersive",
+  "description": "Build a values-aligned hiring pipeline with Kingdom-minded apprentices. Four Business Sponsor levels from $300 to $2,500 a month, with matching and perks.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "For employers",
+      "headline": "Build your talent pipeline",
+      "body": "A sustainable pipeline that feeds your business with Kingdom-minded professionals year after year. We form their character, work ethic, professional skills and faith, so they contribute from day one.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
+      "buttons": [
+        {
+          "label": "Enroll as a monthly sponsor",
+          "href": "https://itsverticalimmersive.life/sponsorships",
+          "style": "primary"
+        },
+        {
+          "label": "Compare levels",
+          "href": "#levels",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Why this is different",
+      "tone": "light",
+      "body": "We prepare students specifically for businesses like yours, and we teach them that work is worship. As a Business Sponsor you also get recognition on our website and at events, free business strategy sessions and discounted Studio work.\n\nLooking for a single hire instead? See [Direct Connect on our employers page](/employers)."
+    },
+    {
+      "_template": "cards",
+      "heading": "Four Business Sponsor levels",
+      "tone": "light",
+      "anchor": "levels",
+      "items": [
+        {
+          "eyebrow": "$300 a month",
+          "title": "El Capitan Club",
+          "body": "**Laying the foundation for growth**\n\n* A detailed role profile that captures exactly who you're looking for\n* Working Genius or CliftonStrengths assessment built into your profile\n* Your business added to our apprenticeship database\n* Students can find your open opportunities and apply directly\n* Recognition on the Vertical Immersive and Vertical Life websites\n* Name on the Champions Wall\n* Access to student events\n\nYou control who you interview and who you hire.",
+          "linkLabel": "Enroll in El Capitan",
+          "linkHref": "https://itsverticalimmersive.life/product-details/product/elcapitan"
+        },
+        {
+          "eyebrow": "$600 a month",
+          "title": "Fuji Club",
+          "body": "**Supporting your growth.** Everything in El Capitan, plus:\n\n* One active apprenticeship slot reserved for your business*\n* We encourage matching students to interview with you\n* Option for a second role profile\n* Company name or logo on the Growth Champions Wall\n* One free marketing consultation\n* One business consultation at 10% off\n* 10% off Studio work throughout your sponsorship\n* 1 fee-waived apprenticeship slot throughout your sponsorship*\n* 10% off tuition for your eligible kids, employees and employees' kids",
+          "linkLabel": "Enroll in Fuji",
+          "linkHref": "https://itsverticalimmersive.life/product-details/product/fuji"
+        },
+        {
+          "eyebrow": "$1,200 a month",
+          "title": "Rainier Club",
+          "body": "**Scaling your growth.** Everything in El Capitan and Fuji, plus:\n\n* Two active apprenticeship slots*\n* Up to three role profiles\n* **Two waived placement fees per year** (after graduation and permanent hire)\n* Company name or logo on the Champions Summit Wall\n* Speak to all students once a year\n* Recognition at every event and sponsorship on all material\n* 1 group business strategy and 1 group marketing strategy consultation a year\n* Preferential consideration for apprenticeship placements\n* 20% off tuition for your eligible kids, employees and employees' kids",
+          "linkLabel": "Enroll in Rainier",
+          "linkHref": "https://itsverticalimmersive.life/product-details/product/ranier"
+        },
+        {
+          "eyebrow": "$2,500 a month",
+          "title": "Denali Club",
+          "body": "**Enterprise system.** Everything in Rainier, plus:\n\n* Three active apprenticeship slots*\n* **Four waived placement fees per year** (after graduation and permanent hire)\n* Priority partnership status for recruiting initiatives\n* Company name or logo with your story, tagline or mission on our Wall of Legends\n* 4 group marketing strategy sessions per year\n\nIn effect, a dedicated faith-based recruiting team at a fraction of the cost of recruiters or staffing agencies.",
+          "linkLabel": "Enroll in Denali",
+          "linkHref": "https://itsverticalimmersive.life/product-details/product/denali"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Enroll as a monthly sponsor",
+          "href": "https://itsverticalimmersive.life/sponsorships",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "About apprenticeship slots",
+      "tone": "yellow",
+      "body": "*Apprenticeship slots do not guarantee new apprentices each semester. They waive the apprenticeship fee during any term."
+    },
+    {
+      "_template": "steps",
+      "heading": "How matching works",
+      "items": [
+        "Clarify the role. We co-design a profile: skills, strengths, success traits and cadence.",
+        "Source aligned candidates. We cultivate and encourage students who fit your profile to interview.",
+        "The apprenticeship begins. You coach on the job; we continue formation and support.",
+        "Hire with confidence. If it's a strong fit at graduation, you move to a permanent role. A placement fee applies unless waived at your level."
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "What makes our students stand out",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Transformative learning",
+          "body": "Rooted in faith, character and real client work."
+        },
+        {
+          "title": "A debt-minimizing path",
+          "body": "Paid apprenticeships mean students graduate with portfolios and experience, not just theory."
+        },
+        {
+          "title": "Coaching and discipleship",
+          "body": "Formation that shapes who they are, not only what they can do."
+        },
+        {
+          "title": "Your culture, reinforced",
+          "body": "We align formation with your values so apprentices strengthen your team."
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "It's not just skills. It's heart.",
+      "body": "Business owners tell us the same thing over and over: \"I can teach someone the job. What I can't teach is attitude. Work ethic. Integrity. The desire to actually show up and contribute.\"\n\nThat's what we develop. Our students learn that work is worship and that they're stewarding their time, talents and opportunities. They practice on real client projects before they ever start an apprenticeship with you.\n\nYour sponsorship also helps us recruit more students, which grows your future pipeline and opens a path for young people who might never afford traditional college. Instead of one-time recruiter fees, you fund an ongoing, values-aligned pipeline. That's stewardship, and strategy.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7b43f185-8996-40ce-a0dd-c95201cc5495/11.png",
+      "imageAlt": "Students serving food at a community kitchen",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Hear from an employer",
+          "href": "https://www.youtube.com/watch?v=MAMxse0mGf0",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Business Sponsors",
+      "body": "Thank you to the businesses building the pipeline with us.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/644c008f-8218-4ea7-b07f-a5f767511ff0/chickfila-avon.png",
+      "imageAlt": "Chick-fil-A Avon logo",
+      "imageSide": "left"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Ready to build your bench?",
+      "body": "Pick a level and enroll, or talk with us about the right fit for your business.",
+      "buttons": [
+        {
+          "label": "Enroll as a monthly sponsor",
+          "href": "https://itsverticalimmersive.life/sponsorships",
+          "style": "primary"
+        },
+        {
+          "label": "Back to hiring options",
+          "href": "/employers",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

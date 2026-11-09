@@ -1,0 +1,114 @@
+{
+  "title": "Become a Champion | Vertical Immersive",
+  "description": "Business and ministry leaders: hire, mentor or give to shape the next generation of Kingdom-minded professionals. Join us at a monthly Champion Day.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Be a Champion",
+      "headline": "Empower immeasurable impact",
+      "body": "You want to hire young professionals with skill, work ethic, responsibility and a solid moral foundation. We're forming exactly those people. Will you champion them with us?",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
+      "buttons": [
+        {
+          "label": "Become a Champion",
+          "href": "/contact-us",
+          "style": "primary"
+        },
+        {
+          "label": "Give now",
+          "href": "/donate",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Who Champions are",
+      "tone": "light",
+      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time, and they help equip the next generation for the work God has planned for them."
+    },
+    {
+      "_template": "cards",
+      "heading": "Four ways to champion students",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Hire value-aligned talent",
+          "body": "Bring on apprentices who already practice integrity, excellence and generosity. Our students learn that work is worship, so they bring professional skill and a heart for service to your business.",
+          "linkLabel": "Hire a student",
+          "linkHref": "/employers"
+        },
+        {
+          "title": "Mentor and multiply",
+          "body": "Guest speak, host a workshop or supervise day to day. Your mentoring helps students grow into ethical, skilled professionals who influence the marketplace for Christ.",
+          "linkLabel": "Talk to us",
+          "linkHref": "/contact-us"
+        },
+        {
+          "title": "Invest where your community grows",
+          "body": "Provide internships, sponsor scholarships or give to the mission. Your investment multiplies as graduates start businesses, serve nonprofits and lead churches.",
+          "linkLabel": "Ways to give",
+          "linkHref": "/donate"
+        },
+        {
+          "title": "Join a network of leaders",
+          "body": "Connect with business owners, ministry leaders and entrepreneurs focused on real impact in our communities. New collaborations and friendships follow.",
+          "linkLabel": "Build a talent pipeline",
+          "linkHref": "/pipeline"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Come to a Champion Day",
+      "body": "Want to see it for yourself? Champion Days are held monthly at Vertical Immersive. Each one is a 2-hour event with professional networking, an update on what's happening and how you can get involved, and time to meet students and staff.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
+      "imageAlt": "A woman speaking into a microphone during a panel discussion at Vertical Immersive",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Ask about the next Champion Day",
+          "href": "/contact-us",
+          "style": "primary"
+        },
+        {
+          "label": "See events",
+          "href": "/events",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "The Vertical Immersive difference",
+      "tone": "dark",
+      "body": "From day one, our students jump into real projects for real clients. They learn marketing, business operations, servant leadership and faith integration. By the time they start an apprenticeship, they've already run client meetings, worked through team dynamics and grown under mentorship. That makes them uniquely valuable to Kingdom-focused employers like you.",
+      "buttons": [
+        {
+          "label": "See student work",
+          "href": "/student-work",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Become a Champion",
+      "body": "Hire a graduate who shares your values, build a talent pipeline, fund scholarships, speak into tomorrow's leaders, or explore how your business can work with our students. Let's talk.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
+      "buttons": [
+        {
+          "label": "Become a Champion",
+          "href": "/contact-us",
+          "style": "primary"
+        },
+        {
+          "label": "Give now",
+          "href": "/donate",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Careers and Ways to Serve | Vertical Immersive",
+  "description": "Join the team shaping the next generation of Christ-centered leaders in Indianapolis. See how to work with us, teach a class, speak or mentor a student.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Careers",
+      "headline": "Join our team",
+      "body": "We're always glad to meet Kingdom-minded people with a passion for equipping young adults for Kingdom work.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/de3296a0-390e-49fa-8b8c-695353b47eeb/v-1.jpg",
+      "buttons": [
+        {
+          "label": "Email us",
+          "href": "mailto:Kaitlyn.Smith@thevertical.life",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Current openings",
+      "tone": "light",
+      "body": "When we have a role open, you'll find it here. Think you or someone you know would be a great fit for our team? Email **[Kaitlyn.Smith@thevertical.life](mailto:Kaitlyn.Smith@thevertical.life)** and tell us about yourself.",
+      "buttons": [
+        {
+          "label": "Meet our staff",
+          "href": "/staff",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Other ways to get involved",
+      "body": "Not looking for a staff role? You can still invest in students through our Champion network.",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Teach a class",
+          "body": "Our instructors are working professionals in their fields. Bring yours into the classroom."
+        },
+        {
+          "title": "Speak at an event",
+          "body": "Share your story and what God has taught you through your work."
+        },
+        {
+          "title": "Mentor a student",
+          "body": "Walk alongside a young adult as they grow in skill, character and faith."
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Join our Champion network",
+      "body": "Teach, speak or mentor, and help equip the next generation for meaningful, purpose-driven work.",
+      "buttons": [
+        {
+          "label": "Become a Champion",
+          "href": "/champions",
+          "style": "primary"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact-us",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

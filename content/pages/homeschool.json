@@ -1,0 +1,175 @@
+{
+  "title": "A College Path for Homeschool Families | Vertical Immersive",
+  "description": "Homeschool families love our small classes, discipleship, real client work and personalized five-year plans. See what comes after high school, debt free.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "For homeschool families",
+      "headline": "Homeschool families love Vertical Immersive",
+      "body": "You already know traditional education isn't right for everyone. That goes for higher education too. Skip the giant lecture halls and the debt, and keep the community, fellowship and the best parts of college life.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "See Visit Day dates",
+          "href": "/visitday",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "What homeschool families love",
+      "tone": "light",
+      "items": [
+        {
+          "title": "Real-world application",
+          "body": "From the first semester, students do real projects for real clients, guided by experienced mentors."
+        },
+        {
+          "title": "Character development",
+          "body": "Radical ownership of projects builds grit, humility and a servant heart."
+        },
+        {
+          "title": "Discipleship",
+          "body": "Students find clarity by reorienting their lives around God's will, and learn to carry the light of Christ into any career."
+        },
+        {
+          "title": "Flexibility",
+          "body": "Schedules leave time to worship, work and earn money, volunteer and rest."
+        },
+        {
+          "title": "Career readiness",
+          "body": "Students build the skills employers want most: communication, problem solving, leadership and reliability."
+        },
+        {
+          "title": "Community",
+          "body": "Small classes, retreats, mission trips, Student Fun Days, field trips and networking events build lifelong friendships and professional connections."
+        },
+        {
+          "title": "Lower cost, no long-term debt",
+          "body": "99% of our students graduate debt free. Paid apprenticeships keep debt low and return on investment high.",
+          "linkLabel": "See tuition",
+          "linkHref": "/tuition"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Know what comes next",
+      "body": "Instead of graduating with a piece of paper, a pile of debt and a lot of question marks, what if you knew your next step? Or already had the job lined up?\n\nEvery student builds a **personalized 5-year plan**. Most start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Some go on to further school when their path requires it (nursing, engineering) and arrive with maturity and intention.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
+      "imageAlt": "Vertical Immersive students presenting a client project to an audience",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Explore career paths",
+          "href": "/career-paths",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Meet our Ambassador of Homeschool",
+      "body": "Shelby Cadwell is our Ambassador of Homeschool. You'll likely meet her on a tour, at a college fair or at a homeschool event. She also runs our Homeschool Makers Market.\n\n\"I was excited about working with the homeschool community and getting them connected to an organization that shared a similar vision for an alternative to traditional school choices.\"",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/366e789f-b24f-4d38-8750-942f78a23515/shelby1.png",
+      "imageAlt": "Shelby Cadwell, Ambassador of Homeschool at Vertical Immersive",
+      "imageSide": "left",
+      "buttons": [
+        {
+          "label": "Book a call",
+          "href": "/call",
+          "style": "primary"
+        },
+        {
+          "label": "Makers Market",
+          "href": "/makers-market",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Options for younger students too",
+      "tone": "sand",
+      "items": [
+        {
+          "eyebrow": "High school",
+          "title": "Basecamp classes",
+          "body": "In-person high school classes on our campus that earn high school credit and complement your homeschool coursework.",
+          "linkLabel": "See Basecamp",
+          "linkHref": "/high-school"
+        },
+        {
+          "eyebrow": "Ages 6 to 17",
+          "title": "Makers Market",
+          "body": "Kids design, make and sell their own products at a real market, with a prep clinic and workbook to guide them.",
+          "linkLabel": "See Makers Market",
+          "linkHref": "/makers-market"
+        },
+        {
+          "eyebrow": "Read",
+          "title": "Lydia's story",
+          "body": "A former homeschooler shares how she built a career doing what she loves.",
+          "linkLabel": "Read Lydia's story",
+          "linkHref": "/lydias-story"
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "What our alumni say",
+      "items": [
+        {
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
+        },
+        {
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
+          "name": "Nolan"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "Great Homeschool Convention session notes",
+      "tone": "dark",
+      "body": "Heard Brian Wheeler speak at the Great Homeschool Convention? Here's the heart of each session. Fill out the form below to get the full notes.\n\n**Session 1: Blow Up Your Life: Taking the Next Best Step**\n\nYou don't need a 30-year plan. God gives direction, not blueprints. Your calling is discovered through action (trying things, serving, building), not by figuring it all out first. Stop designing your life. Start taking the next faithful step.\n\n**Session 2: Change Your Mindset. Change Your Life**\n\nTransformation doesn't start with new information. It starts in the mind. Most education fills your head but doesn't change you. Real growth requires a renewed mindset (Romans 12:2) before anything else shifts. You don't need more content. You need a different way of thinking."
+    },
+    {
+      "_template": "embed",
+      "heading": "Get the session notes",
+      "kind": "form",
+      "widgetId": "CaBfU2Obn3zpHW5OdCiu",
+      "height": 870,
+      "anchor": "ghcnotes"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Come and see if Vertical Immersive is right for your student",
+      "body": "See student work, meet staff and ask every question you have.",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Request information",
+          "href": "/contact-us",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

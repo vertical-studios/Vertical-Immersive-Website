@@ -4,6 +4,86 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/news-highlights",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/fgpa2hkxnqdht8jlvfd10x0gyfvmjc",
+      "destination": "/blog/halloween-at-vertical",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/journey-in-faith-amp-entrepreneurship",
+      "destination": "/blog/journey-in-faith-and-entrepreneurship",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/summer-2024-makers-market-showcase",
+      "destination": "/makers-market",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/get-started",
+      "destination": "/vertical-immersive-program",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/:slug",
+      "destination": "/blog/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/making-mistakes-matter",
+      "destination": "/blog/making-mistakes-matter",
+      "permanent": true
+    },
+    {
+      "source": "/personalization-and-purpose",
+      "destination": "/blog/personalization-and-purpose",
+      "permanent": true
+    },
+    {
+      "source": "/career-clarity-and-confidence",
+      "destination": "/blog/career-clarity-and-confidence",
+      "permanent": true
+    },
+    {
+      "source": "/why-employers-prefer-immersive-learners",
+      "destination": "/blog/why-employers-prefer-immersive-learners",
+      "permanent": true
+    },
+    {
+      "source": "/your-journey-your-way",
+      "destination": "/blog/your-journey-your-way",
+      "permanent": true
+    },
+    {
+      "source": "/networking-for-beginners",
+      "destination": "/blog/networking-for-beginners",
+      "permanent": true
+    },
+    {
+      "source": "/level-up-your-conversation-skills",
+      "destination": "/blog/level-up-your-conversation-skills",
+      "permanent": true
+    },
+    {
+      "source": "/level-up-your-interview-game",
+      "destination": "/blog/level-up-your-interview-game",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-use-ai-the-right-way",
+      "destination": "/blog/how-to-use-ai-the-right-way",
+      "permanent": true
+    },
+    {
+      "source": "/taming-networking-nerves",
+      "destination": "/blog/taming-networking-nerves",
+      "permanent": true
+    },
+    {
       "source": "/beacon",
       "destination": "/vertical-immersive-program",
       "permanent": true
@@ -34,33 +114,8 @@
       "permanent": true
     },
     {
-      "source": "/news-highlights",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/news-highlights/:slug*",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
       "source": "/students",
       "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/homeschool",
-      "destination": "/parents",
-      "permanent": true
-    },
-    {
-      "source": "/student-work",
-      "destination": "/career-paths",
-      "permanent": true
-    },
-    {
-      "source": "/pipeline",
-      "destination": "/employers",
       "permanent": true
     },
     {
@@ -79,13 +134,8 @@
       "permanent": true
     },
     {
-      "source": "/events",
-      "destination": "/visitday",
-      "permanent": false
-    },
-    {
       "source": "/events-1",
-      "destination": "/visitday",
+      "destination": "/events",
       "permanent": false
     },
     {
@@ -101,56 +151,6 @@
     {
       "source": "/home",
       "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/your-journey-your-way",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/networking-for-beginners",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/level-up-your-conversation-skills",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/level-up-your-interview-game",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/how-to-use-ai-the-right-way",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/taming-networking-nerves",
-      "destination": "/blog",
-      "permanent": true
-    },
-    {
-      "source": "/making-mistakes-matter",
-      "destination": "/parents",
-      "permanent": true
-    },
-    {
-      "source": "/personalization-and-purpose",
-      "destination": "/parents",
-      "permanent": true
-    },
-    {
-      "source": "/career-clarity-and-confidence",
-      "destination": "/parents",
-      "permanent": true
-    },
-    {
-      "source": "/why-employers-prefer-immersive-learners",
-      "destination": "/employers",
       "permanent": true
     },
     {
@@ -171,6 +171,51 @@
     {
       "source": "/team",
       "destination": "/staff",
+      "permanent": true
+    },
+    {
+      "source": "/teensummit",
+      "destination": "/student-work",
+      "permanent": true
+    },
+    {
+      "source": "/volunteer",
+      "destination": "/donate",
+      "permanent": true
+    },
+    {
+      "source": "/group-events",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/do-hard-things-book-challenge",
+      "destination": "/homeschool",
+      "permanent": true
+    },
+    {
+      "source": "/givingletter",
+      "destination": "/donate",
+      "permanent": true
+    },
+    {
+      "source": "/support",
+      "destination": "/donate",
+      "permanent": true
+    },
+    {
+      "source": "/store",
+      "destination": "/donate",
+      "permanent": true
+    },
+    {
+      "source": "/links",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/test-space",
+      "destination": "/",
       "permanent": true
     }
   ],

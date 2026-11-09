@@ -16,6 +16,10 @@
           "href": "/career-paths"
         },
         {
+          "label": "Student work",
+          "href": "/student-work"
+        },
+        {
           "label": "Student life",
           "href": "/student-life"
         },
@@ -50,6 +54,10 @@
           "href": "/visitday"
         },
         {
+          "label": "Events",
+          "href": "/events"
+        },
+        {
           "label": "Book a 15-minute call",
           "href": "/call"
         }
@@ -57,8 +65,24 @@
     },
     {
       "label": "Parents",
-      "href": "/parents",
-      "links": []
+      "links": [
+        {
+          "label": "Answers for parents",
+          "href": "/parents"
+        },
+        {
+          "label": "Homeschool families",
+          "href": "/homeschool"
+        },
+        {
+          "label": "High school classes",
+          "href": "/high-school"
+        },
+        {
+          "label": "Makers Market",
+          "href": "/makers-market"
+        }
+      ]
     },
     {
       "label": "FAQ",
@@ -86,8 +110,33 @@
           "href": "/employers"
         },
         {
+          "label": "Talent Pipeline",
+          "href": "/pipeline"
+        },
+        {
+          "label": "Join our team",
+          "href": "/join-our-team"
+        },
+        {
           "label": "Contact us",
           "href": "/contact-us"
+        }
+      ]
+    },
+    {
+      "label": "Give",
+      "links": [
+        {
+          "label": "Donate",
+          "href": "/donate"
+        },
+        {
+          "label": "Become a Champion",
+          "href": "/champions"
+        },
+        {
+          "label": "Greece mission trip",
+          "href": "/mission"
         }
       ]
     }
@@ -132,12 +181,20 @@
       "href": "/parents"
     },
     {
+      "label": "Homeschool families",
+      "href": "/homeschool"
+    },
+    {
       "label": "FAQ",
       "href": "/faq"
     },
     {
       "label": "Career paths",
       "href": "/career-paths"
+    },
+    {
+      "label": "Student work",
+      "href": "/student-work"
     },
     {
       "label": "Student life",
@@ -156,6 +213,22 @@
       "href": "/staff"
     },
     {
+      "label": "Events",
+      "href": "/events"
+    },
+    {
+      "label": "Visit Day",
+      "href": "/visitday"
+    },
+    {
+      "label": "High school classes",
+      "href": "/high-school"
+    },
+    {
+      "label": "Makers Market",
+      "href": "/makers-market"
+    },
+    {
       "label": "Blog",
       "href": "/blog"
     },
@@ -164,8 +237,24 @@
       "href": "/employers"
     },
     {
-      "label": "Visit Day",
-      "href": "/visitday"
+      "label": "Talent Pipeline",
+      "href": "/pipeline"
+    },
+    {
+      "label": "Donate",
+      "href": "/donate"
+    },
+    {
+      "label": "Become a Champion",
+      "href": "/champions"
+    },
+    {
+      "label": "Mission trip",
+      "href": "/mission"
+    },
+    {
+      "label": "Join our team",
+      "href": "/join-our-team"
     },
     {
       "label": "Contact us",

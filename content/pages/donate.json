@@ -1,0 +1,161 @@
+{
+  "title": "Donate to the Next 100 Students | Vertical Immersive",
+  "description": "Help students graduate debt free and ready to lead. Give monthly or once to the Vertical Immersive Foundation, fund a mission trip or plan a legacy gift.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Give",
+      "headline": "Invest in the future of Kingdom-minded professionals",
+      "body": "Your gift helps cover tuition, programming and support for students hungry to grow in faith, leadership and purpose, who may not have the financial means to get there.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8c1d3c99-aee5-4beb-9e06-edc9d271bcbd/teensummitbg.png",
+      "buttons": [
+        {
+          "label": "Become a monthly supporter",
+          "href": "https://givebutter.com/verticalscholarships",
+          "style": "primary"
+        },
+        {
+          "label": "See ways to give",
+          "href": "#ways",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "The Next 100 Students campaign",
+      "tone": "yellow",
+      "body": "We're looking for 100 Champions who give monthly to fund our ecosystem for 100 students. That support also funds up to 10 marketing projects each semester for nonprofits, church plants and missionary organizations around the world.\n\nHere's the goal:\n\n* 40 people at $50 a month\n* 25 people at $100 a month\n* 15 people at $250 a month\n* 12 people at $500 a month\n* 6 people at $850 a month\n* 2 people at $2,000 a month",
+      "buttons": [
+        {
+          "label": "Become a Champion",
+          "href": "https://givebutter.com/verticalscholarships",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Champion giving levels",
+      "body": "Give once or pledge monthly. Every level grows the foundation of Vertical Immersive. The Vertical Immersive Foundation uses Givebutter to make giving simple.",
+      "tone": "light",
+      "anchor": "ways",
+      "items": [
+        {
+          "eyebrow": "$600 or $50 a month",
+          "title": "Friend",
+          "body": "* Listed in our Champion Member Roll Call\n* Quarterly updates and stories of transformation\n* A growing community of faith-driven supporters"
+        },
+        {
+          "eyebrow": "$1,200 or $100 a month",
+          "title": "Impact Champion",
+          "body": "Friend perks, plus:\n\n* Pray over a student cohort you're connected to\n* Handwritten notes and updates\n* See the direct impact of your gift on lives and careers"
+        },
+        {
+          "eyebrow": "$3,000 or $250 a month",
+          "title": "Growth Champion",
+          "body": "* Student stories and letters each quarter\n* Updates with prayer prompts\n* Honored in our donor tribute video"
+        },
+        {
+          "eyebrow": "$6,000 or $500 a month",
+          "title": "Vision Champion",
+          "body": "* Insider access to program updates and briefings\n* Live Zoom calls with staff and students\n* A thank-you video from students\n* Listed in our annual Kingdom Builders recognition"
+        },
+        {
+          "eyebrow": "$10,000 or $850 a month",
+          "title": "Legacy Champions Circle",
+          "body": "* Private dinner with leadership and students\n* Quarterly video updates on impact\n* Priority seating and early invitations to events\n* Honored as part of our founding leadership circle"
+        },
+        {
+          "eyebrow": "$25,000 or $2,000 a month",
+          "title": "Pillars of Transformation",
+          "body": "* Annual Vision Retreat with leadership and students\n* A custom Legacy Video of your impact\n* Sponsor a student cohort with name recognition\n* Lifetime listing on the Champions Wall\n* VIP access to program updates and announcements"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Give monthly",
+          "href": "https://givebutter.com/verticalscholarships",
+          "style": "primary"
+        },
+        {
+          "label": "Download giving level details (PDF)",
+          "href": "https://verticalimmersive.life/s/Champions-Sponsor-Member-Tiers.pdf",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Give once to something specific",
+      "body": "One-time gifts go straight to students: life-changing experiences, scholarships and hands-on projects that serve local and global nonprofits.",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "Student life activities",
+          "body": "Help cover fellowship events that build real community.",
+          "linkLabel": "Fund student life",
+          "linkHref": "https://givebutter.com/UBxHHY"
+        },
+        {
+          "title": "Nonprofit project work",
+          "body": "Sponsor real project work for a nonprofit. Students gain experience and the nonprofit gets valuable marketing assets.",
+          "linkLabel": "Fund a project",
+          "linkHref": "https://givebutter.com/4t8vzM"
+        },
+        {
+          "title": "Lunch sponsorships",
+          "body": "Feed students on a class day.",
+          "linkLabel": "Sponsor a lunch",
+          "linkHref": "https://givebutter.com/verticallunch"
+        },
+        {
+          "title": "Mission trips",
+          "body": "Each student raises funds for our annual mission trip. Help them reach their goals.",
+          "linkLabel": "Support a student",
+          "linkHref": "https://givebutter.com/verticalmissions/allmissions"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Pour a lasting legacy into the Kingdom",
+      "body": "Gifts of cash, stocks, bonds, real estate or donor-advised funds can go to any of the areas above, be used as needs arise, or be set aside as an endowment.\n\nYou can also give a scholarship in memory of someone you love, and ask to take part in choosing the student who receives it.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "imageAlt": "Vertical Immersive students gathered together",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Contact us about a legacy gift",
+          "href": "/contact-us",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "What giving has made possible",
+      "tone": "dark",
+      "body": "* 12 websites and marketing campaigns launched for small nonprofits\n* 3 testimonial videos to help ministries share their stories\n* A full marketing plan developed and carried out for a startup company\n* Students sent on international mission trips\n* Our first Vertical Teen Conference, equipping students to lead boldly\n* Graduates placed in full-time roles at faith-focused companies\n* A student who pursued full-time ministry and is now in seminary\n* Over 100 young entrepreneurs (ages 6 to 17) trained through our [Makers Market](/makers-market)"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Become a Champion today",
+      "body": "Join the Champions helping the next 100 students graduate debt free and ready to lead.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
+      "buttons": [
+        {
+          "label": "Become a Champion",
+          "href": "https://givebutter.com/verticalscholarships",
+          "style": "primary"
+        },
+        {
+          "label": "About the mission trip",
+          "href": "/mission",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

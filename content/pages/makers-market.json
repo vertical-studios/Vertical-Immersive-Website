@@ -1,0 +1,116 @@
+{
+  "title": "Homeschool Makers Market for Kids | Vertical Immersive",
+  "description": "A homeschool market where young entrepreneurs ages 6 to 17 design, make and sell their own products. $20 booth fee, plus a prep clinic and workbook.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "For homeschool families",
+      "headline": "Makers Market",
+      "body": "Real entrepreneurial experience for young makers. Your kids build a product, set up a booth and sell to real customers.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/e77069b6-59f1-4327-ab4b-783ff9bbaffe/makersmarket.jpg",
+      "buttons": [
+        {
+          "label": "Register for Makers Market",
+          "href": "https://itsverticalimmersive.life/makers-market-registration",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "What your kids learn",
+      "body": "We believe entrepreneurship is worth learning early. The Homeschool Makers Market walks students through what it takes to start a business, then lets them see their own products come to life at a real market.",
+      "bullets": [
+        "Design and innovation: dreaming up a product worth making",
+        "Skill building: learning how to actually make it",
+        "Customer thinking: who needs this, and why",
+        "Communication and confidence when selling",
+        "Systems and data: tracking what sells",
+        "The hard parts and the joy of being your own boss"
+      ],
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/e6cbbfb6-6522-44b2-9ce0-0620cb348976/IMG_1717-scaled.jpg",
+      "imageAlt": "Two boys behind a table of handcrafted metal items and candles at the Makers Market",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Watch a recent market",
+          "href": "https://www.youtube.com/watch?v=4vJ0hR1YtVk",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "How it works",
+      "tone": "sand",
+      "items": [
+        {
+          "eyebrow": "Support",
+          "title": "Clinic and workbook",
+          "body": "We provide a Makers Market clinic and a workbook to guide parents and students as they complete their project."
+        },
+        {
+          "eyebrow": "Cost",
+          "title": "$20 booth fee",
+          "body": "The fee covers background costs and gives young entrepreneurs a realistic taste of renting space for a business."
+        },
+        {
+          "eyebrow": "Ages",
+          "title": "Ages 6 to 17",
+          "body": "Students ages 6 to 17 have taken part, each growing at their own level. You decide if your child is ready. Most families run their booth together, with everyone pitching in."
+        }
+      ]
+    },
+    {
+      "_template": "stats",
+      "items": [
+        {
+          "value": "100+",
+          "label": "Young entrepreneurs trained through Makers Market"
+        },
+        {
+          "value": "$20",
+          "label": "Booth fee"
+        },
+        {
+          "value": "6 to 17",
+          "label": "Ages that have taken part"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Run by our Ambassador of Homeschool",
+      "body": "Shelby Cadwell runs the Homeschool Makers Market. She loves helping young people and parents find educational options that build a strong foundation for a life of service in Christ. You might also meet her at a homeschool event or on a tour.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2a0ae4be-9550-4dcb-858b-b473bdb0f612/IMG_1696-scaled.jpg",
+      "imageAlt": "A boy selling jars of homemade apple butter at his Makers Market booth",
+      "imageSide": "left",
+      "buttons": [
+        {
+          "label": "More for homeschool families",
+          "href": "/homeschool",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Ready to sell what your kids make?",
+      "body": "Save a booth, or ask us a question first.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/51743d41-b0d2-4a6e-b828-4fab90d4ab65/IMG_1712-scaled.jpg",
+      "buttons": [
+        {
+          "label": "Register for Makers Market",
+          "href": "https://itsverticalimmersive.life/makers-market-registration",
+          "style": "primary"
+        },
+        {
+          "label": "Request information",
+          "href": "/contact-us",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

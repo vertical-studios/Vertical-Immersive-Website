@@ -1,0 +1,108 @@
+{
+  "title": "Basecamp High School Classes | Vertical Immersive",
+  "description": "Basecamp offers in-person high school classes near Carmel, IN: English, social studies, business math and more. $350 per class per semester, with credit.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "For high school students",
+      "headline": "Basecamp high school classes",
+      "body": "Immersive, in-person classes that complement your high school coursework. Take one class or all four, and earn high school credit.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
+      "buttons": [
+        {
+          "label": "Get more information",
+          "href": "#info",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Fall 2026 Basecamp courses",
+      "body": "Each course earns high school credit. Classes meet on the Vertical Immersive campus.",
+      "tone": "light",
+      "items": [
+        {
+          "eyebrow": "Literature and communication · 1 English credit",
+          "title": "Ideas That Shape the World: Story, Speech, and the Art of Communication",
+          "body": "Students read literature, speeches, essays, poetry and modern media to see how big ideas are communicated and how they shape people and culture. They practice writing, public speaking, storytelling and cultural analysis, and learn to weigh messages with discernment."
+        },
+        {
+          "eyebrow": "Social studies · 1 credit",
+          "title": "Leadership Through the Eyes of History",
+          "body": "History through the lives of George Washington, Abraham Lincoln, Dietrich Bonhoeffer, King David, Napoleon Bonaparte, Winston Churchill, Martin Luther King Jr. and Mother Teresa. Through Socratic discussion, students study how character, courage, failure and conviction shape leaders, then start forming their own leadership philosophy."
+        },
+        {
+          "eyebrow": "Math or elective · 1 credit",
+          "title": "Entrepreneurial Math (Business Math)",
+          "body": "Foundational math applied to real business decisions. Students use Microsoft Excel to work through fixed and variable costs, pricing, profit, break-even analysis and inventory, strengthening algebra, percentages and data analysis along the way."
+        },
+        {
+          "eyebrow": "Elective · 0.5 credit",
+          "title": "Foundations of Purposeful Living",
+          "body": "Self-awareness, emotional health and strong relationships. Students practice managing emotions, communicating well, building trust and handling conflict, with an emphasis on integrity and wise decisions."
+        }
+      ]
+    },
+    {
+      "_template": "richText",
+      "heading": "How classes work",
+      "tone": "dark",
+      "body": "Basecamp classes are 60 minutes long and meet on the Vertical Immersive campus. Whether you take one class or all four, you're welcome to use the building for the whole day. Spend time with peers, or use the quiet zones for study hall.\n\nThe building is open from **8:15 a.m. to 4:15 p.m.**"
+    },
+    {
+      "_template": "cards",
+      "heading": "Pricing",
+      "tone": "sand",
+      "items": [
+        {
+          "eyebrow": "1 credit classes",
+          "title": "$350 per class, per semester",
+          "body": "* Ideas That Shape the World\n* Leadership Through the Eyes of History\n* Entrepreneurial Math"
+        },
+        {
+          "eyebrow": "0.5 credit class",
+          "title": "$200 per class, per semester",
+          "body": "* Foundations of Purposeful Living"
+        },
+        {
+          "eyebrow": "Ways to save",
+          "title": "Discounts",
+          "body": "* **Bundle:** take 3 or more classes and get 10% off your total\n* **Refer a friend:** get an extra $25 off your total"
+        },
+        {
+          "eyebrow": "Good to know",
+          "title": "Fees and materials",
+          "body": "A $50 registration fee secures your spot and is applied to your tuition. Plan for materials such as books, a folder and paper."
+        }
+      ]
+    },
+    {
+      "_template": "embed",
+      "heading": "Get more information",
+      "body": "Tell us a little about your student and we'll follow up with class details.",
+      "kind": "form",
+      "widgetId": "SL5PI6uUkhSX65xhFT3e",
+      "height": 1000,
+      "anchor": "info"
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Thinking about life after high school?",
+      "body": "Our two-year program picks up where Basecamp leaves off: real work, real mentors and a clear next step, without the debt.",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "See the program",
+          "href": "/vertical-immersive-program",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}

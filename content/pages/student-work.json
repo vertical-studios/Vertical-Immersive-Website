@@ -1,0 +1,153 @@
+{
+  "title": "Student Work and Capstone Projects | Vertical Immersive",
+  "description": "Real work from the first semester: nonprofit capstones, client websites and videos, and paid apprenticeships. See what Vertical Immersive students have built.",
+  "noindex": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "eyebrow": "Capstones and apprenticeships",
+      "headline": "Real work, starting first semester",
+      "body": "Our students don't wait until graduation to do work that matters. They serve real clients, ship real deliverables and earn real paychecks.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "The fall nonprofit capstone",
+      "body": "Over 10 weeks, students work on multidisciplinary teams to plan and deliver **real projects for real clients**. First- and second-year students work side by side. They meet with clients, build strategies and deliver videos, logos, websites, marketing collateral, sales processes and social media content.\n\nCapstones are built to serve students whatever their calling. They build character, grow in self-awareness, practice leadership and get hands-on business experience.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/0bd9b291-8f63-4c40-88a9-d3bc73fb65c1/PXL_20241120_142035378.MP.jpg",
+      "imageAlt": "Students presenting to a seated audience in a conference room",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Watch the SoundPointe capstone presentation",
+          "href": "https://www.youtube.com/watch?v=V0f_DPEiNpg",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Recent client projects",
+      "tone": "light",
+      "items": [
+        {
+          "eyebrow": "Nonprofit capstone",
+          "title": "Grace House",
+          "body": "Grace House serves women 18 and older in Central Indiana. They needed a website and help telling their story. A student team met with the executive director and delivered:\n\n* A new website\n* 2 videos\n* Audience personas and brand guidelines\n* Social media recommendations",
+          "linkLabel": "Watch the Grace House video",
+          "linkHref": "https://www.youtube.com/watch?v=KF-o17gDicQ"
+        },
+        {
+          "eyebrow": "Fall 2025 capstone",
+          "title": "SoundPointe Music Academy",
+          "body": "A Christian music academy helping students grow in skill and spirit. Students built a new website highlighting its values, programs and registration, designed a new logo and collateral, and produced a short video.",
+          "linkLabel": "Watch the presentation",
+          "linkHref": "https://www.youtube.com/watch?v=V0f_DPEiNpg"
+        },
+        {
+          "eyebrow": "Fall 2025 capstone",
+          "title": "Wisdom Builders",
+          "body": "A school that helps homeschool kids and teens learn and grow in their faith. Students filmed and edited a video to show families what Wisdom Builders does."
+        },
+        {
+          "eyebrow": "Fall 2025 capstone",
+          "title": "Vertical Life",
+          "body": "Vertical Life is an ecosystem of Kingdom-minded organizations. Students built a website explaining what it is, its values and mission, and how people can get involved."
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Capstone spotlight: Sophia",
+      "body": "In the spring semester, first-year students explore their interests and work to uncover their calling. On Capstone Day they present what they've learned about themselves and share their 5-year plan.\n\nSophia went further. She created a professional-level portfolio piece: an immersive, story-driven wall installation that now lives inside Vertical Immersive. Her semester took her from hesitant student to confident creative, ready to pursue 3D design and themed entertainment, with her work anchored in purpose and faith.\n\nSophia then took a **paid apprenticeship** with Vertical Immersive and completed 2 more interactive wall designs.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "imageAlt": "Vertical Immersive students together at the Vertical Immersive campus",
+      "imageSide": "left",
+      "buttons": [
+        {
+          "label": "Watch Sophia's story",
+          "href": "https://www.youtube.com/watch?v=qaAcL_748uU",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "cards",
+      "heading": "Paid apprenticeships",
+      "body": "Students can secure paid apprenticeships in their area of interest. Our staff connects them with professionals, and students own the outreach and arrange their own interviews.",
+      "tone": "sand",
+      "items": [
+        {
+          "title": "In your field",
+          "body": "Apprenticeships match each student's interests and 5-year plan."
+        },
+        {
+          "title": "With Vertical Studios",
+          "body": "Students interested in marketing and business can apprentice with Vertical Studios."
+        },
+        {
+          "title": "Toward a full-time job",
+          "body": "Apprenticeships can lead to full-time work at graduation, and give students experience well beyond the average resume.",
+          "linkLabel": "Hear from an employer",
+          "linkHref": "https://www.youtube.com/watch?v=MAMxse0mGf0"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Want to hire an apprentice?",
+          "href": "/employers",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "imageText",
+      "heading": "Students produced the 2024 Vertical Life Teen Summit",
+      "body": "Students planned and produced our 2024 Teen Summit, a one-day event for teens with guest speakers, lunch, worship and giveaways. Imagine having that on your resume before you graduate.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05b301cf-e5b0-4a3b-8d64-d133f0f2bf99/PXL_20241120_141319967.MP.jpg",
+      "imageAlt": "An audience in an auditorium watching a speaker at the 2024 Vertical Life Teen Summit",
+      "imageSide": "right",
+      "buttons": [
+        {
+          "label": "Watch the Teen Summit recap",
+          "href": "https://www.youtube.com/watch?v=IVwHjkQHMqg",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "From the classroom",
+      "items": [
+        {
+          "quote": "Seeing how they take what we cover in class and apply it to their capstone work within one semester is inspiring. These students take ownership of their projects from start to finish. The lessons learned about communication, time management, service to others, and adaptability will give them a real advantage over their peers in the job market.",
+          "name": "Jen Fox, Instructor, Visual Communications"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Come and see the work in person",
+      "body": "Tour the space, see student projects and meet the people behind them.",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Read Lydia's story",
+          "href": "/lydias-story",
+          "style": "secondary"
+        }
+      ]
+    }
+  ]
+}
