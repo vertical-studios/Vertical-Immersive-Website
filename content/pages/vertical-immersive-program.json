@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "Two years that work like a head start",
       "body": "Go beyond a degree and get the experience employers want. Two years: immersive classes and real client work, then a paid apprenticeship. Graduate debt free, in half the time of a traditional degree.",
-      "eyebrow": "The program",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
@@ -16,8 +15,8 @@
           "style": "primary"
         },
         {
-          "label": "See what it costs",
-          "href": "/tuition",
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
       ]
@@ -36,6 +35,18 @@
           "title": "Scalers",
           "body": "A **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000\n* Coaching and development continue",
           "eyebrow": "Year 2"
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "See what it costs",
+          "href": "/tuition",
+          "style": "secondary"
         }
       ]
     },
@@ -84,6 +95,11 @@
       "body": "* **A resume of real, paid work.** Most students start working in their chosen field during year two, which often leads to a full-time job at graduation.\n* **A portfolio** of client projects to prove what you can do.\n* **A professional network** built through apprenticeships, field trips and events.\n* **A personalized five-year plan** for what comes next.\n* **Our Foundations Certificate** for completing the two-year program.\n\n**One honest note:** this is not a degree program. If your career path requires a degree (nursing or engineering, for example), you can still start here. Graduates who go on to further school do it with a clear plan and real maturity.",
       "tone": "light",
       "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
         {
           "label": "Career paths and outcomes",
           "href": "/career-paths",
@@ -158,8 +174,8 @@
           "style": "primary"
         },
         {
-          "label": "How admissions works",
-          "href": "/admissions-process",
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
       ]

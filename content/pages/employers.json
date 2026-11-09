@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "Build your bench. Build the Kingdom.",
       "body": "Equip your business with motivated young adults who are ready to work, and give them a life-changing look at faith and work integrated firsthand.",
-      "eyebrow": "For employers",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/292aa44f-7764-4411-bb06-ce642f1fde59/1W3A0457.jpg",
       "buttons": [
         {
@@ -25,14 +24,12 @@
         {
           "title": "Direct Connect",
           "body": "Simple, one-off hiring. A student found your business, or you have one opportunity right now.\n\n* **$300 a month** for the apprenticeship\n* Funds the training, coaching and support behind your apprentice\n* Best for one hire, or the occasional hire",
-          "eyebrow": "Option 1",
           "linkLabel": "Get started",
           "linkHref": "/contact-us"
         },
         {
           "title": "Talent Pipeline",
           "body": "A repeatable recruiting engine for leaders who need entry-level hires regularly.\n\n* Role profiles using Working Genius and CliftonStrengths\n* An always-on pool of prepared students\n* A clear path from apprentice to post-graduation hire\n* Levels at **$300, $600, $1,200 or $2,500 a month**",
-          "eyebrow": "Option 2",
           "linkLabel": "Ask about sponsorship",
           "linkHref": "/contact-us"
         }

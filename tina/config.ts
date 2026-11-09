@@ -267,6 +267,33 @@ const cards: Template = {
   ],
 };
 
+const costCompare: Template = {
+  name: "costCompare",
+  label: "Animated cost comparison",
+  fields: [
+    { type: "string", name: "heading", label: "Heading" },
+    { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
+    {
+      type: "object",
+      name: "items",
+      label: "Bars",
+      list: true,
+      ui: { itemProps: (i: any) => ({ label: i?.label || "Bar" }) },
+      fields: [
+        { type: "string", name: "label", label: "Label", required: true },
+        { type: "string", name: "sublabel", label: "Small text under label" },
+        { type: "number", name: "value", label: "Value (number, e.g. 24000)", required: true },
+        { type: "number", name: "valueMax", label: "Upper end of a range (optional, e.g. 120000)" },
+        { type: "string", name: "display", label: "Text shown when finished (e.g. $80,000 to $120,000+)", required: true },
+        { type: "boolean", name: "accent", label: "Highlight in Immersive green" },
+      ],
+    },
+    { type: "string", name: "footnote", label: "Footnote", ui: { component: "textarea" } },
+    { type: "string", name: "tone", label: "Background", options: ["dark", "light"] },
+    button,
+  ],
+};
+
 const postList: Template = {
   name: "postList",
   label: "Latest blog posts",
@@ -296,6 +323,7 @@ const blockTemplates = [
   verse,
   faq,
   cards,
+  costCompare,
   postList,
 ];
 

@@ -1,0 +1,90 @@
+---
+import Buttons from "../Buttons.astro";
+const { heading, body, items = [], footnote, buttons, tone = "dark" } = Astro.props;
+const max = Math.max(1, ...items.map((i: any) => Number(i.valueMax || i.value) || 0));
+const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) / 10);
+---
+<section class:list={["section cost", tone, { "on-dark": tone === "dark" }]} data-cost>
+  <div class="wrap">
+    {heading && <h2>{heading}</h2>}
+    {body && <p class="lede">{body}</p>}
+    <ul class="bars">
+      {items.map((it: any, i: number) => (
+        <li class:list={["row", { accent: it.accent }]} style={`--d:${i * 140}ms`}>
+          <div class="label">
+            <strong>{it.label}</strong>
+            {it.sublabel && <span>{it.sublabel}</span>}
+          </div>
+          <div class="track" aria-hidden="true">
+            {it.valueMax && <span class="range" style={`width:${pct(it.valueMax)}%`} />}
+            <span class="fill" style={`width:${pct(it.value)}%`} />
+          </div>
+          <div class="value" data-count={it.value} data-prefix={it.prefix ?? "$"} data-suffix={it.suffix ?? ""}>{it.display}</div>
+        </li>
+      ))}
+    </ul>
+    {footnote && <p class="note">{footnote}</p>}
+    <Buttons buttons={buttons} />
+  </div>
+</section>
+
+<script>
+  // Bars grow and numbers count up the first time the chart scrolls into view.
+  // Without JS, or with reduced motion, the finished chart simply shows.
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll<HTMLElement>("[data-cost]").forEach((el) => {
+    if (reduce || !("IntersectionObserver" in window)) return;
+    el.classList.add("armed");
+    const io = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      el.classList.add("play");
+      el.querySelectorAll<HTMLElement>(".value[data-count]").forEach((v, i) => {
+        const end = Number(v.dataset.count) || 0;
+        const final = v.textContent;
+        const start = performance.now() + i * 140;
+        const fmt = (n: number) => (v.dataset.prefix || "") + Math.round(n).toLocaleString("en-US") + (v.dataset.suffix || "");
+        v.textContent = fmt(0);
+        const tick = (t: number) => {
+          const p = Math.min(1, Math.max(0, (t - start) / 1100));
+          v.textContent = fmt(end * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(tick);
+          else v.textContent = final;
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.35 });
+    io.observe(el);
+  });
+</script>
+
+<style>
+  .dark { background: var(--black); color: var(--white); }
+  .light { background: var(--white); color: var(--black); }
+  .lede { max-width: 60ch; }
+  .bars { list-style: none; margin: 44px 0 0; padding: 0; display: grid; gap: 26px; }
+  .row { display: grid; grid-template-columns: minmax(180px, 250px) 1fr clamp(8.5rem, 15vw, 12rem); gap: 20px; align-items: center; }
+  .label strong { display: block; font: 600 1.55rem/1.05 var(--font-display); text-transform: capitalize; }
+  .label span { display: block; font-size: 0.9rem; opacity: 0.8; margin-top: 4px; }
+  .track { position: relative; height: 44px; }
+  .fill, .range { position: absolute; left: 0; top: 0; bottom: 0; transform-origin: left center; }
+  .fill { background: var(--white); }
+  .light .fill { background: var(--black); }
+  .range { border: 2px solid currentColor; opacity: 0.55; }
+  .accent .fill { background: var(--green); }
+  .value { font: 600 clamp(1.7rem, 3vw, 2.5rem)/1 var(--font-display); font-variant-numeric: tabular-nums; text-align: right; text-wrap: balance; }
+  .accent .value { color: var(--green); }
+  .light .accent .value { color: var(--black); }
+  .note { margin-top: 28px; font-size: 0.9rem; opacity: 0.8; max-width: 70ch; }
+
+  .armed .fill, .armed .range { transform: scaleX(0); }
+  .armed.play .fill, .armed.play .range { transform: scaleX(1); transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d); }
+  .armed .value { opacity: 0; }
+  .armed.play .value { opacity: 1; transition: opacity 0.3s ease var(--d); }
+
+  @media (max-width: 720px) {
+    .row { grid-template-columns: 1fr 9.5rem; gap: 10px 16px; }
+    .label { grid-column: 1 / -1; }
+    .track { height: 32px; }
+  }
+</style>

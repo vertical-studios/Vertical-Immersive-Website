@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "For parents: the straight answers",
       "body": "If your student is unsure about college, burned out, or simply ready for something different, this could be the step you've been praying for. Here's what parents ask us most.",
-      "eyebrow": "For parents",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
@@ -54,6 +53,24 @@
       ]
     },
     {
+      "_template": "testimonials",
+      "heading": "What graduates say",
+      "items": [
+        {
+          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
+          "name": "Lydia"
+        },
+        {
+          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
+          "name": "Nolan"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
+          "name": "Michael"
+        }
+      ]
+    },
+    {
       "_template": "imageText",
       "heading": "Why homeschool families love it",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
@@ -68,8 +85,8 @@
       ],
       "buttons": [
         {
-          "label": "Read Lydia's story (former homeschooler)",
-          "href": "/lydias-story",
+          "label": "For homeschool families",
+          "href": "/homeschool",
           "style": "secondary"
         }
       ]
@@ -120,30 +137,6 @@
       ]
     },
     {
-      "_template": "testimonials",
-      "heading": "What graduates say",
-      "items": [
-        {
-          "quote": "I came not knowing what.so.ever what I wanted to do with my career. I left with a killer resume with the skills that business owners find valuable/hireable. Fast forward 1.5 years; I am on the leadership team for an amazing startup while building my own income streams... all with the foundational skills I learned from my time at Vertical Immersive.",
-          "name": "Lydia"
-        },
-        {
-          "quote": "I learned a great deal during my apprenticeships and maintain very good relationships with my mentors. I am very grateful for several of the instructors, I learned so much from them. I can not recommend Vertical Immersive enough!",
-          "name": "Nolan"
-        },
-        {
-          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
-          "name": "Michael"
-        }
-      ]
-    },
-    {
-      "_template": "postList",
-      "heading": "Reading for parents",
-      "limit": 3,
-      "category": "For Parents"
-    },
-    {
       "_template": "ctaBanner",
       "heading": "Talk it through with us",
       "body": "A 15-minute call is the easiest first step. Bring your student, or come with your own questions first.",
@@ -155,8 +148,8 @@
           "style": "primary"
         },
         {
-          "label": "RSVP for Visit Day",
-          "href": "/visitday",
+          "label": "Schedule a tour",
+          "href": "/tour",
           "style": "secondary"
         }
       ]

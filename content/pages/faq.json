@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "FAQ",
       "headline": "Frequently asked questions",
       "body": "The questions students and parents ask us most. Don't see yours? Book a quick call and ask a real person.",
       "buttons": [

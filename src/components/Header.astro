@@ -84,8 +84,8 @@ const logo =
   .group { position: relative; }
   .group-btn, .top-link {
     background: none; border: 0; color: inherit; cursor: pointer; text-decoration: none;
-    font: 500 0.95rem/1 var(--font-body);
-    padding: 12px 10px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px;
+    font: 600 1.3rem/1 var(--font-display); letter-spacing: 0.01em;
+    padding: 12px 8px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px;
   }
   .group-btn::after { content: ""; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); opacity: 0.7; }
   .group-btn:hover, .group-btn[aria-expanded="true"], .top-link:hover, .top-link[aria-current="page"] { color: var(--green); }
@@ -97,12 +97,12 @@ const logo =
     display: none;
   }
   .group-btn[aria-expanded="true"] + .drop { display: block; }
-  @media (hover: hover) and (min-width: 1061px) {
+  @media (hover: hover) and (min-width: 1241px) {
     .group:hover .drop { display: block; }
   }
-  .drop a { display: block; padding: 9px 20px; text-decoration: none; font-size: 0.95rem; }
+  .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 400 1.3rem/1.15 var(--font-display); }
   .drop a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
-  .nav-cta { padding: 0.75em 1.2em; font-size: 0.8rem; }
+  .nav-cta { padding: 0.75em 1.2em; font-size: 0.8rem; white-space: nowrap; }
   .bar-cta { display: none; }
   .menu-toggle { display: none; background: none; border: 0; padding: 12px; cursor: pointer; min-width: 48px; min-height: 48px; place-items: center; }
   .logo { display: inline-flex; align-items: center; min-height: 44px; }
@@ -113,7 +113,7 @@ const logo =
   .burger::after { position: absolute; top: 8px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
-  @media (max-width: 1060px) {
+  @media (max-width: 1240px) {
     .bar { gap: 12px; }
     .logo { margin-right: auto; }
     .menu-toggle { display: grid; margin-right: -12px; }
@@ -130,9 +130,9 @@ const logo =
     /* visibility keeps the closed, off-screen links out of the tab order */
     nav.open { transform: none; visibility: visible; transition: transform 0.25s ease, visibility 0s; }
     :global(html.menu-open) { overflow: hidden; }
-    .drop a { padding-block: 12px; }
+    .drop a { padding-block: 12px; font-size: 1.45rem; }
     .menu { flex-direction: column; }
-    .group-btn, .top-link { width: 100%; text-align: left; font-size: 1.05rem; padding: 16px 0; border-bottom: 1px solid var(--line-on-dark); justify-content: space-between; }
+    .group-btn, .top-link { width: 100%; text-align: left; font-size: 1.7rem; padding: 14px 0; border-bottom: 1px solid var(--line-on-dark); justify-content: space-between; }
     .drop { position: static; box-shadow: none; border: 0; background: transparent; padding: 4px 0 12px 12px; }
     .nav-cta { margin-top: 24px; justify-content: center; min-height: 48px; font-size: 0.9rem; }
   }

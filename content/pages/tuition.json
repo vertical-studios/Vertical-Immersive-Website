@@ -7,17 +7,16 @@
       "_template": "hero",
       "headline": "What it costs, and what it pays",
       "body": "Most programs only tell you what you'll spend. Here you also earn: part-time work in year one and a paid apprenticeship in year two can offset most or all of tuition.",
-      "eyebrow": "Tuition and cost",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
       "buttons": [
         {
-          "label": "Book a 15-minute call",
-          "href": "/call",
+          "label": "Schedule a tour",
+          "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
-          "href": "/tour",
+          "label": "Book a 15-minute call",
+          "href": "/call",
           "style": "secondary"
         }
       ]
@@ -44,6 +43,48 @@
       ]
     },
     {
+      "_template": "costCompare",
+      "tone": "light",
+      "heading": "How the cost compares",
+      "body": "Half the time of a traditional degree, and students earn while they learn. Here's how the paths compare.",
+      "items": [
+        {
+          "label": "Vertical Immersive",
+          "sublabel": "Two years, average net cost after typical earnings",
+          "value": 9000,
+          "display": "$9,000",
+          "accent": true
+        },
+        {
+          "label": "Vertical Immersive",
+          "sublabel": "Two years, full tuition before earnings and aid",
+          "value": 24000,
+          "display": "$24,000",
+          "accent": true
+        },
+        {
+          "label": "Four-year college",
+          "sublabel": "Typical total cost of a traditional degree",
+          "value": 80000,
+          "valueMax": 120000,
+          "display": "$80K to $120K+"
+        }
+      ],
+      "footnote": "Vertical Immersive: $12,000 a year in tuition, and an average net cost of about $4,500 a year after studio and apprenticeship income. Housing and meals are not included. Estimates, not guarantees.",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Book a 15-minute call",
+          "href": "/call",
+          "style": "secondary"
+        }
+      ]
+    },
+    {
       "_template": "cards",
       "heading": "How the program pays for itself",
       "tone": "sand",
@@ -58,15 +99,19 @@
           "body": "* 32 hours a week of paid work experience\n* **Estimated take-home pay: $12,000 to $19,000**\n* Earnings can offset most or all of tuition\n* Build your resume while you learn",
           "eyebrow": "Year 2"
         }
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+          "style": "secondary"
+        }
       ]
-    },
-    {
-      "_template": "imageText",
-      "heading": "How it compares",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
-      "imageAlt": "Chart comparing the average annual net cost of Vertical Immersive with state schools, major Christian universities and affordable Christian colleges",
-      "imageSide": "right",
-      "body": "Four years at a traditional college often costs $80,000 to $120,000 or more. At Vertical Immersive, the most you'll invest over two years is $24,000, before apprenticeship earnings, tuition assistance or scholarships.\n\nThe $4,500 average is the typical yearly cost for a student completing our two-year Foundations Certificate, after income from studio work and apprenticeships. It does not include housing and meals."
     },
     {
       "_template": "richText",
@@ -106,12 +151,6 @@
           "style": "secondary"
         }
       ]
-    },
-    {
-      "_template": "postList",
-      "heading": "Planning the money side",
-      "limit": 3,
-      "category": "Careers & Money"
     },
     {
       "_template": "ctaBanner",

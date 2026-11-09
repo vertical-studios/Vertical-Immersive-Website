@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "You're all set",
       "headline": "Thank you!",
       "body": "We got your info and someone from our team will be in touch soon. In the meantime, see what our students are building.",
       "buttons": [

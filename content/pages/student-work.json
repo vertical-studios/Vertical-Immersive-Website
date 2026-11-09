@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "Capstones and apprenticeships",
       "headline": "Real work, starting first semester",
       "body": "Our students don't wait until graduation to do work that matters. They serve real clients, ship real deliverables and earn real paychecks.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
@@ -38,26 +37,22 @@
       "tone": "light",
       "items": [
         {
-          "eyebrow": "Nonprofit capstone",
           "title": "Grace House",
           "body": "Grace House serves women 18 and older in Central Indiana. They needed a website and help telling their story. A student team met with the executive director and delivered:\n\n* A new website\n* 2 videos\n* Audience personas and brand guidelines\n* Social media recommendations",
           "linkLabel": "Watch the Grace House video",
           "linkHref": "https://www.youtube.com/watch?v=KF-o17gDicQ"
         },
         {
-          "eyebrow": "Fall 2025 capstone",
           "title": "SoundPointe Music Academy",
           "body": "A Christian music academy helping students grow in skill and spirit. Students built a new website highlighting its values, programs and registration, designed a new logo and collateral, and produced a short video.",
           "linkLabel": "Watch the presentation",
           "linkHref": "https://www.youtube.com/watch?v=V0f_DPEiNpg"
         },
         {
-          "eyebrow": "Fall 2025 capstone",
           "title": "Wisdom Builders",
           "body": "A school that helps homeschool kids and teens learn and grow in their faith. Students filmed and edited a video to show families what Wisdom Builders does."
         },
         {
-          "eyebrow": "Fall 2025 capstone",
           "title": "Vertical Life",
           "body": "Vertical Life is an ecosystem of Kingdom-minded organizations. Students built a website explaining what it is, its values and mission, and how people can get involved."
         }

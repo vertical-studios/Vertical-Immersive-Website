@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "For high school students",
       "headline": "Basecamp high school classes",
       "body": "Immersive, in-person classes that complement your high school coursework. Take one class or all four, and earn high school credit.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
@@ -67,12 +66,10 @@
           "body": "* Foundations of Purposeful Living"
         },
         {
-          "eyebrow": "Ways to save",
           "title": "Discounts",
           "body": "* **Bundle:** take 3 or more classes and get 10% off your total\n* **Refer a friend:** get an extra $25 off your total"
         },
         {
-          "eyebrow": "Good to know",
           "title": "Fees and materials",
           "body": "A $50 registration fee secures your spot and is applied to your tuition. Plan for materials such as books, a folder and paper."
         }

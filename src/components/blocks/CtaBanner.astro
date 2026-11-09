@@ -17,7 +17,7 @@ const { heading, body, image, buttons } = Astro.props;
   .bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
   .cta:has(.bg)::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(0 0 0 / 0.7); }
   .inner { display: flex; flex-direction: column; align-items: center; }
-  .inner :global(h2) { max-width: 16ch; }
+  .inner :global(h2) { max-width: 26ch; }
   .lede { color: var(--muted-on-dark); }
   .inner :global(.btn-row) { justify-content: center; }
 </style>

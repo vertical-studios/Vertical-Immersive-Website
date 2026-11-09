@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "The people who'll invest in you",
       "body": "From your first contact to graduation and beyond, you'll be supported and challenged by a team with one mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
-      "eyebrow": "Our team",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
@@ -60,18 +59,15 @@
       "items": [
         {
           "title": "Kaitlyn Smith",
-          "body": "Recruiting, finances, curriculum and schedules. Kaitlyn walks with students from before they join all the way to graduation.",
-          "eyebrow": "Questions about cost or fit"
+          "body": "Recruiting, finances, curriculum and schedules. Kaitlyn walks with students from before they join all the way to graduation."
         },
         {
           "title": "Carinne Terry",
-          "body": "Keeps in touch with incoming students and parents during the application process, plans events and joins students on field trips.",
-          "eyebrow": "Families and logistics"
+          "body": "Keeps in touch with incoming students and parents during the application process, plans events and joins students on field trips."
         },
         {
           "title": "Shelby Cadwell",
-          "body": "You'll likely meet Shelby on your tour or at a college fair or homeschool event. She also runs our Homeschool Makers Market.",
-          "eyebrow": "Tours and homeschool families"
+          "body": "You'll likely meet Shelby on your tour or at a college fair or homeschool event. She also runs our Homeschool Makers Market."
         }
       ]
     },

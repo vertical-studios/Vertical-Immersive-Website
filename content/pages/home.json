@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "Direction before debt.",
       "body": "Vertical Immersive is a two-year immersive education program near Carmel, Indiana. Unlike a traditional college or a gap year, it integrates faith, work and learning into one path: real client work from your first semester, a paid apprenticeship in year two, and mentors who know your name.",
-      "eyebrow": "Christ-centered college alternative · Carmel, Indiana",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
@@ -16,8 +15,8 @@
           "style": "primary"
         },
         {
-          "label": "See what it costs",
-          "href": "/tuition",
+          "label": "Book a 15-minute call",
+          "href": "/call",
           "style": "secondary"
         }
       ]
@@ -51,21 +50,18 @@
         {
           "title": "I'm a student",
           "body": "Not sure what you want to do yet? Good. You'll test-drive real careers, build a resume that impresses employers and grow in your faith with people who get it.",
-          "eyebrow": "For students",
           "linkLabel": "How the program works",
           "linkHref": "/vertical-immersive-program"
         },
         {
           "title": "I'm a parent",
           "body": "You want your kid grounded, employable and not buried in debt. Here are straight answers on cost, faith, outcomes and what happens after graduation.",
-          "eyebrow": "For parents",
           "linkLabel": "Answers for parents",
           "linkHref": "/parents"
         },
         {
           "title": "Just exploring",
           "body": "Start with the questions families ask us most, from \"Is it a degree?\" to \"Where do students live?\"",
-          "eyebrow": "Quick answers",
           "linkLabel": "Read the FAQ",
           "linkHref": "/faq"
         }
@@ -90,6 +86,11 @@
       "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work.",
       "buttons": [
         {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
           "label": "Explore the program",
           "href": "/vertical-immersive-program",
           "style": "secondary"
@@ -97,40 +98,45 @@
       ]
     },
     {
-      "_template": "imageText",
-      "heading": "What it costs, in plain numbers",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/19d5bebf-9e9a-43ba-9377-ddefeafc7c82/cost-comparision150dpi.jpg",
-      "imageAlt": "Chart comparing the average annual net cost of Vertical Immersive with state schools and Christian universities",
-      "imageSide": "right",
-      "body": "Tuition is **$12,000 a year**. The most you'll invest over two years is **$24,000**, before apprenticeship earnings, tuition assistance or scholarships. Because students earn while they learn, the average net cost is **about $4,500 a year**.\n\nCompare that with the $80,000 to $120,000 or more that four years at a traditional college often costs.",
+      "_template": "costCompare",
+      "tone": "dark",
+      "heading": "Direction before debt",
+      "body": "Half the time of a traditional degree, and students earn while they learn. Here's how the paths compare.",
+      "items": [
+        {
+          "label": "Vertical Immersive",
+          "sublabel": "Two years, average net cost after typical earnings",
+          "value": 9000,
+          "display": "$9,000",
+          "accent": true
+        },
+        {
+          "label": "Vertical Immersive",
+          "sublabel": "Two years, full tuition before earnings and aid",
+          "value": 24000,
+          "display": "$24,000",
+          "accent": true
+        },
+        {
+          "label": "Four-year college",
+          "sublabel": "Typical total cost of a traditional degree",
+          "value": 80000,
+          "valueMax": 120000,
+          "display": "$80K to $120K+"
+        }
+      ],
+      "footnote": "Vertical Immersive: $12,000 a year in tuition, and an average net cost of about $4,500 a year after studio and apprenticeship income. Housing and meals are not included. Estimates, not guarantees.",
       "buttons": [
         {
           "label": "See the full cost breakdown",
           "href": "/tuition",
           "style": "primary"
+        },
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "secondary"
         }
-      ]
-    },
-    {
-      "_template": "comparison",
-      "heading": "Two very different ways to spend your next few years",
-      "leftTitle": "The conventional path",
-      "leftNote": "4+ years",
-      "leftItems": [
-        "Pick a major before you know what you love",
-        "Follow a pre-set plan",
-        "Sit in lectures",
-        "Graduate with college debt",
-        "Then try to find a job in your field"
-      ],
-      "rightTitle": "Vertical Immersive",
-      "rightNote": "2 years",
-      "rightItems": [
-        "Grow in your faith and discipleship",
-        "Figure out how you're wired and what you love",
-        "A learning path built around you",
-        "Paid, real-world work experience",
-        "Graduate with a resume, a portfolio and a network"
       ]
     },
     {
@@ -241,8 +247,8 @@
           "style": "primary"
         },
         {
-          "label": "How admissions works",
-          "href": "/admissions-process",
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
       ]
@@ -262,14 +268,6 @@
         {
           "question": "Can students work and earn money?",
           "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, the 32-hour-a-week paid apprenticeship has an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
-        },
-        {
-          "question": "What does a typical week look like?",
-          "answer": "In year one, classes run Tuesday through Friday during the fall and spring semesters. That leaves room to work (up to 25 hours a week), volunteer, worship and rest. In year two, students work a 32-hour-a-week paid apprenticeship and come in for classes on Fridays."
-        },
-        {
-          "question": "Is there student housing?",
-          "answer": "Yes. We have separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
         }
       ],
       "buttons": [
@@ -297,8 +295,8 @@
           "style": "primary"
         },
         {
-          "label": "RSVP for Visit Day",
-          "href": "/visitday",
+          "label": "Book a 15-minute call",
+          "href": "/call",
           "style": "secondary"
         }
       ]

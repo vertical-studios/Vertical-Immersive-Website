@@ -51,10 +51,11 @@ a { color: inherit; }
 /* Keep anchor targets clear of the sticky header. */
 [id] { scroll-margin-top: 96px; }
 
-/* Bebas Neue Pro has a real lowercase, so headings are written in sentence
-   case. Weights in the kit: 300 (Book), 400 (Regular), 600 (Bold). */
+/* Bebas Neue Pro has a real lowercase. Headings render in Title Case via
+   text-transform, so editors can type them naturally. Weights in the kit: 300 (Book), 400 (Regular), 600 (Bold). */
 h1, h2, h3, h4 {
   font-family: var(--font-display);
+  text-transform: capitalize; /* Title Case: first letter of every word */
   font-weight: 600;
   /* 1.05, not 1: mixed-case Bebas needs room so descenders (g, y, p)
      never collide with the cap height of the next line. */

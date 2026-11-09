@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "For homeschool families",
       "headline": "Homeschool families love Vertical Immersive",
       "body": "You already know traditional education isn't right for everyone. That goes for higher education too. Skip the giant lecture halls and the debt, and keep the community, fellowship and the best parts of college life.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
@@ -100,21 +99,18 @@
       "tone": "sand",
       "items": [
         {
-          "eyebrow": "High school",
           "title": "Basecamp classes",
           "body": "In-person high school classes on our campus that earn high school credit and complement your homeschool coursework.",
           "linkLabel": "See Basecamp",
           "linkHref": "/high-school"
         },
         {
-          "eyebrow": "Ages 6 to 17",
           "title": "Makers Market",
           "body": "Kids design, make and sell their own products at a real market, with a prep clinic and workbook to guide them.",
           "linkLabel": "See Makers Market",
           "linkHref": "/makers-market"
         },
         {
-          "eyebrow": "Read",
           "title": "Lydia's story",
           "body": "A former homeschooler shares how she built a career doing what she loves.",
           "linkLabel": "Read Lydia's story",

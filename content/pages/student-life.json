@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "Fellowship, adventure and real responsibility",
       "body": "Each week, students grow together, learn from each other and build friendships rooted in Christ. You won't get lost in a lecture hall here.",
-      "eyebrow": "Student life",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/4901fe66-438a-46db-bc2d-4bc5f23efcd6/03+%281%29.jpg",
       "buttons": [
         {
@@ -75,12 +74,6 @@
           "style": "secondary"
         }
       ]
-    },
-    {
-      "_template": "postList",
-      "heading": "For students: more to read",
-      "limit": 3,
-      "category": "For Students"
     },
     {
       "_template": "ctaBanner",

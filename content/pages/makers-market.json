@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "For homeschool families",
       "headline": "Makers Market",
       "body": "Real entrepreneurial experience for young makers. Your kids build a product, set up a booth and sell to real customers.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/e77069b6-59f1-4327-ab4b-783ff9bbaffe/makersmarket.jpg",
@@ -46,17 +45,14 @@
       "tone": "sand",
       "items": [
         {
-          "eyebrow": "Support",
           "title": "Clinic and workbook",
           "body": "We provide a Makers Market clinic and a workbook to guide parents and students as they complete their project."
         },
         {
-          "eyebrow": "Cost",
           "title": "$20 booth fee",
           "body": "The fee covers background costs and gives young entrepreneurs a realistic taste of renting space for a business."
         },
         {
-          "eyebrow": "Ages",
           "title": "Ages 6 to 17",
           "body": "Students ages 6 to 17 have taken part, each growing at their own level. You decide if your child is ready. Most families run their booth together, with everyone pitching in."
         }

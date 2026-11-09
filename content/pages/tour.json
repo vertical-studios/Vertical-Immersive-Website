@@ -5,7 +5,6 @@
   "blocks": [
     {
       "_template": "hero",
-      "eyebrow": "Christ-centered college alternative · Carmel, Indiana",
       "headline": "Book a tour",
       "body": "Come see Vertical Immersive in person. Tours are 45 minutes with one or more of our staff, at our campus in Carmel just off I-465 and US-31. Parents are welcome, and your admissions interview can usually happen during the visit.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg"
@@ -17,11 +16,6 @@
       "widgetId": "bRSECyBy5dQQeP0EULtF",
       "height": 900,
       "body": "Don't see a time that works? Email explore@thevertical.life or use our contact form."
-    },
-    {
-      "_template": "postList",
-      "heading": "Still deciding? Start here",
-      "limit": 3
     },
     {
       "_template": "steps",

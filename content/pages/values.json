@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "Work as worship",
       "body": "Our mission since 2013: \"To immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.\"",
-      "eyebrow": "Faith and values",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "buttons": [
         {
@@ -29,27 +28,22 @@
       "tone": "sand",
       "items": [
         {
-          "eyebrow": "01",
           "title": "Intention",
           "body": "Live purposefully, rooted in faith that honors the Lord.\n\nFocused, prioritized and faithfully aligned. Not perfectionism or rigid control."
         },
         {
-          "eyebrow": "02",
           "title": "Service",
           "body": "Carry a servant's heart of generosity and excellence.\n\nSacrificial, consistent and other-focused. Not people-pleasing or performative volunteering."
         },
         {
-          "eyebrow": "03",
           "title": "Innovation",
           "body": "Pursue creativity, innovation and growth as image-bearers of the Creator.\n\nKingdom-first creativity and real problem-solving. Not novelty for its own sake."
         },
         {
-          "eyebrow": "04",
           "title": "Transformation",
           "body": "Be transformative storytellers who bring people to an abundant life in Christ.\n\nOngoing, Spirit-led and rooted in identity. Not self-help or willpower."
         },
         {
-          "eyebrow": "05",
           "title": "Achievement",
           "body": "Achieve immeasurably more according to His power at work within us.\n\nFaithful stewardship and measurable impact. Not pride or performance-based identity."
         }
@@ -75,12 +69,6 @@
       "_template": "verse",
       "text": "Now to him who is able to do immeasurably more than all we ask or imagine, according to his power that is at work within us.",
       "reference": "Ephesians 3:20"
-    },
-    {
-      "_template": "postList",
-      "heading": "Faith and calling",
-      "limit": 3,
-      "category": "Faith & Calling"
     },
     {
       "_template": "ctaBanner",

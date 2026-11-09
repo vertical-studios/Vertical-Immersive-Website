@@ -28,4 +28,5 @@ Only these six colors. Never introduce another, not even "close enough".
 - Voice: direct, grounded, confident, clear, thoughtful, unhyped. "We" for the brand, "you" for the reader.
 - Students: direct and coaching. Parents: warm, story led, backed by evidence.
 - Every piece ends with a CTA: Schedule a tour, Book a call, Request information, Apply now, Become a Champion.
-- No em dashes. Headings in sentence case.
+- No em dashes. Headings render in Title Case (CSS); type them in sentence case.
+- Use eyebrows sparingly (only Year, Step, price or credit labels). Blog plugs only on the home page.

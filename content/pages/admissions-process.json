@@ -7,7 +7,6 @@
       "_template": "hero",
       "headline": "How to apply",
       "body": "Our admissions process is simple, and it's designed to help you figure out whether immersive learning is a place where you'll thrive.",
-      "eyebrow": "Admissions",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg",
       "buttons": [
         {
@@ -57,6 +56,18 @@
         "Want a deeper connection with Christ",
         "Care more about impact than checking boxes",
         "Are willing to step into challenge and growth"
+      ],
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
+          "style": "secondary"
+        }
       ]
     },
     {
@@ -124,11 +135,6 @@
       ]
     },
     {
-      "_template": "postList",
-      "heading": "Still deciding? Start here",
-      "limit": 3
-    },
-    {
       "_template": "ctaBanner",
       "heading": "Your first step is a tour",
       "body": "Meet the staff, see the space and find out if this is your place.",
@@ -140,8 +146,8 @@
           "style": "primary"
         },
         {
-          "label": "Book a 15-minute call",
-          "href": "/call",
+          "label": "Apply now",
+          "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
       ]
