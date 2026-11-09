@@ -1,12 +1,12 @@
 {
   "title": "Career Paths and Graduate Outcomes | Vertical Immersive",
-  "description": "Don't pick a major. Test-drive careers in business, ministry, tech, the arts and more, then see where Vertical Immersive graduates work today.",
+  "description": "Don't pick a major. Test-drive careers in business, ministry, tech, the arts and more through real work, then see where Vertical Immersive graduates work.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Don't just pick a major. Uncover your calling.",
-      "body": "You don't have to know yet. Here you'll test-drive careers through real projects and paid apprenticeships, then build a personalized five-year plan. Most of our students start working in their chosen field during year two.",
+      "body": "Here you test-drive careers by doing the work: client projects from your first semester, Wednesday visits with business and ministry leaders and, in year two, the opportunity to secure a paid apprenticeship in your field. Then you build a personalized five-year plan. Most of our students start working in their chosen field during year two.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/be76f4b1-0b6f-4099-95d9-33ce59f54404/PXL_20251107_165728087.jpg",
       "buttons": [
         {
@@ -122,7 +122,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Real work, real success",
-      "body": "Lydia was a homeschooler from Cincinnati with no idea what she wanted to do. Three apprenticeships later, she'd found operations. Here's how she got there.",
+      "body": "Lydia came to Vertical Immersive from homeschooling in Cincinnati. Three apprenticeships later, she'd found her field in operations. Here's how she got there.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/877ec4ec-be25-4d96-aa93-f12a224ded80/at%2Bpeak%2Bof%2Bthe%2Bmountain%2C%2Banother%2Bmountain%2Brange%2Bvisible%2Bin%2Bsoft%2Bfocus%2Bbackground.jpeg",
       "buttons": [
         {
@@ -138,11 +138,11 @@
       "items": [
         {
           "question": "Do I have to know what I want to do?",
-          "answer": "No. Plenty of students arrive with no idea, and that's exactly what the first year is for. You'll explore careers through client projects, field trips and networking, then go after an apprenticeship for year two."
+          "answer": "Not on day one, and you won't have to guess from a course catalog. You'll test-drive careers by doing real work: client projects from your first semester, field trips where you ask business and ministry leaders direct questions, and coaching as you build a five-year plan. By year two you're going after an apprenticeship in a field you've already tried, so your choice rests on experience."
         },
         {
           "question": "Will I get a job after graduation?",
-          "answer": "We can't promise you a job, and we won't. What we can tell you is that most students start working in their chosen field during year two, and that often leads to a full-time job at graduation or a business of their own. Our graduates work in marketing, IT support, office administration, video production, museum exhibit design and operations leadership. See [where graduates work](/career-paths)."
+          "answer": "We can't promise you a job, and we won't. What we can tell you is that most students start working in their chosen field during year two, and that often leads to a full-time job at graduation or a business of their own. Graduates have gone on to roles like office manager, IT specialist, administrative coordinator, freelance videographer and director of digital sales."
         },
         {
           "question": "What if my career needs a degree?",

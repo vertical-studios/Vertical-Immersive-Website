@@ -1,12 +1,12 @@
 {
-  "title": "Student Life: Community and Missions | Vertical Immersive",
-  "description": "Life at Vertical Immersive: real client work, field trips, student committees, mission trips and a tight-knit Christian community near Carmel, IN.",
+  "title": "Student Life: Faith, Community and Work | Vertical Immersive",
+  "description": "Life at Vertical Immersive: real client work, Wednesday field trips, student committees, mission trips and a Christ-centered community that sharpens you.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Fellowship, adventure and real responsibility",
-      "body": "Each week, students grow together, learn from each other and build friendships rooted in Christ. You won't get lost in a lecture hall here.",
+      "headline": "A community that sharpens you",
+      "body": "Each week you'll work, serve and grow alongside peers who take their faith and their work seriously. Friendships here are rooted in Christ and tested by shared responsibility, so you push each other to grow. Nobody hides in the back row.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/4901fe66-438a-46db-bc2d-4bc5f23efcd6/03+%281%29.jpg",
       "buttons": [
         {
@@ -31,20 +31,20 @@
         },
         {
           "title": "Committees",
-          "body": "Every student joins one of two committees: **Marketing & Communications** or **Culture**. You learn new skills and work alongside your friends."
+          "body": "Every student joins one of two committees: **Marketing & Communications** or **Culture**. You'll plan, build and lead real work alongside your peers."
         },
         {
           "title": "Mission trips",
           "body": "Opportunities to serve on mission trips and see joy-filled sacrifice and discipleship firsthand."
         }
       ],
-      "body": "Plus retreats, Student Fun Days and professional networking events."
+      "body": "Plus retreats, Student Fun Days, networking events and the chance to lead worship."
     },
     {
       "_template": "imageText",
       "heading": "Wednesdays happen out in the community",
       "image": "/uploads/field-trip.jpg",
-      "imageAlt": "Vertical Immersive students on a community service field trip",
+      "imageAlt": "Vertical Immersive students in safety vests at Gleaners food bank, holding a sign that reads: Today we helped provide 23,333 meals",
       "imageSide": "right",
       "body": "Each visit shows you how a business, nonprofit or ministry actually runs. You come back with notes, contacts and a clearer picture of the work.",
       "buttons": [
@@ -64,9 +64,9 @@
       "_template": "imageText",
       "heading": "Leadership you practice, not just study",
       "image": "/uploads/students-laptop.jpg",
-      "imageAlt": "Two Vertical Immersive students working together at laptops",
+      "imageAlt": "A green wall of signed competency awards recognizing students for perseverance, customer focus, self-awareness and interpersonal savvy",
       "imageSide": "left",
-      "body": "Students get clear expectations, an honest look at their current skill level, and focused ways to improve. Then they apply it, in class, in their committees and in their apprenticeships. That's how confidence gets built.",
+      "body": "Students get clear expectations, an honest look at their current skill level and focused ways to improve. Then they apply it in class, in their committees and in their apprenticeships. When staff see a student living out a competency, they say so, in writing. That's how confidence and character get built.",
       "buttons": [
         {
           "label": "How the program works",
@@ -79,9 +79,9 @@
       "_template": "imageText",
       "heading": "Live with people on the same path",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/a6881a26-85fe-4ae6-b542-33855454ce98/1W3A7773.jpg",
-      "imageAlt": "A Vertical Immersive student house in the Nora neighborhood",
+      "imageAlt": "Kitchen and dining area inside a Vertical Immersive student house, with a chore chart on the wall",
       "imageSide": "right",
-      "body": "Separate men's and women's student houses sit in the Nora neighborhood on Indy's north side, less than 15 minutes from campus. Housemates share responsibility for the house and grow in fellowship together.",
+      "body": "Separate men's and women's student houses sit in the Nora neighborhood on Indy's north side, less than 15 minutes from campus. Housemates share responsibility for the house and bring what they learn in class home with them.",
       "buttons": [
         {
           "label": "Student housing",

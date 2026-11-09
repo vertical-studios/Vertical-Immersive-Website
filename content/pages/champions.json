@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Shape the people you'll want to hire",
-      "body": "You want young professionals with skill, work ethic, responsibility and a solid moral foundation. We spend two years forming exactly those people. Will you champion them with us?",
+      "body": "You want young professionals with skill, work ethic and a solid moral foundation. Our students are driven young adults with real faith, and we spend two years forming exactly that. Will you champion them with us?",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "buttons": [
         {
@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "Who Champions are",
       "tone": "light",
-      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time. And they'd rather help equip the next generation for the work God has planned for them than worry about it."
+      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time. And they'd rather help equip the next generation for the work God has planned for them than worry about whether it's ready."
     },
     {
       "_template": "cards",
@@ -35,33 +35,33 @@
         {
           "title": "Hire value-aligned talent",
           "body": "Bring on apprentices who already practice integrity, excellence and generosity. They're taught that work is worship, so they show up with professional skill and a heart for service.",
-          "linkLabel": "Hire a student",
+          "linkLabel": "See hiring options",
           "linkHref": "/employers"
         },
         {
           "title": "Mentor and multiply",
           "body": "Guest speak, host a workshop or supervise an apprentice day to day. You'll help students grow into ethical, skilled professionals who influence the marketplace for Christ.",
-          "linkLabel": "Talk to us",
+          "linkLabel": "Offer to mentor",
           "linkHref": "/contact-us"
         },
         {
           "title": "Invest where your community grows",
-          "body": "Provide internships, sponsor scholarships or give to the mission. Monthly giving starts at $50. Your gift keeps working as graduates start businesses, serve nonprofits and lead churches.",
+          "body": "Sponsor scholarships, fund student projects or give monthly, starting at $50. Your gift keeps working as graduates start businesses, serve nonprofits and lead churches.",
           "linkLabel": "Ways to give",
           "linkHref": "/donate"
         },
         {
           "title": "Join a network of leaders",
           "body": "You'll meet business owners, ministry leaders and entrepreneurs who care about real impact in our communities. Expect new collaborations, and a few good friendships.",
-          "linkLabel": "Build a talent pipeline",
-          "linkHref": "/pipeline"
+          "linkLabel": "Ask about Champion Days",
+          "linkHref": "/contact-us"
         }
       ]
     },
     {
       "_template": "imageText",
       "heading": "Come to a Champion Day",
-      "body": "Want to see it for yourself? We host a Champion Day every month. It's 2 hours of professional networking, an update on what's happening and how you can help, and time with students and staff. At our October 30 Champions Day, guests toured the space, heard from Brian Wheeler, our Chief Vision Officer, and talked with students over lunch.",
+      "body": "Want to see it for yourself? We host a Champion Day every month: 2 hours of professional networking, an update on what's happening and how you can help, and time with students and staff.\n\nAt one October Champion Day, guests toured the space, heard from Brian Wheeler, our Chief Vision Officer, and talked with students over lunch.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
       "imageAlt": "A woman speaking into a microphone during a panel discussion at Vertical Immersive",
       "imageSide": "right",
@@ -82,7 +82,7 @@
       "_template": "richText",
       "heading": "The Vertical Immersive difference",
       "tone": "dark",
-      "body": "From day one, our students work on real projects for real clients. They learn marketing, business operations, servant leadership and faith integration. By the time they're ready for an apprenticeship, they've run client meetings, worked through team dynamics and grown under mentorship. That's why they're ready for Kingdom-focused employers like you.",
+      "body": "From their first semester, our students work on projects for real clients. Every fall, first- and second-year students team up on a 10-week nonprofit capstone and deliver videos, logos, websites and social media content.\n\nBy the time they start an apprenticeship, they've run client meetings, worked through team dynamics and grown under mentorship. They arrive ready to contribute.",
       "buttons": [
         {
           "label": "See student work",

@@ -1,12 +1,12 @@
 {
   "title": "For Parents: Cost, Faith and Outcomes | Vertical Immersive",
-  "description": "Is a college alternative right for your student? Honest answers for parents on cost, faith, safety, outcomes and life after Vertical Immersive.",
+  "description": "Straight answers for parents on our two-year, Christ-centered immersive program: what it costs, how central faith is and where graduates go next.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "For parents: the straight answers",
-      "body": "If your student is unsure about college, burned out, or simply ready for something different, this could be the step you've been praying for. Here's what parents ask us most.",
+      "headline": "Your student is ready to be stretched",
+      "body": "You've raised a capable young adult with a faith of their own, and you sense the four-year default isn't where they'll do their best work. Here they'll serve real clients from the first semester, answer to mentors who expect a lot and grow in a faith that shapes how they lead. Below are straight answers to what parents ask us most.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
@@ -23,34 +23,40 @@
     },
     {
       "_template": "cards",
-      "heading": "What you probably want to know",
+      "heading": "The four questions parents ask first",
       "tone": "sand",
       "items": [
         {
           "title": "Is it legit?",
-          "body": "A two-year program built on a mission that dates to 2013, taught by working professionals with an 11:1 student-to-facilitator ratio. It's not a degree, and we say so up front. Graduates earn our Foundations Certificate and, better yet, a resume of paid, real-world work.",
+          "body": "Yes, and we'll show you. It's a two-year program built on a mission that dates to 2013, taught by working professionals, with an 11:1 student-to-facilitator ratio. It isn't a degree, and we say so up front. Graduates earn our Foundations Certificate and, more useful still, a resume of real client work.",
           "linkLabel": "How the program works",
           "linkHref": "/vertical-immersive-program"
         },
         {
           "title": "What does it cost?",
-          "body": "$12,000 a year in tuition, $24,000 for the two years before earnings and aid, and an average net cost of about $4,500 a year. 99% of students graduate debt free.",
+          "body": "$12,000 a year in tuition, or $24,000 for both years, before earnings and aid. Because students earn while they learn, the average net cost is about $4,500 a year, and 99% graduate debt free.",
           "linkLabel": "Full cost breakdown",
           "linkHref": "/tuition"
         },
         {
           "title": "Will they get a job?",
-          "body": "Most students start working in their chosen field during year two, often leading to a full-time job at graduation. Graduates work in marketing, IT, operations, video production and more.",
+          "body": "Most students start working in their chosen field during year two, and that often turns into a full-time job at graduation. Graduates work as office managers, IT specialists, videographers and a director of digital sales. Some have started businesses.",
           "linkLabel": "Graduate outcomes",
           "linkHref": "/career-paths"
         },
         {
           "title": "How central is faith?",
-          "body": "Completely. Discipleship training, faith-based classes, mentors who model faith at work, and a community of peers who share it.",
+          "body": "Completely. Discipleship is built into every week, mentors model faith at work, and students learn to treat their work as worship. We want a young adult whose faith shapes how they lead, not one who keeps it in a separate box.",
           "linkLabel": "Faith and values",
           "linkHref": "/values"
         }
       ]
+    },
+    {
+      "_template": "richText",
+      "heading": "What parents see change",
+      "tone": "light",
+      "body": "Jennifer Howard noticed it first in her son's confidence and in how he communicated. Then he started finding interests he never knew he had. What resonated most with her family was the faith underneath it all: a Kingdom mindset, and the conviction that work is worship. [Read Jennifer's story](/blog/parent-testimonial).\n\nMontana Paul landed a year-two apprenticeship at Domi Agency Real Estate in Carmel by networking, with no one handing it over, and stayed on full time after graduation. We don't promise placements. We coach students to earn them, because that skill lasts a whole career."
     },
     {
       "_template": "testimonials",
@@ -74,11 +80,11 @@
       "_template": "imageText",
       "heading": "Why homeschool families love it",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
-      "imageAlt": "Families visiting Vertical Immersive during a Visit Day",
+      "imageAlt": "Small groups in conversation during a workshop in a green-walled room at Vertical Immersive",
       "imageSide": "left",
-      "body": "Homeschool families tend to feel at home here, and it's easy to see why. Small classes, discipleship at the center, a flexible schedule, and a personalized five-year plan instead of a crowded lecture hall. Shelby Cadwell, our Ambassador of Homeschool, is here for homeschool families' questions.",
+      "body": "You already chose a path on purpose once. Homeschool families recognize what they find here: small classes, discipleship at the center, a flexible schedule and a personalized five-year plan, with no crowded lecture hall. Shelby Cadwell, our Ambassador of Homeschool, is glad to answer your questions.",
       "bullets": [
-        "Real-world application from the first semester",
+        "Real client work from the first semester",
         "Character built through real ownership",
         "Time to worship, work, volunteer and rest",
         "Lower cost and no long-term debt"
@@ -96,6 +102,10 @@
       "heading": "Questions parents ask",
       "items": [
         {
+          "question": "Our student has strong options. Why would they choose this?",
+          "answer": "Because some capable students do their best work when the stakes are real. Here they serve real clients from the first semester, answer to mentors who expect a lot, and have the opportunity to earn a paid apprenticeship in year two. They finish in two years, and 99% graduate debt free. If their calling later requires a degree, they pursue it with a plan and real experience behind them. Direction before debt."
+        },
+        {
           "question": "Is Vertical Immersive a degree?",
           "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
         },
@@ -109,11 +119,11 @@
         },
         {
           "question": "Can my student earn money while enrolled?",
-          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work can bring in $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
         },
         {
           "question": "How Christian is it?",
-          "answer": "Very. Faith is the foundation, not an add-on. Students take discipleship training and classes like Know What You Believe, grow in community with peers, and can join mission trips. We teach work as worship, whatever career your student chooses."
+          "answer": "Very. Faith is the foundation, not an add-on. First-year students join Rooted, a small group built around seven rhythms of discipleship, study Bible Study Methods and Basic Theology, and can serve on mission trips. We teach work as worship, whatever career your student chooses."
         },
         {
           "question": "Where will my student live?",

@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "How to apply",
-      "body": "Our admissions process is simple, and it's designed to help you figure out whether immersive learning is a place where you'll thrive.",
+      "body": "Three steps. Together they show you, and us, whether you're ready for a program that hands you real clients in your first semester and expects a lot.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg",
       "buttons": [
         {
@@ -49,7 +49,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students working together",
       "imageSide": "right",
-      "body": "Immersive learning asks you to do hard things and step outside your comfort zone. The rewards: confidence, a clearer sense of purpose, your calling, and deep friendships with peers. This is built for young adults who:",
+      "body": "This program asks a lot. You'll do hard things, carry real responsibility and step well outside your comfort zone. The rewards: confidence, a clear sense of purpose and calling, and deep friendships with peers. It's built for young adults who:",
       "bullets": [
         "Want responsibility, not lectures",
         "Are ready to take ownership of their future",
@@ -111,7 +111,7 @@
         },
         {
           "question": "Who is Vertical Immersive for?",
-          "answer": "Young adults finishing high school (or recently finished) who want responsibility, not lectures, and are ready to grow in their faith and step outside their comfort zone. Homeschool, public school and private school grads are all welcome."
+          "answer": "Young adults finishing high school, or recently graduated, who want responsibility, not lectures. They're ready to do real work for real clients, pursue a paid apprenticeship, learn from mentors who expect a lot and grow in their faith. Homeschool, public school and private school grads are all welcome."
         },
         {
           "question": "Can I interview virtually?",

@@ -1,12 +1,12 @@
 {
-  "title": "Visit Day | Vertical Immersive",
-  "description": "Spend a day at Vertical Immersive near Carmel, IN: meet current students and staff, see the program up close and RSVP for the next Visit Day.",
+  "title": "Visit Day: Spend a Day With Us | Vertical Immersive",
+  "description": "Spend a day at Vertical Immersive in Carmel, IN: meet current students and staff, see the program up close and RSVP for the next Visit Day.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "RSVP for Visit Day",
-      "body": "See what a day at Vertical Immersive is really like. We're a two-year, Christ-centered college alternative where students prepare for immeasurably more.",
+      "body": "See what a day at Vertical Immersive is really like. We're a two-year, Christ-centered immersive program where students do real work, learn from mentors who expect a lot and prepare for immeasurably more.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "buttons": [
         {
@@ -18,12 +18,12 @@
     },
     {
       "_template": "imageText",
-      "heading": "At Visit Day, you'll...",
+      "heading": "What you'll do at Visit Day",
       "bullets": [
         "Meet our staff and facilitators, and see how our five Vertical Values show up in every class.",
         "Ask current students anything: coursework, fellowship, mission trips, apprenticeships.",
-        "Tour the space where you'd spend your first year, and have lunch on us.",
-        "Hear from leaders in business, ministry and entrepreneurship."
+        "Tour the space where you'd spend your first year. Lunch is on us.",
+        "Hear from leaders in business, ministry and entrepreneurship about how they work and lead with intention."
       ],
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
       "imageAlt": "Visitors in conversation during a Vertical Immersive workshop",
@@ -64,6 +64,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Don't want to wait to learn more?",
+      "body": "A 15-minute call answers most questions. Tours run most Thursdays between 10 a.m. and 2 p.m.",
       "buttons": [
         {
           "label": "Book a 15-minute call",
@@ -71,7 +72,7 @@
           "style": "primary"
         },
         {
-          "label": "Book a tour",
+          "label": "Schedule a tour",
           "href": "/tour",
           "style": "secondary"
         }

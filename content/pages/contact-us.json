@@ -1,12 +1,12 @@
 {
-  "title": "Contact Vertical Immersive | Request Information",
-  "description": "Contact Vertical Immersive for immersive learning programs and tours in Carmel, Indiana. Request info or schedule a visit today.",
+  "title": "Request Information | Vertical Immersive",
+  "description": "Request information about Vertical Immersive, the two-year immersive program in Carmel, Indiana. Ask a question, set up a virtual interview or book a tour.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Request information",
-      "body": "Use this form to request information, ask about a virtual admissions interview, or request a tour time outside our regular schedule.",
+      "body": "Ask a question, set up a virtual admissions interview or request a tour time outside our regular schedule. Send the form and our team will follow up.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -28,11 +28,11 @@
     },
     {
       "_template": "embed",
-      "heading": "Get a tour of Vertical Immersive",
+      "heading": "Or book a tour now",
       "kind": "booking",
       "widgetId": "bRSECyBy5dQQeP0EULtF",
       "height": 900,
-      "body": "Tours are 45 minutes and generally available Thursdays between 10am and 2pm. You'll meet with Brian Wheeler (Chief Vision Officer), Kaitlyn Smith (Chief Operations Officer) or Shelby Cadwell (Ambassador of Homeschool)."
+      "body": "Tours run 45 minutes, generally Thursdays between 10am and 2pm, at our campus in Carmel. You'll meet one or more of our staff, such as Brian Wheeler (Chief Vision Officer), Kaitlyn Smith (Chief Operations Officer) or Shelby Cadwell (Ambassador of Homeschool)."
     }
   ]
 }

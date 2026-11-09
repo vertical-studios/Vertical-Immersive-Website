@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Upcoming events",
-      "body": "The best way to know if we're a fit is to come see us. You'll meet our students and staff, get your questions answered and see how the two-year program actually works.",
+      "body": "The best way to know if we're a fit is to come see us. You'll meet our students and staff, see the work they're doing and get a clear picture of how the two-year program runs.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/28810da5-bf33-478f-ab3f-f10897e67648/FB_IMG_1762531327043.jpg",
       "buttons": [
         {
@@ -73,6 +73,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Come see if we're right for you",
+      "body": "Tours take about 45 minutes, and every question is fair game.",
       "buttons": [
         {
           "label": "Schedule a tour",

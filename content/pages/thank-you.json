@@ -1,21 +1,21 @@
 {
   "title": "Thank You | Vertical Immersive",
-  "description": "Thanks for reaching out to Vertical Immersive.",
+  "description": "Thanks for contacting Vertical Immersive. Our team will be in touch soon. Your next step: a 45-minute campus tour in Carmel, usually on a Thursday.",
   "noindex": true,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Thank you!",
-      "body": "We got your info and someone from our team will be in touch soon. In the meantime, see what our students are building.",
+      "headline": "Thank you. We'll be in touch soon.",
+      "body": "Your message is in, and someone from our team will follow up. Want to move faster? Book a 45-minute tour of our Carmel campus, usually Thursdays between 10am and 2pm.",
       "buttons": [
         {
-          "label": "See student work",
-          "href": "/career-paths",
+          "label": "Schedule a tour",
+          "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Back to home",
-          "href": "/",
+          "label": "See where graduates work",
+          "href": "/career-paths",
           "style": "secondary"
         }
       ]

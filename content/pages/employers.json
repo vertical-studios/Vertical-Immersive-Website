@@ -1,18 +1,23 @@
 {
   "title": "Hire a Student Apprentice | Vertical Immersive",
-  "description": "Bring on a trained, faith-driven apprentice from $300 a month. Direct Connect or Talent Pipeline: pick the path that fits your business.",
+  "description": "Hire a driven apprentice with real faith who has already worked with real clients. Choose Direct Connect or a Talent Pipeline, from $300 a month.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Build your bench. Build the Kingdom.",
-      "body": "Equip your business with motivated young adults who are ready to work, and give them a life-changing look at faith and work integrated firsthand.",
+      "body": "Our students are driven young adults with real faith. They've worked with real clients since their first semester, they're coached to lead, and they find their own apprenticeships. When one reaches out to you, that's initiative you didn't have to teach.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/292aa44f-7764-4411-bb06-ce642f1fde59/1W3A0457.jpg",
       "buttons": [
         {
-          "label": "Contact us",
+          "label": "Request information",
           "href": "/contact-us",
           "style": "primary"
+        },
+        {
+          "label": "Compare sponsor levels",
+          "href": "/pipeline",
+          "style": "secondary"
         }
       ]
     },
@@ -23,15 +28,15 @@
       "items": [
         {
           "title": "Direct Connect",
-          "body": "Simple, one-off hiring. A student found your business, or you have one opportunity right now.\n\n* **$300 a month** for the apprenticeship\n* Funds the training, coaching and support behind your apprentice\n* Best for one hire, or the occasional hire",
-          "linkLabel": "Get started",
+          "body": "For one hire. A student has reached out and you see the fit, or you have a single opening right now.\n\n* **$300 a month** for the length of the apprenticeship\n* Funds the training, coaching and support behind your apprentice\n* Best for one hire today, or the occasional hire over time\n\nYou get a values-aligned contributor without building an internal pipeline.",
+          "linkLabel": "Request information",
           "linkHref": "/contact-us"
         },
         {
           "title": "Talent Pipeline",
-          "body": "A repeatable recruiting engine for leaders who need entry-level hires regularly.\n\n* Role profiles using Working Genius and CliftonStrengths\n* An always-on pool of prepared students\n* A clear path from apprentice to post-graduation hire\n* Levels at **$300, $600, $1,200 or $2,500 a month**",
-          "linkLabel": "Ask about sponsorship",
-          "linkHref": "/contact-us"
+          "body": "For leaders who know entry-level hiring will keep coming up and want a steady, culture-fit pipeline.\n\n* A role profile built with Working Genius or CliftonStrengths and your requirements\n* An always-on pool of prepared students aligned to your culture\n* A clear path from apprenticeship to post-graduation hire\n* Business Sponsor levels at **$300, $600, $1,200 or $2,500 a month**",
+          "linkLabel": "Compare sponsor levels",
+          "linkHref": "/pipeline"
         }
       ]
     },
@@ -39,35 +44,62 @@
       "_template": "imageText",
       "heading": "What we form, so you don't have to",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/be76f4b1-0b6f-4099-95d9-33ce59f54404/PXL_20251107_165728087.jpg",
-      "imageAlt": "A Vertical Immersive apprentice at work",
+      "imageAlt": "A Vertical Immersive wall with a mountain graphic and student awards displayed under the Vertical Values",
       "imageSide": "right",
-      "body": "You teach the role-specific skills. We handle the formation that's hardest to teach.",
+      "body": "You teach the role-specific skills. We handle the formation that's hardest to teach, so the apprentice who walks through your door is ready to contribute and grow.",
       "bullets": [
-        "Workforce readiness: communication, accountability, follow-through",
-        "Business application: real projects, deadlines and delivery",
-        "Leadership: self-awareness, collaboration, perseverance",
-        "Faith and life skills: integrity at work, because work as worship"
+        "Workforce readiness: communication, time management, accountability and follow-through",
+        "Business application: client projects with real meetings, deadlines, pivots and delivery",
+        "Leadership: self-awareness, conflict management, collaboration and perseverance",
+        "Tools: Microsoft 365, ClickUp project management and basic AI",
+        "Faith and life skills: discipleship, calling and integrity at work. Work as worship."
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "From apprentice to professional",
+      "items": [
+        {
+          "quote": "My apprenticeship was at Domi Agency Real Estate in Carmel, Indiana. I started in July 2024 and continued full-time there after graduation.",
+          "name": "Montana Paul"
+        },
+        {
+          "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life.",
+          "name": "Michael"
+        }
       ]
     },
     {
       "_template": "faq",
-      "heading": "Employer questions",
+      "heading": "Questions employers ask",
       "items": [
         {
           "question": "How long is an apprenticeship?",
-          "answer": "Typically up to a year, with coaching and support from our team throughout, and a potential transition to full time after graduation."
+          "answer": "Typically up to a year. Each one starts with defined goals, reviewed at the midpoint and at the end, and the student closes the year with a capstone presentation on what they learned. Our team coaches them throughout, and there's potential for a full-time role after graduation."
+        },
+        {
+          "question": "How many hours can an apprentice work?",
+          "answer": "Year-two apprenticeships are paid roles of about 32 hours a week. Students come in for classes on Fridays."
+        },
+        {
+          "question": "How do students find apprenticeships?",
+          "answer": "They find their own, through informational interviews, research and networking, with coaching and tools from our team. That's intentional. The student who contacts you has already practiced the initiative you'd want on your team."
         },
         {
           "question": "What fields do apprentices work in?",
-          "answer": "Business-aligned roles (marketing, operations, entrepreneurship support) and ministry settings. We tailor the profile to your needs."
+          "answer": "Business-aligned roles such as marketing, operations and entrepreneurship support, plus ministry settings. We tailor the role profile to your needs."
         },
         {
           "question": "Do I train technical skills?",
           "answer": "Yes. You teach the role-specific tasks. We handle professional formation, leadership and a faith-integrated mindset so your training sticks."
         },
         {
+          "question": "What about culture fit?",
+          "answer": "It's central. Our environment shapes character, coachability and integrity, and that lines up with leaders who see business as mission."
+        },
+        {
           "question": "Is there a placement fee if we hire after graduation?",
-          "answer": "Yes, similar to staffing norms. It's waived for Business Sponsors for the number of hires included at your Pipeline level."
+          "answer": "Yes, similar to staffing norms. Business Sponsors get it waived for the number of hires included at their level: two a year at Rainier and four a year at Denali. See the [sponsor levels](/pipeline)."
         }
       ]
     },
@@ -78,14 +110,19 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Ready to talk?",
-      "body": "Tell us what you need and we'll recommend the right fit.",
+      "heading": "Find the right apprentice for your team",
+      "body": "Need one apprentice? Start with Direct Connect. Building your bench? Pick a Talent Pipeline level. Still discerning? Request information and we'll help you decide.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Contact us",
+          "label": "Request information",
           "href": "/contact-us",
           "style": "primary"
+        },
+        {
+          "label": "Become a Champion",
+          "href": "/champions",
+          "style": "secondary"
         }
       ]
     }

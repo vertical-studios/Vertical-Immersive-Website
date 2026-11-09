@@ -1,6 +1,6 @@
 {
   "title": "Lydia's Story: From Homeschool to Career | Vertical Immersive",
-  "description": "Lydia came from homeschooling in Cincinnati with no idea what she wanted to do. Three apprenticeships later, she found operations. Here's how.",
+  "description": "Lydia Emerson came to Vertical Immersive from homeschooling in Cincinnati. Three apprenticeships later, she found her field in operations. Here's how.",
   "noindex": false,
   "blocks": [
     {
@@ -11,11 +11,11 @@
     },
     {
       "_template": "imageText",
-      "heading": "\"I didn't know what I wanted to do whatsoever\"",
+      "heading": "Why she didn't pick a major first",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e226d6d-5212-443b-aeb6-f53b118af104/Lydia-Emmerson.jpg",
       "imageAlt": "Lydia Emerson, Vertical Immersive graduate",
       "imageSide": "right",
-      "body": "That was Lydia during her senior year. As a homeschooled student from Cincinnati, she felt the pressure to figure out her future, and fast. Traditional college would have asked her to commit to a major, and serious debt, before she knew what she loved. So she chose Vertical Immersive to \"explore different career paths\" and \"actually figure out what I want to do.\""
+      "body": "\"I didn't know what I wanted to do whatsoever with my career.\" That was Lydia, in her own words, during her senior year of homeschooling in Cincinnati. Her peers were picking colleges, but traditional college would have asked her to commit to a major, and serious debt, before she'd tested what she loved. So she chose Vertical Immersive to \"explore different career paths\" and \"actually figure out what I want to do.\""
     },
     {
       "_template": "richText",
@@ -30,8 +30,8 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Could this be your story?",
-      "body": "Start with a tour. Bring your questions, and your parents.",
+      "heading": "Start your own climb",
+      "body": "Book a 45-minute tour. Bring your questions, and your parents.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {

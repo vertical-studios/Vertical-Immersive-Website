@@ -1,12 +1,12 @@
 {
   "title": "Our Team: Staff and Facilitators | Vertical Immersive",
-  "description": "Meet the leaders, mentors and working professionals who teach, coach and disciple Vertical Immersive students every week.",
+  "description": "Meet the leaders, mentors and working professionals who teach, coach and disciple Vertical Immersive students, and who expect a lot from them.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "The people who'll invest in you",
-      "body": "From your first contact to graduation and beyond, you'll be supported and challenged by a team with one mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
+      "body": "From your first contact to graduation and beyond, you'll be coached, challenged and supported by a team with one mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
@@ -87,7 +87,7 @@
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/bc188617-b1ed-4720-b5fe-878451dc40c8/todd.png"
         }
       ],
-      "body": "Classes are taught by working professionals in their fields. Small classes make for real, energetic conversation."
+      "body": "Classes are taught by working professionals who bring the standards of their own fields into the room. Small classes keep the conversation honest and energetic, and you won't be able to coast."
     },
     {
       "_template": "verse",
@@ -97,7 +97,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Meet us in person",
-      "body": "Tours are led by our staff and take about 45 minutes.",
+      "body": "Our staff lead every tour. It takes about 45 minutes, and you'll leave with real answers.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {

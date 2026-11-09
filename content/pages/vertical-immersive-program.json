@@ -1,12 +1,12 @@
 {
-  "title": "The Program: Two Years of Real Work | Vertical Immersive",
-  "description": "How Vertical Immersive works: real client projects in year one and the opportunity to secure a 32-hour paid apprenticeship in year two. Classes, schedule and outcomes.",
+  "title": "The Two-Year Immersive Program | Vertical Immersive",
+  "description": "A two-year, Christ-centered immersive program in Carmel: client work from semester one and a paid apprenticeship to pursue in year two. See how it works.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Two years that work like a head start",
-      "body": "Go beyond a degree. You'll spend year one in immersive classes doing real client work, then you'll have the opportunity to secure a paid apprenticeship in year two. You graduate debt free, in half the time of a traditional degree, with the experience employers want.",
+      "headline": "Two immersive years. Real work from semester one.",
+      "body": "Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. You'll take on client projects in your first semester, learn from mentors who expect a lot, and go after a paid apprenticeship in year two with coaching from our team. Go beyond a degree: 99% of students graduate debt free, in half the time of a traditional degree.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
@@ -28,12 +28,12 @@
       "items": [
         {
           "title": "Climbers",
-          "body": "You're in immersive classes **Tuesday through Friday**, fall and spring semesters.\n\n* Real projects for real clients\n* Career exploration and networking\n* Prep for year-two apprenticeships, and apply\n* Room to work part time, up to 25 hours a week, so you're earning too",
+          "body": "Immersive classes **Tuesday through Friday**, fall and spring semesters, averaging about 25 hours a week.\n\n* Real projects for real clients from your first semester\n* Discipleship, life skills and Financial Peace University\n* Field trips to businesses, churches and nonprofits\n* Coaching to land your year-two apprenticeship\n* Room for a part-time job on nights and weekends",
           "eyebrow": "Year 1"
         },
         {
           "title": "Scalers",
-          "body": "You'll have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you're exploring\n* Estimated take-home pay of $12,000 to $19,000 if you secure one\n* Coaching continues",
+          "body": "You'll have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you've chosen\n* Estimated take-home pay of $12,000 to $19,000 if you secure one\n* Goals set with your supervisor, reviewed at the midpoint and year end\n* Coaching from our team all year",
           "eyebrow": "Year 2"
         }
       ]
@@ -41,7 +41,7 @@
     {
       "_template": "weekSchedule",
       "heading": "A week at Vertical Immersive",
-      "body": "Year one mixes life skills, time in the community and classes. Year two shifts to real work, with classes on Fridays. Hover or tap any day to see what happens.",
+      "body": "Year one mixes life skills, time in the community and classes. Year two centers on your apprenticeship, with classes on Fridays. Hover or tap any day to see what happens.",
       "rows": [
         {
           "label": "Year 1 · Climbers",
@@ -89,7 +89,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students collaborating on a client project",
       "imageSide": "right",
-      "body": "You won't sit and watch. You'll run meetings, manage the work, collaborate on teams that cross disciplines and learn to pivot when something unexpected comes up. The projects are student led. Our facilitators tie it all back to leadership, storytelling, business development, marketing and visual communication.",
+      "body": "You won't sit and watch. You'll run meetings, manage the work, collaborate on teams that cross disciplines and learn to pivot when something unexpected comes up. The projects are student led, and the clients are real, so the standard is too. Our facilitators tie it all back to leadership, storytelling, business development, marketing and visual communication.",
       "buttons": [
         {
           "label": "Student life",
@@ -173,11 +173,11 @@
         },
         {
           "question": "What does a typical week look like?",
-          "answer": "In year one, your classes run Tuesday through Friday during the fall and spring semesters. That leaves you room to work (up to 25 hours a week), volunteer, worship and rest. In year two, you'll have the opportunity to secure a 32-hour-a-week paid apprenticeship, and you'll come in for classes on Fridays."
+          "answer": "In year one, the program runs Tuesday through Friday during the fall and spring semesters and averages about 25 hours a week. Most first-years also hold a part-time job on nights and weekends, and schedules leave time to volunteer, worship and rest. In year two, the program averages about 10 hours a week, with classes on Fridays, which leaves room for a 32-hour-a-week paid apprenticeship if you secure one."
         },
         {
           "question": "Do I have to pick a major?",
-          "answer": "No. You don't need a major here. You'll test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, then build a personalized five-year plan. Most students start working in their chosen field during year two. See [career paths](/career-paths)."
+          "answer": "No. You'll test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship through real work, then build a personalized five-year plan. Most students start working in their chosen field during year two. See [career paths](/career-paths)."
         },
         {
           "question": "Is it a degree?",

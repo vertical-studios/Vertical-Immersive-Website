@@ -1,12 +1,12 @@
 {
-  "title": "A College Path for Homeschool Families | Vertical Immersive",
-  "description": "Homeschool families love our small classes, discipleship, real client work and personalized five-year plans. See what comes after high school, debt free.",
+  "title": "Homeschool Families: A Two-Year Next Step | Vertical Immersive",
+  "description": "You chose a different path once. Homeschool families value our small classes, discipleship, real client work and personalized five-year plans.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Homeschool families love Vertical Immersive",
-      "body": "You already know traditional education isn't right for everyone. That goes for higher education too. Skip the giant lecture halls and the debt, and keep the community, fellowship and the best parts of college life.",
+      "headline": "A next step for families who choose on purpose",
+      "body": "You didn't homeschool because it was the default. You chose discipleship, excellence and an education that fit your student. Vertical Immersive carries that forward for two years after high school: real client work from the first semester, mentors who expect a lot and a faith that shapes how your student works and leads. No giant lecture halls, and no long-term debt.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
       "buttons": [
         {
@@ -23,7 +23,7 @@
     },
     {
       "_template": "cards",
-      "heading": "What homeschool families love",
+      "heading": "What homeschool families value here",
       "tone": "light",
       "items": [
         {
@@ -36,7 +36,7 @@
         },
         {
           "title": "Discipleship",
-          "body": "Students find clarity by reorienting their lives around God's will, and learn to carry the light of Christ into any career."
+          "body": "Students reorient their lives around God's will and learn to carry the light of Christ into whatever career they build."
         },
         {
           "title": "Flexibility",
@@ -52,7 +52,7 @@
         },
         {
           "title": "Lower cost, no long-term debt",
-          "body": "99% of our students graduate debt free. Paid apprenticeships keep debt low and return on investment high.",
+          "body": "99% of our students graduate debt free. Part-time work in year one and the opportunity to earn a paid apprenticeship in year two keep costs low.",
           "linkLabel": "See tuition",
           "linkHref": "/tuition"
         }
@@ -61,9 +61,9 @@
     {
       "_template": "imageText",
       "heading": "Know what comes next",
-      "body": "Instead of graduating with a piece of paper, a pile of debt and a lot of question marks, what if you knew your next step? Or already had the job lined up?\n\nEvery student builds a **personalized 5-year plan**. Most start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Some go on to further school when their path requires it (nursing, engineering) and arrive with maturity and intention.",
+      "body": "Plenty of graduates leave school with a diploma, a pile of debt and no clear next step. Your student can leave with a plan, a resume of real work and a professional network.\n\nEvery student builds a **personalized 5-year plan**. Most start working in their chosen field during year two, which often leads to a full-time job at graduation or a business of their own. Some go on to further school when their path requires it (nursing, engineering) and arrive with maturity and intention.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
-      "imageAlt": "Vertical Immersive students presenting a client project to an audience",
+      "imageAlt": "A student speaks into a microphone beside a slide titled Donor Personas during a client presentation",
       "imageSide": "right",
       "buttons": [
         {
@@ -95,7 +95,7 @@
     },
     {
       "_template": "cards",
-      "heading": "Options for younger students too",
+      "heading": "More for homeschool families",
       "tone": "sand",
       "items": [
         {
@@ -112,7 +112,7 @@
         },
         {
           "title": "Lydia's story",
-          "body": "A former homeschooler shares how she built a career doing what she loves.",
+          "body": "A former homeschooler, now a Fractional COO, on what two years of real work built.",
           "linkLabel": "Read Lydia's story",
           "linkHref": "/lydias-story"
         }
@@ -152,8 +152,8 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Come and see if Vertical Immersive is right for your student",
-      "body": "See student work, meet staff and ask every question you have.",
+      "heading": "Bring your student and see it for yourself",
+      "body": "See student work, meet our staff and ask every question you have. Tours take about 45 minutes.",
       "buttons": [
         {
           "label": "Schedule a tour",

@@ -1,12 +1,12 @@
 {
   "title": "Basecamp High School Classes | Vertical Immersive",
-  "description": "Basecamp offers in-person high school classes near Carmel, IN: English, social studies, business math and more. $350 per class per semester, with credit.",
+  "description": "Basecamp offers in-person high school classes in Carmel, IN: English, social studies, business math and more. $350 per class per semester, with credit.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "Basecamp high school classes",
-      "body": "These are in-person classes that sit alongside the high school work you're already doing. Take one class or all four, and you'll earn high school credit for each.",
+      "body": "In-person classes for high school students who want to think clearly, speak with confidence and start leading early. They sit alongside the high school work you're already doing. Take one class or all four, and you'll earn high school credit for each.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
       "buttons": [
         {
@@ -87,7 +87,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Thinking about life after high school?",
-      "body": "Our two-year program picks up where Basecamp leaves off. You'd get real work, real mentors and a clear next step, without the debt.",
+      "body": "When high school wraps up, our two-year immersive program is the next climb: real client work, mentors who expect a lot and the opportunity to earn a paid apprenticeship in year two.",
       "buttons": [
         {
           "label": "Schedule a tour",

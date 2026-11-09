@@ -6,14 +6,15 @@
     {
       "_template": "hero",
       "headline": "Got questions? Let's talk.",
-      "body": "Schedule a 15-minute call with our recruitment team to ask questions and talk about what your time at Vertical Immersive could be like."
+      "body": "Book a 15-minute call with our team. Ask about tuition ($12,000 a year), the weekly schedule, apprenticeships, faith, housing or fit, and get straight answers before you visit."
     },
     {
       "_template": "embed",
       "heading": "Book your call",
       "kind": "booking",
       "widgetId": "oMh0oPLztEdg5tYpfSK8",
-      "height": 800
+      "height": 800,
+      "body": "Pick a time below. Parents are welcome on the call too."
     },
     {
       "_template": "testimonials",
@@ -47,6 +48,24 @@
         {
           "value": "99%",
           "label": "Students graduating debt free"
+        }
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Rather see it in person?",
+      "body": "Tours run 45 minutes, usually Thursdays between 10am and 2pm, at our campus in Carmel.",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
+      "buttons": [
+        {
+          "label": "Schedule a tour",
+          "href": "/tour",
+          "style": "primary"
+        },
+        {
+          "label": "Request information",
+          "href": "/contact-us",
+          "style": "secondary"
         }
       ]
     }
