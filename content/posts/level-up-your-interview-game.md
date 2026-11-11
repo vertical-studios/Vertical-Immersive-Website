@@ -15,7 +15,9 @@ faqs:
     answer: "Yes. Within 24 hours, send a short thank-you email that mentions something specific you discussed and why you are excited about the role. Many beginners skip this step, so it helps you stand out."
 ---
 
-The thought of sitting across from a professional, answering questions about what you bring to the table while trying not to ramble when you have little or no experience? That's enough to make anyone want to hide behind their phone forever. But those awkward first interviews are actually your gateway to connections that can change your direction. And you already have more skills for this than you realize.
+The thought of sitting across from a professional, answering questions about what you bring to the table while trying not to ramble when you have little or no experience? That's enough to make anyone want to hide behind their phone forever.
+
+But those awkward first interviews are actually your gateway to connections that can change your direction. And you already have more skills for this than you realize.
 
 ## The pre-game prep (that actually matters)
 

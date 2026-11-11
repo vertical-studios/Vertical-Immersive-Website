@@ -24,6 +24,8 @@ He encourages everyone to listen for that still, small voice and act on it, beca
 
 ## Why we share stories like this
 
-The story shows the impact of small acts of kindness, and how faith can lead to meaningful encounters and reminders of God's love and care. At Vertical Immersive, we want students to practice that kind of faith in ordinary places: at work, at a client meeting, at a gas station. It is a big part of how we think about [student life](/student-life) and faith formation across both years of the [program](/vertical-immersive-program).
+The story shows the impact of small acts of kindness, and how faith can lead to meaningful encounters and reminders of God's love and care.
+
+At Vertical Immersive, we want students to practice that kind of faith in ordinary places: at work, at a client meeting, at a gas station. It's a big part of how we think about [student life](/student-life) and faith formation across both years of the [program](/vertical-immersive-program).
 
 Want to see how faith shapes daily life here? [Schedule a tour](/tour).

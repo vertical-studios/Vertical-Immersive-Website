@@ -28,7 +28,9 @@ The idea that work is worship runs through everything at Vertical Immersive. Stu
 
 ## A practical path without the debt
 
-Jennifer also spoke to a concern many families share: frustration with traditional post-secondary education and the weight of student debt. In her view, Vertical Immersive offers a practical, engaging path that equips students with real-life skills in a more financially sustainable way. She recommends that other parents consider it, especially if they want a hands-on, relevant learning experience for their child. Our [tuition page](/tuition) lays out the costs, and the [parents page](/parents) answers the questions families ask most.
+Jennifer also spoke to a concern many families share: frustration with traditional post-secondary education and the weight of student debt. In her view, Vertical Immersive offers a practical, engaging path that builds real-life skills in a more financially sustainable way.
+
+She recommends other parents consider it, especially if they want a hands-on, relevant learning experience for their child. Our [tuition page](/tuition) lays out the costs, and the [parents page](/parents) answers the questions families ask most.
 
 ## In summary
 

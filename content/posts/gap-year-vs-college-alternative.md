@@ -17,7 +17,9 @@ faqs:
     answer: "Most don't, and Vertical Immersive doesn't. Students who finish earn our Foundations Certificate, plus skills, real work experience, mentors, a portfolio and a resume. If your field requires a degree later, you can still pursue one."
 ---
 
-A gap year is a year you design yourself, usually between high school and whatever comes next. A structured program gives you a schedule, instructors, a cohort and a finish line. If you have a specific opportunity lined up, like a mission trip or a job offer, a gap year can be a great year. If you want to build skills, carry real responsibility and have work to show for it in two years, a structured program usually takes you further.
+A gap year is a year you design yourself, usually between high school and whatever comes next. A structured program gives you a schedule, instructors, a cohort and a finish line.
+
+If you have a specific opportunity lined up, like a mission trip or a job offer, a gap year can be great. If you want to build skills, carry real responsibility and have work to show for it in two years, a structured program usually takes you further.
 
 People often search for this as "gap year vs college alternative." Either way, the real question is the same: what's the best use of your next year or two? Here's how the two compare.
 
@@ -52,13 +54,17 @@ Now let's walk through the differences that matter most.
 
 A structured program, by design. A gap year has as much structure as you give it.
 
-Be honest about how you do your best work. If you thrive with a blank calendar and goals you set yourself, a gap year can be a gift. If you do your best work with deadlines, clients and people counting on you, a program will push you further. At Vertical Immersive, the student-to-facilitator ratio is 11:1, so mentors see your work up close and expect a lot from it.
+Be honest about how you do your best work. If you thrive with a blank calendar and goals you set yourself, a gap year can be a gift. If you do your best work with deadlines, clients and people counting on you, a program will push you further.
+
+At Vertical Immersive, the student-to-facilitator ratio is 11:1, so mentors see your work up close and expect a lot from it.
 
 ## Which one costs less?
 
 It depends on what you do with the gap year. Working full time while living at home can cost almost nothing. You might even save. Organized gap year programs and travel can cost a lot.
 
-A structured program has a price tag, but it can also pay you back. At Vertical Immersive, tuition is $12,000 a year. First-year students can work part time, typically earning $5,000 to $11,000, and students who secure a year-two apprenticeship have an estimated take-home of $12,000 to $19,000. Those earnings can offset most or all of tuition, and 99% of students graduate debt free. The full breakdown is on the [tuition page](/tuition).
+A structured program has a price tag, but it can also pay you back. At Vertical Immersive, tuition is $12,000 a year. First-year students can work part time, typically earning $5,000 to $11,000, and students who secure a year-two apprenticeship take home an estimated $12,000 to $19,000.
+
+Those earnings can offset most or all of tuition, and 99% of students graduate debt free. See the full breakdown on the [tuition page](/tuition).
 
 ## What about momentum?
 
@@ -76,7 +82,9 @@ Graduates have gone on to roles in marketing, IT support, video production, offi
 
 On a gap year, community depends on where you land. Some students find a wonderful church family or work crew. Others feel isolated as friends leave for school.
 
-In a cohort-based program, community is part of the design. Kaitlyn Smith, COO of Vertical Immersive, puts it this way: "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community." Students go on field trips, retreats and mission trips together, and each one serves on one of two committees, Marketing & Communications or Culture. There are also [houses for men and women](/housing) in Indy's Nora neighborhood. More on that is on the [student life page](/student-life).
+In a cohort-based program, community is part of the design. Kaitlyn Smith, COO of Vertical Immersive, puts it this way: "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community."
+
+Students go on field trips, retreats and mission trips together, and each serves on one of two committees: Marketing & Communications or Culture. There are also [houses for men and women](/housing) in Indy's Nora neighborhood. See the [student life page](/student-life) for more.
 
 ## Who should take a gap year?
 
@@ -106,7 +114,9 @@ If you plan to take a year first, ask the programs you're considering how timing
 
 ## How do you decide?
 
-If you're leaning toward a gap year, write a one-page plan: what you'll do, what you want to learn and the date you'll decide your next step. If you're leaning toward a structured program, visit at least one in person and ask hard questions. For a wider look at every path, read our guide to [options after high school in Indiana](/blog/college-alternatives-indiana).
+If you're leaning toward a gap year, write a one-page plan: what you'll do, what you want to learn and the date you'll decide your next step. If you're leaning toward a structured program, visit at least one in person and ask hard questions.
+
+For a wider look at every path, read our guide to [options after high school in Indiana](/blog/college-alternatives-indiana).
 
 ## See one up close
 

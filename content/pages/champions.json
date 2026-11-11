@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Shape the people you'll want to hire",
-      "body": "You want young professionals with skill, work ethic and a solid moral foundation. Our students are driven young adults with real faith, and we spend two years forming exactly that. Will you champion them with us?",
+      "body": "You want young professionals with skill, work ethic and a solid moral foundation, and we spend two years forming exactly that. Will you champion our students with us?",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "buttons": [
         {
@@ -25,7 +25,7 @@
       "_template": "richText",
       "heading": "Who Champions are",
       "tone": "light",
-      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living. They believe you can honor God and excel in your field at the same time. And they'd rather help equip the next generation for the work God has planned for them, starting now."
+      "body": "Champions are business owners, ministry leaders and entrepreneurs who share our mission: to immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living.\n\nThey believe you can honor God and excel in your field at the same time, and they want to equip the next generation for the work God has planned, starting now."
     },
     {
       "_template": "cards",
@@ -61,7 +61,7 @@
     {
       "_template": "imageText",
       "heading": "Come to a Champion Day",
-      "body": "Want to see it for yourself? We host a Champion Day every month: 2 hours of professional networking, an update on what's happening and how you can help, and time with students and staff.\n\nAt one October Champion Day, guests toured the space, heard from Brian Wheeler, our Chief Vision Officer, and talked with students over lunch.",
+      "body": "Want to see it for yourself? We host a Champion Day every month: 2 hours of professional networking, program updates, ways to help and time with students and staff.\n\nAt one October Champion Day, guests toured the space, heard from Brian Wheeler, our Chief Vision Officer, and talked with students over lunch.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
       "imageAlt": "A woman speaking into a microphone during a panel discussion at Vertical Immersive",
       "imageSide": "right",
@@ -82,7 +82,7 @@
       "_template": "richText",
       "heading": "The Vertical Immersive difference",
       "tone": "dark",
-      "body": "From their first semester, our students work on projects for real clients. Every fall, first- and second-year students team up on a 10-week nonprofit capstone and deliver videos, logos, websites and social media content.\n\nBy the time they start an apprenticeship, they've run client meetings, worked through team dynamics and grown under mentorship. They arrive ready to contribute.",
+      "body": "From their first semester, our students work for real clients. Every fall, first- and second-year students team up on a 10-week nonprofit capstone, delivering videos, logos, websites and social media content.\n\nBy the time they start an apprenticeship, they've run client meetings, worked through team dynamics and grown under mentorship. They arrive ready to contribute.",
       "buttons": [
         {
           "label": "See student work",

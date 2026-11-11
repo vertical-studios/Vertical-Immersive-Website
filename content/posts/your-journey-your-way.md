@@ -21,11 +21,15 @@ Plenty of students end up there. According to the [National Center for Education
 
 You'd rather skip that. You want to find what you're good at, what you're built for and where you can make a difference, and you want to start now. **You want to wake up thinking, "Yeah, I've got this."**
 
-Some of the first work you'll do at [Vertical Immersive](/vertical-immersive-program) is discovering your strengths, your ideal working style and what matters most to you. **That starts pointing you toward the right path in your first semester.** Even if you haven't narrowed it down to one career yet, you'll know your next step, and you'll have mentors who expect a lot from you as you test your options.
+Some of the first work you'll do at [Vertical Immersive](/vertical-immersive-program) is discovering your strengths, your ideal working style and what matters most to you. **That starts pointing you toward the right path in your first semester.**
+
+Even if you haven't narrowed it down to one career yet, you'll know your next step, and you'll have mentors who expect a lot from you as you test your options.
 
 ## Test-drive careers before committing
 
-Imagine actually trying out different careers instead of only hearing about them in a lecture. That's what immersive learning is about. How can you know if you'll crush it in marketing, lead well in business or start your own thing just by listening to lectures? Spoiler: you can't. And there are probably plenty of jobs you haven't even heard of yet.
+Imagine actually trying out different careers instead of only hearing about them in a lecture. That's what immersive learning is about.
+
+How can you know if you'll crush it in marketing, lead well in business or start your own thing just by listening to lectures? Spoiler: you can't. And there are probably plenty of jobs you haven't even heard of yet.
 
 **With immersive learning, you work alongside people in the fields you're curious about.** You do real projects and see what the day-to-day work is actually like. In year one, you'll spend Wednesdays visiting businesses, churches and nonprofits, places like Traders Point Church, Cabin Coffee and Hope Center, and asking leaders direct questions. It's not random. You're checking out different paths on purpose, thinking about what you learn and getting advice from people already doing the work. Our [career paths](/career-paths) page shows some of the fields students explore.
 
@@ -39,9 +43,13 @@ Classes at Vertical Immersive give you tools you'll use whatever your path: Cont
 
 ## Level up faster through real experience
 
-Here's a big difference: immersive learning can help you find your direction much faster than the usual route. What might take years can happen in months. **Getting into real work environments early gives you a behind-the-scenes look at different careers.** You'll see what it's like to work at a startup, a bigger company or a place doing mission work, and you'll quickly get a feel for what fits you.
+Here's a big difference: immersive learning can help you find your direction much faster than the usual route. What might take years can happen in months.
 
-You'll start to understand how the parts of a business work together just by seeing and talking with people in different roles. You'll see how marketing, operations and the rest connect, which regular classes don't always show. **You'll also get direct feedback from people working in these fields.** They can tell you honestly whether a path fits your personality and strengths.
+**Getting into real work environments early gives you a behind-the-scenes look at different careers.** You'll see what it's like to work at a startup, a bigger company or a place doing mission work, and you'll quickly get a feel for what fits you.
+
+You'll start to understand how the parts of a business work together just by seeing and talking with people in different roles. You'll see how marketing, operations and the rest connect, which regular classes don't always show.
+
+**You'll also get direct feedback from people working in these fields.** They can tell you honestly whether a path fits your personality and strengths.
 
 Vertical Immersive has a network of professionals in all kinds of careers who love investing in young adults. Imagine having a crew of experts in your field cheering you on, mentoring you and helping you build your skills before you even graduate.
 

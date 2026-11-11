@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Your student is ready to be stretched",
-      "body": "You've raised a capable young adult with a faith of their own, and you sense the four-year default isn't where they'll do their best work. Here they'll take on real client work in their first semester, present a capstone at the end of every term and grow in a faith that shapes how they lead. Below are straight answers to what parents ask us most.",
+      "body": "You've raised a capable, faith-filled young adult, and you sense the four-year default isn't where they'll do their best work. Here they'll serve real clients from semester one.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
@@ -28,25 +28,25 @@
       "items": [
         {
           "title": "Is it legit?",
-          "body": "Yes, and we'll show you. Students have delivered websites, videos and brand guidelines for clients like Grace House and SoundPointe Music Academy. Montana Paul's apprenticeship at Domi Agency Real Estate in Carmel became a full-time job. Classes are taught by working professionals, with an 11:1 student-to-facilitator ratio. It isn't a degree, and we say so up front.",
+          "body": "Yes. Working professionals teach small classes (11:1), and students have delivered websites, videos and brand guidelines for clients like Grace House and SoundPointe Music Academy.\n\nIt isn't a degree, and we say so up front.",
           "linkLabel": "How the program works",
           "linkHref": "/vertical-immersive-program"
         },
         {
           "title": "What does it cost?",
-          "body": "$12,000 a year in tuition, or $24,000 for both years, before earnings and aid. Because students earn while they learn, the average net cost is about $4,500 a year, and 99% graduate debt free.",
+          "body": "$12,000 a year in tuition, or $24,000 for both years. Students earn while they learn, so the average net cost is about $4,500 a year, and 99% graduate debt free.",
           "linkLabel": "Full cost breakdown",
           "linkHref": "/tuition"
         },
         {
           "title": "Will they get a job?",
-          "body": "Most students start working in their chosen field during year two, and for some, like Montana Paul, that work turns into a full-time job at graduation. Graduates have gone on to roles such as administrative coordinator, freelance videographer, director of digital sales, IT specialist and office manager. Some have started businesses.",
+          "body": "Most students start working in their field during year two. For some, like Montana Paul, that becomes a full-time job at graduation, and some have started businesses.",
           "linkLabel": "Graduate outcomes",
           "linkHref": "/career-paths"
         },
         {
           "title": "How central is faith?",
-          "body": "Completely. Discipleship is built into every week, mentors model faith at work, and students learn to treat their work as worship. We want a young adult whose faith shapes how they lead, not one who keeps it in a separate box.",
+          "body": "Completely. Discipleship is built into every week, mentors model faith at work, and students learn to treat their work as worship.",
           "linkLabel": "Faith and values",
           "linkHref": "/values"
         }
@@ -56,7 +56,7 @@
       "_template": "richText",
       "heading": "What parents see change",
       "tone": "light",
-      "body": "Jennifer Howard noticed it first in her son's confidence and in how he communicated. Then he started finding interests he never knew he had. What resonated most with her family was the faith underneath it all: a Kingdom mindset, and the conviction that work is worship. [Read Jennifer's story](/blog/parent-testimonial).\n\nMontana Paul landed a year-two apprenticeship at Domi Agency Real Estate in Carmel by networking, with no one handing it over, and stayed on full time after graduation. We don't promise placements. We coach students to earn them, because that skill lasts a whole career."
+      "body": "Jennifer Howard saw it first in her son's confidence and communication, then in interests he never knew he had.\n\nWhat resonated most with her family was the faith underneath: a Kingdom mindset and work as worship. [Read Jennifer's story](/blog/parent-testimonial).\n\nMontana Paul landed a year-two apprenticeship at Domi Agency Real Estate in Carmel by networking, and stayed on full time after graduation.\n\nWe don't promise placements. We coach students to earn them, because that skill lasts a whole career."
     },
     {
       "_template": "testimonials",
@@ -82,7 +82,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/29290e79-b811-4bc0-8767-605d4c374bae/1W3A0382.jpg",
       "imageAlt": "Small groups in conversation during a workshop in a green-walled room at Vertical Immersive",
       "imageSide": "left",
-      "body": "You already chose a path on purpose once. Homeschool families recognize what they find here: small classes, discipleship at the center, a flexible schedule and a personalized five-year plan, with no crowded lecture hall. Shelby Cadwell, our Ambassador of Homeschool, is glad to answer your questions.",
+      "body": "You already chose a path on purpose once. Here you'll find small classes, discipleship at the center and a personalized five-year plan.\n\nShelby Cadwell, our Ambassador of Homeschool, is glad to answer your questions.",
       "bullets": [
         "Real client work from the first semester",
         "Character built through real ownership",
@@ -103,39 +103,39 @@
       "items": [
         {
           "question": "Our student has strong options. Why would they choose this?",
-          "answer": "Because some capable students do their best work when the stakes are real. Here they serve real clients from the first semester, get clear expectations and an honest look at their skills from staff, and have the opportunity to earn a paid apprenticeship in year two. They finish in two years, and 99% graduate debt free. If their calling later requires a degree, they pursue it with a plan and real experience behind them. Direction before debt."
+          "answer": "Because some capable students do their best work when the stakes are real: clients from semester one, honest feedback and the opportunity to earn a paid apprenticeship in year two.\n\nThey finish in two years. Direction before debt."
         },
         {
           "question": "Is Vertical Immersive a degree?",
-          "answer": "No. Vertical Immersive is not a degree program, and we would rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus something a diploma can't show: a resume of paid, real-world work, a portfolio and a professional network. If your career requires a degree (nursing or engineering, for example), some graduates go on to further school afterward, with a clear plan and real work experience."
+          "answer": "No, and we'd rather say so up front. Graduates earn our Foundations Certificate, plus paid work experience, a portfolio and a professional network."
         },
         {
           "question": "Is it accredited? Will credits transfer?",
-          "answer": "No. Vertical Immersive is not accredited, and we'd rather you hear that from us up front. It's a two-year immersive program, not a degree program, so don't plan on transferring credits to a college. What you finish with is our Foundations Certificate, a portfolio of real client work and a professional network. If your path needs a degree later (nursing or engineering, for example), some graduates go on to further school with a clear plan and real work experience behind them."
+          "answer": "No. Vertical Immersive isn't accredited, so don't plan on transferring credits. If your student's path needs a degree later, they'll start it with a plan and real work experience."
         },
         {
           "question": "How much will this cost our family?",
-          "answer": "Tuition is $12,000 a year, or $24,000 for the two years, before apprenticeship earnings, tuition assistance or scholarships. Because students earn money while they learn, the average net cost is about $4,500 a year, and 99% of students graduate debt free. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
+          "answer": "Tuition is $12,000 a year ($24,000 for two years), and needs-based scholarships can lower it. Housing, food, transportation, a computer and some books are extra. See the [full cost breakdown](/tuition)."
         },
         {
           "question": "Can my student earn money while enrolled?",
-          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work can bring in $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+          "answer": "Yes. First-year students can work up to 25 hours a week outside the program, typically earning $5,000 to $11,000.\n\nIn year two, students who secure a 32-hour-a-week paid apprenticeship take home an estimated $12,000 to $19,000, which can offset most or all of tuition."
         },
         {
           "question": "How Christian is it?",
-          "answer": "Very. Faith is the foundation, not an add-on. First-year students join Rooted, a small group built around seven rhythms of discipleship, study Bible Study Methods and Basic Theology, and can serve on mission trips. We teach work as worship, whatever career your student chooses."
+          "answer": "Very. Faith is the foundation. Students join Rooted, a small group built on seven rhythms of discipleship, take classes like Know What You Believe and can join mission trips."
         },
         {
           "question": "Where will my student live?",
-          "answer": "Students are encouraged to rent space in our separate men's and women's houses in the Nora neighborhood on Indianapolis' north side, less than 15 minutes from campus. Students share responsibility for caring for the house. See [student housing](/housing)."
+          "answer": "Students are encouraged to rent a spot in our men's or women's house in Nora, less than 15 minutes from campus, and share responsibility for its care. See [student housing](/housing)."
         },
         {
           "question": "What happens after graduation?",
-          "answer": "Most students start working in their chosen field during year two, and for some that leads to a full-time job at graduation or a business of their own. Graduates have gone on to roles such as administrative coordinator, freelance videographer, director of digital sales, IT specialist and office manager. See [where graduates work](/career-paths)."
+          "answer": "We can't promise a job. Graduates have gone on to roles like office manager, IT specialist, administrative coordinator, freelance videographer and director of digital sales. See [where graduates work](/career-paths)."
         },
         {
           "question": "How involved can parents be?",
-          "answer": "Parents are welcome on tours and calls, and we expect you to have hard questions. Carinne Terry, our executive assistant, stays in touch with students and parents during the application process and throughout their time here. Have a question? Book a [15-minute call](/call)."
+          "answer": "Parents are welcome on tours and calls, and we expect hard questions. Carinne Terry, our executive assistant, stays in touch with families from application through graduation. Book a [15-minute call](/call)."
         }
       ],
       "buttons": [

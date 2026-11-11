@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Two immersive years. Real work from semester one.",
-      "body": "Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. You'll take on client projects in your first semester, complete a capstone every semester, and go after a paid apprenticeship in year two with coaching from our team. Go beyond a degree. You'll finish with real work on your resume, and 99% of students graduate debt free.",
+      "body": "Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. Go beyond a degree: 99% of students graduate debt free, with real work on their resume.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
@@ -41,7 +41,7 @@
     {
       "_template": "weekSchedule",
       "heading": "A week at Vertical Immersive",
-      "body": "Year one mixes life skills, time in the community and classes. Year two centers on your apprenticeship, with classes on Fridays. Hover or tap any day to see what happens.",
+      "body": "Year one mixes life skills, community time and classes, and year two centers on your apprenticeship, with classes on Fridays. Hover or tap any day to see what happens.",
       "rows": [
         {
           "label": "Year 1: Climbers",
@@ -89,7 +89,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students collaborating on a client project",
       "imageSide": "right",
-      "body": "You won't sit and watch. You'll run meetings, manage the work, collaborate on teams that cross disciplines and learn to pivot when something unexpected comes up. The projects are student led, and the clients are real, so the standard is too. Our facilitators tie it all back to leadership, storytelling, business development, marketing and visual communication. You'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, and you'll have the chance to plan and produce events, lead worship and join a mission trip.",
+      "body": "You won't sit and watch. You'll run meetings, work on cross-discipline teams and learn to pivot when plans change.\n\nThe projects are student led, and the clients are real, so the standard is too.\n\nYou'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, with the chance to produce events, lead worship and join a mission trip.",
       "buttons": [
         {
           "label": "See student work",
@@ -120,7 +120,7 @@
           "body": "The people skills that make you easy to hire and promote.\n\n* Self-awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
         }
       ],
-      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. Your instructors are working professionals in the fields they teach, so you're learning from people who do it every day. When staff see you living out a competency, they say so, in writing."
+      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. When staff see you living out a competency, they say so, in writing."
     },
     {
       "_template": "richText",
@@ -169,19 +169,19 @@
       "items": [
         {
           "question": "Do I have to find my own apprenticeship?",
-          "answer": "Yes, with our help, and that's on purpose. You'll learn to network, research and land the role yourself, with mentoring and tools from our team the whole way. Owning that search is a skill you'll use for the rest of your career."
+          "answer": "Yes, with our help, and that's on purpose. You'll network, research and land the role yourself, with mentoring and tools from our team. That skill lasts a whole career."
         },
         {
           "question": "What does a typical week look like?",
-          "answer": "In year one, the program runs Tuesday through Friday during the fall and spring semesters and averages about 25 hours a week. Most first-years also hold a part-time job on nights and weekends, and schedules leave time to volunteer, worship and rest. In year two, the program averages about 10 hours a week, with classes on Fridays, which leaves room for a 32-hour-a-week paid apprenticeship."
+          "answer": "Year one averages about 25 hours a week, Tuesday through Friday, and most first-years also work part time. Year two averages about 10, leaving room for a 32-hour-a-week paid apprenticeship."
         },
         {
           "question": "Do I have to pick a major?",
-          "answer": "No. You'll test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship through real work, then build a personalized five-year plan. Most students start working in their chosen field during year two. See [career paths](/career-paths)."
+          "answer": "No. You'll test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship through real work, then build a personalized five-year plan. See [career paths](/career-paths)."
         },
         {
           "question": "Is it a degree?",
-          "answer": "No, and we'd rather you hear that from us up front. When you complete the two years, you'll earn our Foundations Certificate, plus a resume of real work, a portfolio and a professional network. See [our full answers on credentials and further school](/faq#program)."
+          "answer": "No, and we'd rather say so up front. Graduates earn our Foundations Certificate, plus paid work experience, a portfolio and a professional network. More on [credentials and further school](/faq#program)."
         },
         {
           "question": "How big are classes?",

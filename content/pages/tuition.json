@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "What it costs, and what it pays",
-      "body": "Direction before debt. Most programs only tell you what you'll spend. Here you'll also earn: part-time work in year one and, if you secure a paid apprenticeship in year two, paychecks that can offset most or all of your $12,000 a year in tuition.",
+      "body": "Direction before debt. Here you'll also earn, and a paid year-two apprenticeship, if you secure one, can offset most or all of tuition.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
       "buttons": [
         {
@@ -46,7 +46,7 @@
       "_template": "costCompare",
       "tone": "light",
       "heading": "What it costs to finish",
-      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn. The credentials differ too: a bachelor's degree, or our Foundations Certificate plus two years of real work. College figures are four years of 2026 to 2027 tuition: the average of Taylor, Indiana Wesleyan and Anderson, and College Board's national in-state average for public schools.",
+      "body": "Two years for our Foundations Certificate, or four for a bachelor's degree. College totals use 2026 to 2027 tuition, averaged from College Board (public) and Taylor, Indiana Wesleyan and Anderson (private).",
       "items": [
         {
           "label": "Vertical Immersive",
@@ -82,7 +82,7 @@
       "_template": "costCompare",
       "tone": "dark",
       "heading": "How students offset tuition",
-      "body": "First-year schedules leave room for up to 25 hours a week of outside work. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship. Earnings are estimates, not guarantees.",
+      "body": "Year one leaves room for up to 25 hours a week of outside work, and year two brings the opportunity to secure a 32-hour-a-week paid apprenticeship. Earnings are estimates, not guarantees.",
       "items": [
         {
           "label": "Year 1 tuition",
@@ -134,7 +134,7 @@
       "items": [
         {
           "question": "How much does Vertical Immersive cost?",
-          "answer": "Tuition is $12,000 a year, or $24,000 for the two years, before apprenticeship earnings, tuition assistance or scholarships. Because you earn money while you learn, the average net cost is about $4,500 a year, and 99% of our students graduate debt free. You'll pay separately for housing, food, transportation, a computer and some books."
+          "answer": "Tuition is $12,000 a year ($24,000 for two years). After what you earn, the average net cost is about $4,500 a year, and 99% of our students graduate debt free."
         },
         {
           "question": "How do you figure the average net cost?",
@@ -142,11 +142,11 @@
         },
         {
           "question": "Can I work while I'm in the program?",
-          "answer": "Yes. Your class schedule lets you work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, if you secure a 32-hour-a-week paid apprenticeship, your estimated take-home is $12,000 to $19,000. That can offset most or all of your tuition."
+          "answer": "Yes. In year one, you can work up to 25 hours a week outside the program, typically earning $5,000 to $11,000.\n\nIn year two, if you secure a 32-hour-a-week paid apprenticeship, you'll take home an estimated $12,000 to $19,000. That can offset most or all of your tuition."
         },
         {
           "question": "What does year-two tuition cover?",
-          "answer": "Year two averages about 10 program hours a week, which leaves room for your apprenticeship. Tuition covers Friday classes each semester, including Introduction to Entrepreneurship, Tech Tools and User Experience, Sales and Business Development, Innovation and Product Design, and coaching courses for your apprenticeship and career. Our team coaches you through your apprenticeship search and keeps coaching you once you're on the job. Each apprenticeship starts with defined goals, reviewed at the midpoint and at the end, and the year closes with a capstone presentation on your growth and what you learned."
+          "answer": "Year two averages about 10 program hours a week. Tuition covers Friday classes and coaching through your apprenticeship: the search, goal reviews and a closing capstone.\n\nCourses include Introduction to Entrepreneurship, Tech Tools and User Experience, Sales and Business Development, and Innovation and Product Design."
         },
         {
           "question": "Are there scholarships or financial aid?",
@@ -154,11 +154,11 @@
         },
         {
           "question": "Can I use federal student loans or FAFSA?",
-          "answer": "No. Federal student aid, including FAFSA loans and grants, is only available at accredited schools, and Vertical Immersive isn't accredited. Families usually cover tuition with a mix of savings, student earnings and needs-based scholarships. Any funds you can withdraw as a check, including college savings, can be applied. Book a [15-minute call](/call) and we'll walk you through the numbers for your family."
+          "answer": "No. Federal aid like FAFSA requires an accredited school, and we aren't one. Families usually combine savings, student earnings and needs-based scholarships. Talk through your numbers on a [15-minute call](/call)."
         },
         {
           "question": "How much is housing?",
-          "answer": "$500 a month, separate from tuition. That covers a spot in our men's or women's house in the Nora neighborhood, less than 15 minutes from campus. See [student housing](/housing) for what's nearby."
+          "answer": "$500 a month, separate from tuition, for a spot in our men's or women's house in Nora, less than 15 minutes from campus. See [student housing](/housing)."
         },
         {
           "question": "Can we use college savings?",

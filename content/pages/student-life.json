@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "A community that sharpens you",
-      "body": "Each week you'll work, serve and grow alongside peers who take their faith and their work seriously. Friendships here are rooted in Christ and tested by shared responsibility, so you push each other to grow. Nobody hides in the back row.",
+      "body": "You'll work, serve and grow alongside peers who take their faith and work seriously, in friendships rooted in Christ and tested by shared responsibility. Nobody hides in the back row.",
       "image": "/uploads/students-laptop.jpg",
       "buttons": [
         {
@@ -66,7 +66,7 @@
       "image": "/uploads/values-wall.jpg",
       "imageAlt": "A green wall of signed competency awards recognizing students for perseverance, customer focus, self-awareness and interpersonal savvy",
       "imageSide": "left",
-      "body": "Students get clear expectations, an honest look at their current skill level and focused ways to improve. Then they apply it in class, in their committees and in their apprenticeships. When staff see a student living out a competency, they say so, in writing. That's how confidence and character get built.",
+      "body": "Students get clear expectations, an honest look at their current skills and focused ways to improve, then apply it in class, committees and apprenticeships.\n\nWhen staff see a student living out a competency, they say so, in writing. That's how confidence and character get built.",
       "buttons": [
         {
           "label": "How the program works",
@@ -81,7 +81,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/a6881a26-85fe-4ae6-b542-33855454ce98/1W3A7773.jpg",
       "imageAlt": "Kitchen and dining area inside a Vertical Immersive student house, with a chore chart on the wall",
       "imageSide": "right",
-      "body": "Separate men's and women's student houses sit in the Nora neighborhood on Indy's north side, less than 15 minutes from campus. Housemates share responsibility for the house and bring what they learn in class home with them.",
+      "body": "Our men's and women's houses sit in Nora, on Indy's north side, less than 15 minutes from campus. Housemates share responsibility for the house and bring what they learn in class home.",
       "buttons": [
         {
           "label": "Student housing",

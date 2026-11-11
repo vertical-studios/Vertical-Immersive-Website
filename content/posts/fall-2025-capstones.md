@@ -34,11 +34,15 @@ To extend Soundpointe's reach, the student team took on a new professional websi
 
 ## Vertical Life: explaining the ecosystem
 
-Vertical Life is an ecosystem of Kingdom-minded organizations that encourages people to integrate their faith and their business. Vertical Immersive is part of it. This team's capstone was to communicate what Vertical Life is and how people can get involved, through a website that explains its values, its mission in the business world and the ways people can engage. (Reflection from Daniel C.)
+Vertical Life is an ecosystem of Kingdom-minded organizations that encourages people to integrate their faith and their business, and Vertical Immersive is part of it.
+
+This team's capstone was a website that explains what Vertical Life is, its values, its mission in the business world and how people can get involved. (Reflection from Daniel C.)
 
 ## Why capstones matter
 
-Capstones give first-year students real clients, real deadlines and real stakes. Students plan the work, run meetings, interview people and fix what goes wrong, which is the same kind of client work they do from their first semester in the [Vertical Immersive program](/vertical-immersive-program). If you want to see more of what that looks like week to week, our [student life](/student-life) page has the details.
+Capstones give first-year students real clients, real deadlines and real stakes. Students plan the work, run meetings, interview people and fix what goes wrong, the same client work they do from their first semester in the [Vertical Immersive program](/vertical-immersive-program).
+
+To see what that looks like week to week, visit our [student life](/student-life) page.
 
 These students are living proof that when we step out in faith and use our gifts for God's glory, He multiplies the impact in ways we never expected.
 

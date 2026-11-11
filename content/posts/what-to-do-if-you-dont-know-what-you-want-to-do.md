@@ -17,7 +17,9 @@ faqs:
     answer: "Yes. At Vertical Immersive, a two-year immersive program in Carmel, Indiana, students don't pick a major. They test-drive careers through real client work in year one and have the opportunity to secure a paid apprenticeship in year two."
 ---
 
-If you don't know what you want to do yet, you're not behind. You're where a lot of driven, capable students are before they've seen enough real work to choose. The fastest way to find your lane isn't to think harder about it. It's to test-drive real work, pay attention to what you learn and narrow your options one experiment at a time.
+If you don't know what you want to do yet, you're not behind. You're where a lot of driven, capable students are before they've seen enough real work to choose.
+
+The fastest way to find your lane isn't to think harder about it. It's to test-drive real work, pay attention to what you learn and narrow your options one experiment at a time.
 
 This guide gives you six exercises you can start this week. None of them require you to pick a major, sign anything or know your life's purpose by Friday.
 
@@ -115,7 +117,11 @@ Keep all your answers in one place. After a few months, you'll have something mo
 
 ## Where Vertical Immersive fits
 
-If you want a serious structure for this process, with real clients and real stakes, that's what [Vertical Immersive](/vertical-immersive-program) is built for. Students don't pick a major. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, starting with real client work in their first semester. On Wednesdays, first-year students visit places like Traders Point Church, Cabin Coffee and Hope Center and ask the leaders who run them direct questions. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship in their chosen field. They find it themselves, through networking and informational interviews, with coaching from our team. Along the way, each student builds a personalized five-year plan.
+If you want a serious structure for this process, with real clients and real stakes, that's what [Vertical Immersive](/vertical-immersive-program) is built for. Students don't pick a major. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship, starting with real client work in their first semester.
+
+On Wednesdays, first-year students visit places like Traders Point Church, Cabin Coffee and Hope Center and ask the leaders who run them direct questions.
+
+In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship in their chosen field. They find it themselves, through networking and informational interviews, with coaching from our team. Along the way, each student builds a personalized five-year plan.
 
 It's a two-year, Christ-centered immersive program in Carmel, Indiana. It isn't a degree program, and some graduates go on to further school when their path requires it.
 

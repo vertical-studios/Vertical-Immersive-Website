@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Basecamp high school classes",
-      "body": "In-person classes for high school students who want to think clearly, speak with confidence and start leading early. They sit alongside the high school work you're already doing. Take one class or all four, and you'll earn high school credit for each.",
+      "body": "In-person classes for high school students who want to think clearly, speak with confidence and start leading early. Take one class or all four, alongside the schoolwork you already do.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
       "buttons": [
         {
@@ -25,17 +25,17 @@
         {
           "eyebrow": "Literature and communication, 1 English credit",
           "title": "Ideas That Shape the World: Story, Speech, and the Art of Communication",
-          "body": "You'll read literature, speeches, essays, poetry and modern media to see how big ideas get communicated and how they shape people and culture. You'll practice writing, public speaking, storytelling and cultural analysis, and learn to weigh what you hear with discernment."
+          "body": "You'll read literature, speeches, essays, poetry and modern media to see how big ideas shape culture. You'll practice writing, public speaking and storytelling, and learn to weigh what you hear with discernment."
         },
         {
           "eyebrow": "Social studies, 1 credit",
           "title": "Leadership Through the Eyes of History",
-          "body": "History through the lives of George Washington, Abraham Lincoln, Dietrich Bonhoeffer, King David, Napoleon Bonaparte, Winston Churchill, Martin Luther King Jr. and Mother Teresa. In Socratic discussion, you'll study how character, courage, failure and conviction shape leaders. Then you'll start forming your own leadership philosophy."
+          "body": "History through the lives of George Washington, Abraham Lincoln, Dietrich Bonhoeffer, King David, Napoleon Bonaparte, Winston Churchill, Martin Luther King Jr. and Mother Teresa.\n\nIn Socratic discussion, you'll study how character, courage, failure and conviction shape leaders, then start forming your own leadership philosophy."
         },
         {
           "eyebrow": "Math or elective, 1 credit",
           "title": "Entrepreneurial Math (Business Math)",
-          "body": "If you've ever asked when you'll use math, this is the answer. You'll use Microsoft Excel to work through fixed and variable costs, pricing, profit, break-even analysis and inventory, and you'll get stronger at algebra, percentages and data analysis along the way."
+          "body": "If you've ever asked when you'll use math, this is the answer.\n\nIn Microsoft Excel, you'll work through fixed and variable costs, pricing, profit, break-even analysis and inventory, and get stronger at algebra, percentages and data analysis."
         },
         {
           "eyebrow": "Elective, 0.5 credit",
@@ -48,7 +48,7 @@
       "_template": "richText",
       "heading": "How classes work",
       "tone": "dark",
-      "body": "Each Basecamp class is 60 minutes and meets on our campus. Whether you take one class or all four, you're welcome to stay the whole day. Hang out with friends, or head to the quiet zones for study hall.\n\nThe building is open from **8:15am to 4:15pm**"
+      "body": "Each Basecamp class runs 60 minutes, and you're welcome to stay the whole day. Hang out with friends, or head to the quiet zones for study hall.\n\nThe building is open from **8:15am to 4:15pm**"
     },
     {
       "_template": "cards",
@@ -87,7 +87,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Thinking about life after high school?",
-      "body": "When high school wraps up, our two-year immersive program is the next climb: real client work, a capstone every semester and the opportunity to earn a paid apprenticeship in year two.",
+      "body": "After high school, our two-year immersive program is the next climb: real client work, a capstone every semester and the opportunity to earn a paid apprenticeship.",
       "buttons": [
         {
           "label": "Schedule a tour",

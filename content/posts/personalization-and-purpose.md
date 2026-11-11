@@ -29,7 +29,9 @@ As a parent, you want more for your child than a slow start. You want them to us
 
 Immersive learning changes the equation. Your child won't have to identify a calling through classroom theory or abstract assessments. They'll explore possible paths through actual experience.
 
-Think about it. How could your child know whether they'll thrive as a writer, photographer, event organizer, business leader, digital marketer, programmer or entrepreneur from textbooks and lectures alone? They can't. And **your child probably hasn't yet seen how many career options exist across different industries.** In an immersive environment, they'll spend time alongside professionals in fields they're curious about, take on real projects and see the day-to-day reality. Clarity follows.
+Think about it. How could your child know whether they'll thrive as a writer, photographer, event organizer, business leader, digital marketer, programmer or entrepreneur from textbooks and lectures alone? They can't. And **your child probably hasn't yet seen how many career options exist across different industries.**
+
+In an immersive environment, they'll spend time alongside professionals in fields they're curious about, take on real projects and see the day-to-day reality. Clarity follows.
 
 That clarity isn't an accident. It comes from intentional exposure to different careers, guided reflection and mentors who help your student process what they're learning about themselves.
 
@@ -51,7 +53,9 @@ The speed of discovery is one of the most striking differences you'll notice. Wh
 
 **Early exposure to real workplaces gives your student an unfiltered view of different careers.** They'll see what it's like to work in corporate offices, startups, nonprofits and creative agencies, and they learn which environments energize them.
 
-Our first-year students spend Wednesdays out in the community, visiting businesses, churches and nonprofits or hearing from guest speakers. Recent visits have included Traders Point Church, Cabin Coffee and Hope Center, and past trips have included the Indiana Statehouse, an Indianapolis TV station, a food bank, a general contractor's shop and a co-working space. Students come back with notes, contacts and a clearer picture of the work.
+Our first-year students spend Wednesdays out in the community, visiting businesses, churches and nonprofits or hearing from guest speakers.
+
+Recent visits have included Traders Point Church, Cabin Coffee and Hope Center, and past trips have included the Indiana Statehouse, an Indianapolis TV station, a food bank, a general contractor's shop and a co-working space. Students come back with notes, contacts and a clearer picture of the work.
 
 They'll also see how business functions fit together as they observe and talk with professionals across departments. Marketing, operations, finance and leadership start to connect in a way that siloed academic departments rarely show.
 

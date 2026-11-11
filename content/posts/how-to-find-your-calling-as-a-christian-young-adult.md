@@ -17,7 +17,9 @@ faqs:
     answer: "It can. At Vertical Immersive, a two-year immersive program in Carmel, Indiana, students test-drive careers through real client work and, in year two, the opportunity to secure a paid apprenticeship, while growing in faith through classes like Know What You Believe and Discipleship Training. It's a place to work hard, reflect and grow in community."
 ---
 
-To find your calling as a Christian, start with what God has already made clear in Scripture, then take faithful next steps: serve where you are, use the gifts you have, and treat your work as worship. Calling is rarely a single bolt of lightning. For most believers, it comes into focus over time, through obedience, real-world experience and the counsel of people who know you well.
+To find your calling as a Christian, start with what God has already made clear in Scripture, then take faithful next steps: serve where you are, use the gifts you have, and treat your work as worship.
+
+Calling is rarely a single bolt of lightning. For most believers, it comes into focus over time, through obedience, real-world experience and the counsel of people who know you well.
 
 If you're 17 or 18, ready to get moving, and feel pressure to know your exact purpose before you take a step, take a breath. That pressure usually doesn't come from God. Here's a more freeing way to think about it.
 
@@ -29,7 +31,9 @@ The word gets used in two ways, and separating them helps a lot.
 
 ### Your primary calling
 
-Your first and deepest calling is to Christ himself: to know him, follow him and become like him. That calling is the same for every believer, and it doesn't change when your job does. Micah 6:8 sums it up well: "He has shown you, O mortal, what is good. And what does the Lord require of you? To act justly and to love mercy and to walk humbly with your God."
+Your first and deepest calling is to Christ himself: to know him, follow him and become like him. That calling is the same for every believer, and it doesn't change when your job does.
+
+Micah 6:8 sums it up well: "He has shown you, O mortal, what is good. And what does the Lord require of you? To act justly and to love mercy and to walk humbly with your God."
 
 ### Your particular callings
 
@@ -55,7 +59,9 @@ James 1:5 says, "If any of you lacks wisdom, you should ask God, who gives gener
 
 ### 2. Get to know Scripture well
 
-Romans 12:2 connects knowing God's will with a renewed mind: "Do not conform to the pattern of this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what God's will is, his good, pleasing and perfect will." The more you know God's Word, the better you will recognize wise paths when they appear.
+Romans 12:2 connects knowing God's will with a renewed mind: "Do not conform to the pattern of this world, but be transformed by the renewing of your mind. Then you will be able to test and approve what God's will is, his good, pleasing and perfect will."
+
+The more you know God's Word, the better you'll recognize wise paths when they appear.
 
 ### 3. Pay attention to your gifts
 
@@ -103,7 +109,9 @@ Psalm 119:105 says, "Your word is a lamp for my feet, a light on my path." A lam
 
 This is the heart of what we do at [Vertical Immersive](/vertical-immersive-program), a two-year, Christ-centered immersive program in Carmel, Indiana. Our mission, since 2013, is "To immerse students in a Kingdom mindset, cultivating and inspiring future leaders toward purposeful living."
 
-Students grow in faith through classes like Know What You Believe and Discipleship Training, while they test-drive careers through real client work and, in year two, the opportunity to secure a paid apprenticeship. There are also mission trips, retreats and time built into the schedule to worship, serve and rest. You can read more about it on the [student life page](/student-life).
+Students grow in faith through classes like Know What You Believe and Discipleship Training while they test-drive careers through real client work and, in year two, the opportunity to secure a paid apprenticeship.
+
+There are also mission trips, retreats and time in the schedule to worship, serve and rest. Read more on the [student life page](/student-life).
 
 Brian Wheeler, our Chief Vision Officer, describes the goal this way: "Everything is intentional, integrated and wholistic. It's designed so each student will individually and collectively grow into their strengths, recognize their gifting from God and learn to step out of the boat of comfort and into a purpose filled life with God."
 

@@ -19,7 +19,9 @@ faqs:
 
 Let us ask you something. How did you learn to ride a bike? Was it by watching videos about bike riding? Reading about proper technique? Or was it by getting on the bike, falling, getting back up and trying again until you figured it out?
 
-The answer is obvious. Some things can only be learned through direct experience, including failure. Yet many schools have become reluctant to let students fail. In an effort to support students' emotional health, traditional schools often protect them from potential mistakes and give them a lot of leeway. That robs students of learning that only comes from messing up and facing the consequences.
+The answer is obvious. Some things can only be learned through direct experience, including failure. Yet many schools have become reluctant to let students fail.
+
+In an effort to support students' emotional health, traditional schools often protect them from potential mistakes and give them a lot of leeway. That robs students of learning that only comes from messing up and facing the consequences.
 
 That approach misunderstands how deep learning happens. We tend to remember what we have done with our hands and wrestled through far better than what we have only read or heard, and a mistake we had to fix often teaches more than a success we coasted to.
 
@@ -66,7 +68,9 @@ They also build pattern recognition by working through many scenarios in differe
 
 Over time, students see the connections and principles that help them handle new situations with more insight and confidence.
 
-Most of all, they develop practical wisdom, what the ancient Greeks called *phronesis*: the ability to discern the right course of action in a specific situation. It goes beyond knowledge to judgment, and it only grows through experience plus reflection. Students in an immersive environment learn that processes have a purpose, and also that sometimes it's okay to break the rules.
+Most of all, they develop practical wisdom, what the ancient Greeks called *phronesis*: the ability to discern the right course of action in a specific situation. It goes beyond knowledge to judgment, and it only grows through experience plus reflection.
+
+Students in an immersive environment learn that processes have a purpose, and also that sometimes it's okay to break the rules.
 
 ## Character development through real challenges
 

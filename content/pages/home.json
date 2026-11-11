@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "A two-year path for young adults ready to lead now",
-      "body": "Vertical Immersive is a two-year immersive program in Carmel, Indiana, for young adults who want more responsibility, not less. Real client work, mentors who expect a lot, and a faith that shapes how you lead.",
+      "body": "Vertical Immersive is a two-year immersive program in Carmel, Indiana. Real client work, mentors who expect a lot, and a faith that shapes how you lead.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
@@ -83,12 +83,12 @@
           "eyebrow": "Year 2: Scalers"
         }
       ],
-      "body": "Formation over information. Faith, workforce skills, business application and leadership are woven through every class, and you practice them on real work. You'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, with the chance to plan and produce events, lead worship and join a mission trip."
+      "body": "Formation over information. Faith, workforce skills, business application and leadership run through every class, and you practice them on real work for real clients."
     },
     {
       "_template": "weekSchedule",
       "heading": "A week at Vertical Immersive",
-      "body": "Year one mixes life skills, time in the community and classes. Year two shifts to real work, with classes on Fridays. Hover or tap any day to see what happens.",
+      "body": "Year one mixes life skills, community time and classes, and year two shifts to real work with classes on Fridays. Hover or tap any day to see what happens.",
       "rows": [
         {
           "label": "Year 1: Climbers",
@@ -136,7 +136,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "imageAlt": "Students in a discipleship class at Vertical Immersive",
       "imageSide": "left",
-      "body": "Every class, project and conversation is built on Christian discipleship. You'll study what you believe and why, grow in Rooted small groups and have the chance to serve on a mission trip. We teach work as worship, so your faith shapes how you lead, whether you end up in a church, a startup or a hospital.",
+      "body": "Every class, project and conversation is built on Christian discipleship. You'll study what you believe and why.\n\nWe teach work as worship, so your faith shapes how you lead, whether you end up in a church, a startup or a hospital.",
       "bullets": [
         "Discipleship training and Rooted small groups",
         "Opportunities to lead worship",
@@ -155,7 +155,7 @@
       "_template": "costCompare",
       "tone": "dark",
       "heading": "What it costs to finish",
-      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn. The credentials differ too: a bachelor's degree, or our Foundations Certificate plus two years of real work. College figures are four years of 2026 to 2027 tuition: the average of Taylor, Indiana Wesleyan and Anderson, and College Board's national in-state average for public schools.",
+      "body": "Two years for our Foundations Certificate, or four for a bachelor's degree. College totals use 2026 to 2027 tuition, averaged from College Board (public) and Taylor, Indiana Wesleyan and Anderson (private).",
       "items": [
         {
           "label": "Vertical Immersive",
@@ -232,7 +232,7 @@
           "photo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/c7fa2530-f984-43d1-9422-cdcf701a8d4a/shiloh.png"
         }
       ],
-      "body": "Students don't pick a major here. They test-drive careers in business, ministry, the arts, technology, healthcare, education and entrepreneurship through real work, then build a personalized five-year plan. You leave knowing where you're headed, with the skills to get there.",
+      "body": "Students don't pick a major here. They test-drive careers through real work, then build a personalized five-year plan.",
       "buttons": [
         {
           "label": "See career paths and graduate outcomes",
@@ -286,15 +286,15 @@
       "items": [
         {
           "question": "Is Vertical Immersive a college degree?",
-          "answer": "No, and we'd rather you hear that from us up front. Students who complete the two years earn our Foundations Certificate, plus a resume of real work, a portfolio and a professional network. See [our full answers on credentials and further school](/faq#program)."
+          "answer": "No, and we'd rather say so up front. Graduates earn our Foundations Certificate, plus paid work experience, a portfolio and a professional network. More on [credentials and further school](/faq#program)."
         },
         {
           "question": "Do I have to find my own apprenticeship?",
-          "answer": "Yes, with our help, and that's on purpose. You'll learn to network, research and land the role yourself, with mentoring and tools from our team the whole way. Owning that search is a skill you'll use for the rest of your career."
+          "answer": "Yes, with our help, and that's on purpose. You'll network, research and land the role yourself, with mentoring and tools from our team. That skill lasts a whole career."
         },
         {
           "question": "Can students work and earn money?",
-          "answer": "Yes. Class schedules let students work up to 25 hours a week outside first-year programming, and year-one part-time work typically pays $5,000 to $11,000. In year two, students who secure a 32-hour-a-week paid apprenticeship have an estimated take-home of $12,000 to $19,000, which can offset most or all of tuition."
+          "answer": "Yes. First-year students can work up to 25 hours a week outside the program, typically earning $5,000 to $11,000.\n\nIn year two, students who secure a 32-hour-a-week paid apprenticeship take home an estimated $12,000 to $19,000, which can offset most or all of tuition."
         }
       ],
       "buttons": [

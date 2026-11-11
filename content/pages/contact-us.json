@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Request information",
-      "body": "Ask a question, set up a virtual admissions interview or request a tour time outside our regular schedule. Send the form and our team will follow up. Prefer email? Write to explore@thevertical.life. Our campus is at 10330 N Meridian St, Suite 300, Carmel, Indiana.",
+      "body": "Ask a question, set up a virtual interview or request a tour outside our regular times, and our team will follow up. Prefer email? Write to explore@thevertical.life.",
       "buttons": [
         {
           "label": "Schedule a tour",
@@ -32,7 +32,7 @@
       "kind": "booking",
       "widgetId": "bRSECyBy5dQQeP0EULtF",
       "height": 900,
-      "body": "Tours run 45 minutes, generally Thursdays between 10am and 2pm, at our campus in Carmel. You'll meet one or more of our staff, such as Brian Wheeler (Chief Vision Officer), Kaitlyn Smith (Chief Operations Officer) or Shelby Cadwell (Ambassador of Homeschool)."
+      "body": "Tours run 45 minutes, generally Thursdays between 10am and 2pm, at 10330 N Meridian St, Suite 300, Carmel. You'll meet staff like Brian Wheeler, Kaitlyn Smith or Shelby Cadwell."
     }
   ]
 }

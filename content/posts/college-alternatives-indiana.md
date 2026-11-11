@@ -17,7 +17,9 @@ faqs:
     answer: "Yes. Registered apprenticeships are paid jobs with training built in, the military pays you while you train, and some programs, including Vertical Immersive, include paid apprenticeships. At Vertical Immersive, second-year students have the opportunity to secure a 32-hour-a-week paid apprenticeship, which they find themselves with coaching from our team."
 ---
 
-If you're weighing your options after high school in Indiana, here's the short answer. Beyond a four-year degree, your main options are community college at Ivy Tech, trade school and registered apprenticeships, the military, going straight to work, and two-year immersive programs like Vertical Immersive. None of them is automatically better than a four-year degree. The right choice depends on what your career requires, how you learn best and how much responsibility you're ready to carry right now.
+If you're weighing your options after high school in Indiana, here's the short answer. Beyond a four-year degree, your main options are community college at Ivy Tech, trade school and registered apprenticeships, the military, going straight to work, and two-year immersive programs like Vertical Immersive.
+
+None of them is automatically better than a four-year degree. The right choice depends on what your career requires, how you learn best and how much responsibility you're ready to carry right now.
 
 You're also not the odd one out for asking. Fewer than 52% of Indiana's Class of 2023 went directly to college, [according to state data reported by the Indiana Capital Chronicle](https://indianacapitalchronicle.com/2025/07/24/indianas-college-going-rate-drops-again-dipping-to-51-7/). Plenty of capable classmates are weighing the same question. Here's a fair look at every option, the four-year route included.
 

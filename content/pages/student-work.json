@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Real work, starting first semester",
-      "body": "You don't have to wait until graduation to do work that matters. Our students serve real clients and ship real deliverables, and many of them earn real paychecks before they're done.",
+      "body": "You don't have to wait until graduation to do work that matters. Our students serve real clients, and many earn real paychecks before they're done.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "buttons": [
         {
@@ -19,7 +19,7 @@
     {
       "_template": "imageText",
       "heading": "The fall nonprofit capstone",
-      "body": "For 10 weeks, you'll work on a team that crosses disciplines to plan and deliver **real projects for real clients**. First- and second-year students work side by side. You'll meet with clients, build a strategy and deliver the work: videos, logos, websites, marketing collateral, sales processes and social media content.\n\nWhatever field you're headed for, the capstone builds character and self-awareness, gives you practice leading, and hands you business experience you can point to.",
+      "body": "For 10 weeks, first- and second-year students work side by side on cross-discipline teams to deliver **real projects for real clients**.\n\nYou'll meet with clients, build a strategy and deliver the work: videos, logos, websites, marketing collateral, sales processes and social media content.\n\nWhatever field you're headed for, the capstone builds character and self-awareness, gives you practice leading, and hands you business experience you can point to.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/0bd9b291-8f63-4c40-88a9-d3bc73fb65c1/PXL_20241120_142035378.MP.jpg",
       "imageAlt": "Students presenting to a seated audience in a conference room",
       "imageSide": "right",
@@ -44,7 +44,7 @@
         },
         {
           "title": "SoundPointe Music Academy",
-          "body": "SoundPointe is a Christian music academy that helps students grow in skill and spirit. Our students built them a new website that shows off its values, programs and registration. They also designed a new logo and collateral and produced a short video.",
+          "body": "SoundPointe is a Christian music academy that helps students grow in skill and spirit. Our students built its new website, designed a new logo and collateral, and produced a short video.",
           "linkLabel": "Watch the presentation",
           "linkHref": "https://www.youtube.com/watch?v=V0f_DPEiNpg"
         },
@@ -54,14 +54,14 @@
         },
         {
           "title": "Vertical Life",
-          "body": "Vertical Life is a network of Kingdom-minded businesses and nonprofits, and our program is part of it. Students built its website: what it is, what it values, its mission and how you can get involved."
+          "body": "Vertical Life is a network of Kingdom-minded businesses and nonprofits, and our program is part of it. Students built its website."
         }
       ]
     },
     {
       "_template": "imageText",
       "heading": "Capstone spotlight: Sophia",
-      "body": "In the spring semester of your first year, you'll explore your interests and work to uncover your calling. On Capstone Day you present what you've learned about yourself and share your five-year plan.\n\nSophia went further. She created a professional-level portfolio piece: an immersive, story-driven wall installation that now lives inside our building. The project turned an idea into professional-level work and pointed her toward 3D design and themed entertainment, with her work anchored in purpose and faith.\n\nThen she took a **paid apprenticeship** with us and finished 2 more interactive wall designs.",
+      "body": "In the spring of your first year, you'll explore your interests and work to uncover your calling. On Capstone Day, you present what you've learned and share your five-year plan.\n\nSophia went further. She created a professional-level portfolio piece: an immersive, story-driven wall installation that now lives inside our building.\n\nThe project pointed her toward 3D design and themed entertainment, with her work anchored in purpose and faith.\n\nThen she took a **paid apprenticeship** with us and finished 2 more interactive wall designs.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "imageAlt": "Vertical Immersive students together at the Vertical Immersive campus",
       "imageSide": "left",
@@ -76,7 +76,7 @@
     {
       "_template": "cards",
       "heading": "Paid apprenticeships you secure yourself",
-      "body": "In year two, you have the opportunity to secure a paid apprenticeship in the field you're interested in. We'll coach you and connect you with professionals. You own the outreach and set up your own interviews, which is good practice for the rest of your career.",
+      "body": "In year two, you have the opportunity to secure a paid apprenticeship in your field. We coach you and connect you with professionals, but you own the outreach and interviews.",
       "tone": "sand",
       "items": [
         {

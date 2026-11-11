@@ -6,7 +6,7 @@
     {
       "_template": "hero",
       "headline": "Book a tour",
-      "body": "Come see Vertical Immersive in person. You'll spend 45 minutes with one or more of our staff, usually on a Thursday between 10am and 2pm, at 10330 N Meridian St, Suite 300, in Carmel, just off I-465 and Meridian St. Bring your parents and your hardest questions. Your admissions interview can usually happen during the visit, so you'll leave knowing your next step.",
+      "body": "You'll spend 45 minutes with our staff at 10330 N Meridian St, Suite 300, in Carmel, usually Thursdays between 10am and 2pm. Bring your parents and your hardest questions.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg"
     },
     {
@@ -15,7 +15,7 @@
       "kind": "booking",
       "widgetId": "bRSECyBy5dQQeP0EULtF",
       "height": 900,
-      "body": "Don't see a time that works? Email explore@thevertical.life or use our contact form to request another time."
+      "body": "Your admissions interview usually happens during the tour. If you don't see a time that works, email explore@thevertical.life or use our contact form."
     },
     {
       "_template": "steps",

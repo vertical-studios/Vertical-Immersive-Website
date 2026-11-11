@@ -33,7 +33,9 @@ Instead of generic lines like "I'm a hard worker" or "I'm good with people," an 
 
 **Concrete proof points change how employers see a candidate.** Instead of potential that may or may not turn into results, they see demonstrated capability, which lowers their hiring risk.
 
-Immersive graduates can also tell a coherent story of growth. They can show a progression from simple to complex responsibilities, how they handled challenges and how they learned in real environments. They can connect their experience directly to a job's requirements. And because they have worked with real clients and completed apprenticeships with real businesses, they often have professional references ready.
+Immersive graduates can also tell a coherent story of growth: a progression from simple to complex responsibilities, how they handled challenges and what they learned in real environments. They can connect that experience directly to a job's requirements.
+
+And because they have worked with real clients and completed apprenticeships with real businesses, they often have professional references ready.
 
 ## The portfolio that speaks louder than words
 

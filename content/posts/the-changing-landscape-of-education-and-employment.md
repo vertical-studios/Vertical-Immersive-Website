@@ -14,7 +14,9 @@ New jobs keep emerging, and the requirements for success change faster than many
 
 ## Why employers care about experience
 
-Employers are recognizing a simple truth: practical skills and experience often matter as much as a degree when it comes to getting the job done. They are looking for self-starters who can contribute quickly, problem-solvers who adapt on the fly and people who bring fresh perspectives to the table. That shift lines up well with an immersive, faith-based approach to work and purpose.
+Employers are recognizing a simple truth: practical skills and experience often matter as much as a degree when it comes to getting the job done.
+
+They're looking for self-starters who can contribute quickly, problem-solvers who adapt on the fly and people who bring fresh perspectives. That shift lines up well with an immersive, faith-based approach to work and purpose.
 
 Picture your child walking into a job interview with more than a piece of paper. They bring real-world skills, hands-on experience and the confidence to take on new challenges. And they are not carrying thousands of dollars of school debt. That is not a pipe dream. It can be your child's reality.
 
@@ -28,7 +30,9 @@ This is where immersive learning programs like the [Vertical Immersive program](
 
 ## Work as worship
 
-For Christians, this changing landscape fits our understanding of work as worship. When we develop our God-given talents and apply them with excellence, we glorify our Creator and love our neighbors well. Building skills is not only about landing a job. It is about stewarding the gifts we have been given and using them to serve others. In a fast-changing world, a faith-fueled commitment to lifelong learning matters more than ever.
+For Christians, this changing landscape fits our understanding of work as worship. When we develop our God-given talents and apply them with excellence, we glorify our Creator and love our neighbors well.
+
+Building skills is not only about landing a job. It is about stewarding the gifts we have been given and using them to serve others. In a fast-changing world, a faith-fueled commitment to lifelong learning matters more than ever.
 
 You can prepare your children not just for a job, but for a purpose-driven career that glorifies God and makes a real difference.
 

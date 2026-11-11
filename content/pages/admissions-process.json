@@ -28,7 +28,7 @@
       "items": [
         {
           "title": "Tour and interview",
-          "body": "[Book a tour](/tour) or, if you can't visit, [contact us](/contact-us) for a virtual interview. You'll learn about the program, meet staff and ask your questions. The interview usually happens during your tour: we'll talk about your goals, your background and what your time here might look like.",
+          "body": "[Book a tour](/tour) or, if you can't visit, [contact us](/contact-us) for a virtual interview. The interview usually happens on your tour, where we'll talk about your goals and background.",
           "eyebrow": "Step 1"
         },
         {
@@ -49,7 +49,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students working together",
       "imageSide": "right",
-      "body": "This program asks a lot. You'll do hard things, carry real responsibility and step well outside your comfort zone. The rewards: confidence, a clear sense of purpose and calling, and deep friendships with peers. It's built for young adults who:",
+      "body": "This program asks a lot. You'll do hard things, carry real responsibility and step well outside your comfort zone.\n\nThe rewards: confidence, a clear sense of calling and deep friendships with peers. It's built for young adults who:",
       "bullets": [
         "Want responsibility, not lectures",
         "Are ready to take ownership of their future",
@@ -107,11 +107,11 @@
       "items": [
         {
           "question": "How do I apply?",
-          "answer": "Three steps: 1) tour and interview, in person or virtually, 2) fill out an application, and 3) enroll for classes. Your interview usually happens during your tour, and acceptance letters go out by email. Start by [booking a tour](/tour)."
+          "answer": "Three steps: tour and interview (in person or virtually), apply, then enroll. The interview usually happens on your tour, and acceptance letters come by email. Start by [booking a tour](/tour)."
         },
         {
           "question": "Who is Vertical Immersive for?",
-          "answer": "Young adults finishing high school, or recently graduated, who want responsibility, not lectures. They're ready to do real work for real clients, present a capstone every semester, pursue a paid apprenticeship and grow in their faith. Homeschool, public school and private school grads are all welcome."
+          "answer": "Young adults finishing or just out of high school who want responsibility, not lectures, and a deeper faith. Homeschool, public and private school grads are all welcome."
         },
         {
           "question": "Can I interview virtually?",

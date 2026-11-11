@@ -19,15 +19,21 @@ faqs:
 
 ## Why this actually matters for your future
 
-Imagine walking into a gym, sitting on the bench press and letting a robot lift the weight for you. Sure, the bar goes up, but your muscles stay soft. AI can be that robot. It will crank out answers, essays and even code in seconds, but if you never feel the mental burn, the parts of your brain that handle problem solving and creativity don't get stronger.
+Imagine walking into a gym, sitting on the bench press and letting a robot lift the weight for you. Sure, the bar goes up, but your muscles stay soft.
 
-Fast-forward a few years. Employers want people who can think analytically, come up with new ideas and bounce back when plans change. Routine, copy-and-paste work is already being handed to AI. **If all you practice is asking a chatbot to do the heavy lifting, you're training to compete with the machine on its own turf.** That's a game you can't win.
+AI can be that robot. It will crank out answers, essays and even code in seconds, but if you never feel the mental burn, the parts of your brain that handle problem solving and creativity don't get stronger.
+
+Fast-forward a few years. Employers want people who can think analytically, come up with new ideas and bounce back when plans change. Routine, copy-and-paste work is already being handed to AI.
+
+**If all you practice is asking a chatbot to do the heavy lifting, you're training to compete with the machine on its own turf.** That's a game you can't win.
 
 **What about AI from a faith perspective?** Think stewardship. Whether you're coding, writing or prototyping a new skateboard rack, work is worship: we're called to bring our best, not crank out mediocre work because a bot made it easy. Technology is a gift, a tool that reflects the creativity God gave us. The goal is to steward it well, using AI to serve others better and make our work more intentional, not to cut corners.
 
 ## Never ask AI to do something you couldn't do halfway decently yourself
 
-It's tempting to think AI can instantly level up your skills on a topic you know nothing about. **Beware.** If you don't understand the basics of a task, whether that's drafting a business email or balancing a chemical equation, you can't judge whether AI's answer is helpful, partly right or flat-out wrong. It's like sitting in a first-class seat and assuming you're now qualified to fly the plane. You saw the fancy controls, but you don't know what any of them do.
+It's tempting to think AI can instantly level up your skills on a topic you know nothing about. **Beware.** If you don't understand the basics of a task, like drafting a business email or balancing a chemical equation, you can't judge whether AI's answer is helpful, partly right or flat-out wrong.
+
+It's like sitting in a first-class seat and assuming you're now qualified to fly the plane. You saw the fancy controls, but you don't know what any of them do.
 
 **Ever heard of the Dunning-Kruger effect?** It's a cognitive bias where people with little knowledge in an area overestimate their competence. You don't know how little you know, so you think you're an expert. It shows up with AI when you lack the expertise to spot errors or subtle flaws, and you can't tell whether a confident, well-written answer is brilliant or plain wrong. You may assume it's correct because AI is great at writing things that *sound* right. You become, in the words of Kruger and Dunning's [1999 paper](https://pubmed.ncbi.nlm.nih.gov/10626367/), "unskilled and unaware of it." You can't judge information you don't understand, and you can't give the AI the right feedback to improve it. And never assume AI's answer is the best one. There's usually plenty of room for improvement, however impressive it looks at first.
 
@@ -37,7 +43,9 @@ Students who use AI as a shortcut right now are training themselves to be easily
 
 ## Don't be the average AI user. Become a savvy AI editor
 
-Large language models (LLMs, the kind of AI built for writing tasks) are confidence machines. They write with perfect grammar even when they invent fake court cases, cite bogus journal articles, tell you to eat rocks or suggest glue as a pizza tip. **Fluent text is not the same as true text.** LLMs aren't databases of facts. They are statistical text engines designed to predict plausible words, not necessarily to tell the truth, even when they cite sources.
+Large language models (LLMs, the kind of AI built for writing tasks) are confidence machines. They write with perfect grammar even when they invent fake court cases, cite bogus journal articles, tell you to eat rocks or suggest glue as a pizza tip.
+
+**Fluent text is not the same as true text.** LLMs aren't databases of facts. They are statistical text engines designed to predict plausible words, not necessarily to tell the truth, even when they cite sources.
 
 **That's why you are the most important part of the equation.** Your brain, your experience and your ability to evaluate information are what make the tool work.
 

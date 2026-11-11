@@ -48,7 +48,9 @@ Internships are great for exploration and networking. They're often shorter and 
 
 ### Do internships have to be paid?
 
-Not always. The U.S. Department of Labor's [Fact Sheet #71](https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships) explains that courts use a "primary beneficiary test" to decide whether an intern at a for-profit company is actually an employee under the Fair Labor Standards Act. The test looks at the economic reality of the relationship: who benefits more, the intern or the employer? If the employer is the primary beneficiary, the intern is likely an employee who must be paid.
+Not always. The U.S. Department of Labor's [Fact Sheet #71](https://www.dol.gov/agencies/whd/fact-sheets/71-flsa-internships) explains that courts use a "primary beneficiary test" to decide whether an intern at a for-profit company is actually an employee under the Fair Labor Standards Act.
+
+The test looks at the economic reality of the relationship: who benefits more, the intern or the employer? If the employer is the primary beneficiary, the intern is likely an employee who must be paid.
 
 In practice, this means an unpaid internship should be genuinely educational. If you're offered an unpaid "internship" that's really a regular employee's job, treat it as a warning sign.
 
@@ -115,7 +117,9 @@ In **year one**, students take classes Tuesday through Friday, work with real cl
 
 In **year two**, students have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays. Our [tuition page](/tuition) lists estimated take-home pay of $12,000 to $19,000 for that year.
 
-The apprenticeship isn't handed out. Students find their own through informational interviews, research and networking, with mentoring and tools from our team. That's on purpose: owning the search teaches you to network and spot opportunities, a skill you'll use for the rest of your career. Each apprenticeship starts with defined goals, which are reviewed at the midpoint and at the end, and the year closes with a capstone presentation on what the student learned.
+The apprenticeship isn't handed out. Students find their own through informational interviews, research and networking, with mentoring and tools from our team. That's on purpose: owning the search teaches you to network and spot opportunities, a skill you'll use for the rest of your career.
+
+Each apprenticeship starts with defined goals, reviewed at the midpoint and the end, and the year closes with a capstone presentation on what the student learned.
 
 Montana Paul landed her apprenticeship at Domi Agency Real Estate in Carmel and continued there full time after graduation. In her words: "I also found it completely on my own by networking, which made it nice to see the fruits of my hard work."
 

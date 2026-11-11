@@ -17,7 +17,9 @@ faqs:
     answer: "Often, yes. The [College Board](https://research.collegeboard.org/trends/college-pricing/highlights) puts average published tuition and fees for 2026 to 2027 at $4,210 for public two-year colleges (in-district), compared with $12,290 at public four-year schools (in-state). Confirm in writing which credits will transfer to the four-year school your student is aiming for, so savings are not lost to repeated courses."
 ---
 
-To graduate debt free, most families need four things working together: a lower total price, free money (scholarships and grants), steady income while the student learns, and low living costs. No single trick does it. The families who pull it off usually start planning in the junior or senior year of high school and treat school costs like any other big purchase: budgeted, cash-flowed and negotiated.
+To graduate debt free, most families need four things working together: a lower total price, free money (scholarships and grants), steady income while the student learns, and low living costs. No single trick does it.
+
+The families who pull it off usually start planning in the junior or senior year of high school and treat school costs like any other big purchase: budgeted, cash-flowed and negotiated.
 
 Here is a realistic plan, piece by piece.
 
@@ -104,7 +106,9 @@ A few honest caveats belong next to that math:
 
 Tuition is $12,000 a year. The program also lists an average net cost of about $4,500 a year, and notes that needs-based scholarships, studio work and apprenticeships lower the net cost for every student. According to the same page, 99% of students graduate debt free.
 
-The trade-off: Vertical Immersive is not a degree program. For students headed into careers that require a degree, it is not a replacement, though some graduates go on to further schooling like nursing or engineering later with a clearer plan. For students who want work experience and clarity first, it changes the debt equation substantially. You can read more about what students do each week on the [program overview](/vertical-immersive-program).
+The trade-off: Vertical Immersive is not a degree program. For careers that require a degree, it isn't a replacement, though some graduates go on to further schooling like nursing or engineering with a clearer plan.
+
+For students who want work experience and clarity first, it changes the debt equation. See what students do each week on the [program overview](/vertical-immersive-program).
 
 ## A sample debt-free checklist for families
 

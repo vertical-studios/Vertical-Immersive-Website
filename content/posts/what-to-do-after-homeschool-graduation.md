@@ -17,7 +17,9 @@ faqs:
     answer: "For many, yes. Homeschool families tend to appreciate the small classes, discipleship focus, flexible schedules and personalized five-year plans. Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. It isn't a degree program, so students who need a degree for their career plan for that as a later step."
 ---
 
-After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and where they'll be stretched most, not on how they were schooled. Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
+After homeschool graduation, your student has the same options as any other graduate: a four-year college, community college or dual credit, work, trade training, a gap year, or a structured program that blends learning and paid work. The right choice depends on their goals and where they'll be stretched most, not on how they were schooled.
+
+Whatever path they choose, start by getting the paperwork in order, because a clean transcript opens almost every door.
 
 Homeschool families tend to think carefully about what comes next. You've spent years shaping your student's education around who they are. Bring that same intentionality to the step after graduation. It pays off.
 
@@ -53,7 +55,9 @@ Visit each school's admissions website and look for a homeschool page. If there 
 
 ### Federal aid for homeschool graduates
 
-You may be wondering whether homeschooling affects financial aid. It's one of the most common questions we hear. According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement for federal aid. Schools must participate in federal aid programs for that to apply, so confirm with each one you're considering.
+You may be wondering whether homeschooling affects financial aid. It's one of the most common questions we hear.
+
+According to [Federal Student Aid](https://studentaid.gov/understand-aid/eligibility/requirements), completing a high school education in a homeschool setting approved under state law is one of the ways to meet the basic education requirement for federal aid. Schools must participate in federal aid programs for that to apply, so confirm with each one you're considering.
 
 ## What about dual credit and community college?
 

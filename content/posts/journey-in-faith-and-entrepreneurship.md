@@ -16,10 +16,14 @@ Brian talks about his path from owning a wealth management company, to acquiring
 
 ## Work as worship
 
-Brian explains how his business life and his spiritual life are intertwined. He sees his work as a form of worship, and he lets his faith direct his business decisions. He describes taking over the educational program and reshaping it around real-world application and entrepreneurship instead of conventional classroom instruction. You can see what that looks like today on our [program overview](/vertical-immersive-program).
+Brian explains how his business life and his spiritual life are intertwined. He sees his work as a form of worship, and he lets his faith direct his business decisions.
+
+He describes taking over the educational program and reshaping it around real-world application and entrepreneurship instead of conventional classroom instruction. See what that looks like today on our [program overview](/vertical-immersive-program).
 
 ## Following God's lead
 
-This is a story about entrepreneurial success, and also about listening to God's leading and making faith-driven choices that might look unconventional to others. Brian's story is an example of faith, career and personal growth working together. If you are wrestling with the same questions, our guide on [how to find your calling as a Christian young adult](/blog/how-to-find-your-calling-as-a-christian-young-adult) is a good next read.
+This is a story about entrepreneurial success, and also about listening to God's leading and making faith-driven choices that might look unconventional to others. Brian's story is an example of faith, career and personal growth working together.
+
+If you're wrestling with the same questions, our guide on [how to find your calling as a Christian young adult](/blog/how-to-find-your-calling-as-a-christian-young-adult) is a good next read.
 
 Want to see the immersive learning environment for yourself? [Schedule a tour](/tour).
