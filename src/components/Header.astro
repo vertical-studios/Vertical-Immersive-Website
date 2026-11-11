@@ -111,7 +111,7 @@ const logo =
     background: var(--ink); color: var(--paper);
     border-bottom: 3px solid var(--green);
   }
-  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 88px; gap: 24px; width: min(1360px, 100% - 2 * var(--gutter)); }
+  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 88px; gap: 24px; width: min(var(--wrap), 100% - 2 * var(--gutter)); }
   .logo img { width: 250px; height: auto; }
   @media (min-width: 1361px) and (max-width: 1500px) { .site-header .group-btn, .site-header .top-link { font-size: 1.38rem; padding-inline: 7px; } .logo img { width: 220px; } }
   nav { display: flex; align-items: center; gap: 20px; }
@@ -143,7 +143,7 @@ const logo =
   .drop.mega.mega { display: none; grid-template-columns: repeat(var(--cols), minmax(230px, 1fr)); }
   .group-btn[aria-expanded="true"] + .drop.mega { display: grid; }
   .sec + .sec { border-left: 1px solid var(--line-on-dark); }
-  .sec-h { margin: 0 20px 8px; padding-bottom: 8px; border-bottom: 2px solid var(--green); color: var(--green); font: 600 1.15rem/1 var(--font-display); letter-spacing: 0.04em; text-transform: uppercase; }
+  .sec-h { margin: 0 20px 8px; padding-bottom: 8px; border-bottom: 2px solid var(--green); color: var(--green); font: 600 1.35rem/1 var(--font-display); text-transform: capitalize; }
   .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 400 1.45rem/1.15 var(--font-display); text-transform: capitalize; }
   .drop a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
   .nav-cta { padding: 0.85em 1.3em; font-size: 0.88rem; white-space: nowrap; }

@@ -286,8 +286,6 @@ const costCompare: Template = {
       ui: { itemProps: (i: any) => ({ label: i?.barLabel || "Bar" }) },
       fields: [
         { type: "string", name: "barLabel", nameOverride: "label", label: "Label", required: true },
-        { type: "string", name: "sublabel", label: "Popup headline (shown on hover or tap)" },
-        { type: "string", name: "note", label: "Popup detail, e.g. source (shown on hover or tap)", ui: { component: "textarea" } },
         { type: "number", name: "amount", nameOverride: "value", label: "Value (number, e.g. 24000)", required: true },
         { type: "number", name: "valueMax", label: "Upper end of a range (optional, e.g. 120000)" },
         { type: "string", name: "display", label: "Text shown when finished (e.g. $80,000 to $120,000+)", required: true },

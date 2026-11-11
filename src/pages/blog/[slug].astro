@@ -89,7 +89,7 @@ if (d.faqs?.length) {
         <h1>{d.title}</h1>
         <p class="dek">{d.description}</p>
         <p class="meta">
-          <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time> · {readingTime(post.body)} min read · {d.author}
+          <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time>, {readingTime(post.body)} min read, by {d.author}
         </p>
       </div>
     </header>

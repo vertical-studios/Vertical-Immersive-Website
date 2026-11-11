@@ -9,9 +9,9 @@ const { text, reference } = Astro.props;
 </section>
 
 <style>
-  .verse { background: var(--paper); text-align: center; }
-  figure { margin-inline: auto; max-width: 900px; }
-  blockquote { margin: 0; font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.4; font-style: italic; text-wrap: balance; }
-  figcaption { margin-top: 20px; font-family: var(--font-display); font-size: 1.6rem; letter-spacing: 0.06em; }
-  figcaption::before { content: ""; display: block; width: 48px; height: 3px; background: var(--green); margin: 0 auto 16px; }
+  /* The site's one big type moment: a quote set large in Bebas, on the shared left edge. */
+  .verse { background: var(--paper); }
+  figure { margin-block: 0; }
+  blockquote { margin: 0; max-width: 34ch; font: 400 clamp(2rem, 4.2vw, 3.3rem)/1.08 var(--font-display); text-wrap: balance; }
+  figcaption { margin-top: 22px; padding-top: 14px; border-top: 3px solid var(--green); display: inline-block; font-weight: 600; font-size: 1.05rem; }
 </style>

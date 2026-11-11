@@ -25,7 +25,7 @@
   --font-display: "bebas-neue-pro", "Arial Narrow", sans-serif;
   --font-body: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --wrap: 1180px;
+  --wrap: 1280px;
   --gutter: clamp(16px, 4vw, 40px);
   --section: clamp(48px, 6.5vw, 88px);
   --radius: 3px;
@@ -76,14 +76,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .section { padding-block: var(--section); }
 /* Two white sections in a row share one gap instead of stacking two. */
 .bg-white + .bg-white { padding-top: calc(var(--section) * 0.25); }
-.eyebrow {
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.14em;
-  font-size: 0.8rem;
-  color: var(--green);
-  margin-bottom: 1rem;
-}
+.eyebrow { font-weight: 600; font-size: 1rem; color: var(--green); margin-bottom: 0.8rem; }
 .lede { font-size: clamp(1.1rem, 1.6vw, 1.3rem); max-width: 60ch; }
 .prose ul { padding-left: 1.2em; }
 .prose li { margin-bottom: 0.35em; }
@@ -98,16 +91,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 2rem; }
 .btn {
-  display: inline-flex; align-items: center; gap: 0.5em;
-  min-height: 44px;
-  padding: 0.95em 1.6em;
-  font-weight: 700; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase;
+  display: inline-flex; align-items: center;
+  min-height: 48px;
+  padding: 0.55em 1.05em 0.45em;
+  font: 600 1.45rem/1 var(--font-display); letter-spacing: 0.01em;
   text-decoration: none;
   border-radius: var(--radius);
   border: 2px solid var(--green);
-  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
-.btn:hover { transform: translateY(-2px); }
 .btn-primary { background: var(--green); color: var(--ink); }
 .btn-primary:hover { background: var(--green-medium); border-color: var(--green-medium); }
 .btn-secondary { background: transparent; color: currentColor; border-color: currentColor; }
@@ -133,6 +125,8 @@ p { margin: 0 0 1em; text-wrap: pretty; }
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-  .btn:hover { transform: none; }
 }
 
+
+/* Comfortable line length for running text, whatever the section width. */
+.prose p, .prose ul, .prose ol { max-width: 70ch; }

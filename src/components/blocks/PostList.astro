@@ -9,7 +9,7 @@ const posts = (await getPosts()).filter((p) => !category || p.data.category === 
     <div class="wrap">
       <div class="head">
         {heading && <h2>{heading}</h2>}
-        <a class="all" href="/blog">All articles &rarr;</a>
+        <a class="all" href="/blog">All articles</a>
       </div>
       <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
     </div>
