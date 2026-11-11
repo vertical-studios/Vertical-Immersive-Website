@@ -1,24 +1,25 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 const { heading, body, items = [], buttons, tone = "dark" } = Astro.props;
 const max = Math.max(1, ...items.map((i: any) => Number(i.valueMax || i.value) || 0));
 const pct = (n: any) => Math.max(2, Math.round(((Number(n) || 0) / max) * 1000) / 10);
 ---
-<section class:list={["section cost", tone, { "on-dark": tone === "dark", "bg-white": tone === "light" }]} data-cost>
+<section class:list={["section cost", tone, { "on-dark": tone === "dark", "bg-white": tone === "light" }]} data-cost data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    {heading && <h2>{heading}</h2>}
-    {body && <p class="lede">{body}</p>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+    {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     <ul class="bars">
       {items.map((it: any, i: number) => (
-        <li class:list={["row", { accent: it.accent }]} style={`--d:${i * 140}ms`}>
+        <li class:list={["row", { accent: it.accent }]} style={`--d:${i * 140}ms`} data-tina-field={tf(it)}>
           <div class="label">
-            <strong>{it.label}</strong>
+            <strong data-tina-field={tf(it, "barLabel")}>{it.label}</strong>
           </div>
           <div class="track" aria-hidden="true">
             {it.valueMax && <span class="range" style={`width:${pct(it.valueMax)}%`} />}
             <span class="fill" style={`width:${pct(it.value)}%`} />
           </div>
-          <div class="value" data-count={it.value} data-prefix={it.prefix ?? "$"} data-suffix={it.suffix ?? ""}>{it.display}</div>
+          <div class="value" data-tina-field={tf(it, "display")} data-count={it.value} data-prefix={it.prefix ?? "$"} data-suffix={it.suffix ?? ""}>{it.display}</div>
         </li>
       ))}
     </ul>

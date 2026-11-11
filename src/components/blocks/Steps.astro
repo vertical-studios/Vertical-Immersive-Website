@@ -1,13 +1,14 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 const { heading, items = [], buttons } = Astro.props;
 ---
-<section class="section steps">
+<section class="section steps" data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    {heading && <h2>{heading}</h2>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
     <ol>
       {items?.map((t: string, i: number) => (
-        <li><span class="n">{String(i + 1).padStart(2, "0")}</span><p>{t}</p></li>
+        <li><span class="n">{String(i + 1).padStart(2, "0")}</span><p data-tina-field={tf(Astro.props, "stepItems", i)}>{t}</p></li>
       ))}
     </ol>
     <Buttons buttons={buttons} />

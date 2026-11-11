@@ -1,21 +1,22 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { sized } from "../../lib/img";
 const { heading, body, items = [], buttons } = Astro.props;
 ---
-<section class="section people on-dark">
+<section class="section people on-dark" data-tina-field={tf(Astro.props)}>
   <div class="wrap">
     <div class="head">
-      {heading && <h2>{heading}</h2>}
-      {body && <p class="lede">{body}</p>}
+      {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+      {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     </div>
     <ul class="grid">
       {items?.map((p: any) => (
-        <li>
-          {p.photo && <img src={sized(p.photo, 500)} alt={p.name ? `${p.name}, ${p.caption}` : p.caption} loading="lazy" width="400" height="400" />}
+        <li data-tina-field={tf(p)}>
+          {p.photo && <img data-tina-field={tf(p, "photo")} src={sized(p.photo, 500)} alt={p.name ? `${p.name}, ${p.caption}` : p.caption} loading="lazy" width="400" height="400" />}
           <div class="cap">
-            {p.name && <strong>{p.name}</strong>}
-            <span>{p.caption}</span>
+            {p.name && <strong data-tina-field={tf(p, "name")}>{p.name}</strong>}
+            <span data-tina-field={tf(p, "caption")}>{p.caption}</span>
           </div>
         </li>
       ))}

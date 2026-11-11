@@ -1,7 +1,10 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import Base from "../layouts/Base.astro";
-import BlockRenderer from "../components/BlockRenderer.astro";
+import TinaIsland from "@tinacms/astro/TinaIsland.astro";
+import PageBody from "../components/islands/PageBody.astro";
+import { getPage, toBlocks } from "../lib/tina";
+import { islands } from "../lib/islands";
 import { plainText } from "../lib/richtext";
 import { sized } from "../lib/img";
 
@@ -16,6 +19,11 @@ export async function getStaticPaths() {
 const { page } = Astro.props as { page: any };
 const settings = (await getEntry("settings", "site"))!.data as any;
 const isHome = !Astro.params.slug;
+const slug = (Astro.params.slug as string | undefined) || "home";
+// Sections come through Tina so each element carries its click-to-edit tag.
+// The file data is the fallback if Tina returns nothing.
+const fromTina = toBlocks((await getPage(slug)).data?.page);
+const sections = fromTina.length ? fromTina : page.blocks || [];
 const SITE = "https://verticalimmersive.life";
 const blocks: any[] = page.blocks || [];
 const faqItems = blocks.filter((b) => b._template === "faq").flatMap((b) => b.items || []);
@@ -92,5 +100,7 @@ if (faqItems.length) {
   schema={schema}
   image={heroImage ? sized(heroImage, 1500) : undefined}
 >
-  <BlockRenderer blocks={page.blocks} />
+  <TinaIsland name="page" wrapper={islands.page.wrapper} params={{ slug }} primary>
+    <PageBody blocks={sections} />
+  </TinaIsland>
 </Base>

@@ -1,10 +1,11 @@
 ---
+import { tf } from "../../lib/tina";
 const { items = [] } = Astro.props;
 ---
-<section class="stats on-dark" data-stats>
+<section class="stats on-dark" data-stats data-tina-field={tf(Astro.props)}>
   <ul class="wrap">
     {items?.map((s: any) => (
-      <li><strong aria-hidden="true">{s.value}</strong><span class="sr-only">{s.value}</span><span>{s.label}</span></li>
+      <li data-tina-field={tf(s)}><strong aria-hidden="true" data-tina-field={tf(s, "value")}>{s.value}</strong><span class="sr-only">{s.value}</span><span data-tina-field={tf(s, "label")}>{s.label}</span></li>
     ))}
   </ul>
 </section>

@@ -1,21 +1,22 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { richText } from "../../lib/richtext";
 import { sized, srcset } from "../../lib/img";
 const { heading, body, bullets = [], image, imageAlt, imageSide = "right", buttons } = Astro.props;
 ---
-<section class="section it bg-white">
+<section class="section it bg-white" data-tina-field={tf(Astro.props)}>
   <div class:list={["wrap grid", { flip: imageSide === "left" }]}>
     <div class="copy">
-      {heading && <h2>{heading}</h2>}
-      {body && <div class="prose" set:html={richText(body)} />}
+      {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+      {body && <div class="prose" data-tina-field={tf(Astro.props, "richBody")} set:html={richText(body)} />}
       {bullets && bullets.length > 0 && (
-        <ul class="ticks">{bullets.map((b: string) => <li>{b}</li>)}</ul>
+        <ul class="ticks">{bullets.map((b: string, i: number) => <li data-tina-field={tf(Astro.props, "bullets", i)}>{b}</li>)}</ul>
       )}
       <Buttons buttons={buttons} />
     </div>
     {image && (
-      <figure class="media">
+      <figure class="media" data-tina-field={tf(Astro.props, "image")}>
         <img src={sized(image, 1500)} srcset={srcset(image)} sizes="(max-width: 860px) 100vw, 50vw" alt={imageAlt || ""} loading="lazy" />
       </figure>
     )}

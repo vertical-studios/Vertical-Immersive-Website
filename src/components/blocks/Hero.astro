@@ -1,14 +1,16 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { sized, srcset } from "../../lib/img";
 const { eyebrow, headline, body, image, buttons, index } = Astro.props;
 const first = index === 0;
 const Tag = first ? "h1" : "h2";
 ---
-<section class:list={["hero on-dark", { "has-img": image }]}>
+<section class:list={["hero on-dark", { "has-img": image }]} data-tina-field={tf(Astro.props)}>
   {image && (
     <img
       class="bg"
+      data-tina-field={tf(Astro.props, "image")}
       src={sized(image, 2500)}
       srcset={srcset(image)}
       sizes="100vw"
@@ -18,9 +20,9 @@ const Tag = first ? "h1" : "h2";
     />
   )}
   <div class="wrap inner">
-    {eyebrow && <p class="eyebrow">{eyebrow}</p>}
-    <Tag>{headline}</Tag>
-    {body && <p class="lede">{body}</p>}
+    {eyebrow && <p class="eyebrow" data-tina-field={tf(Astro.props, "eyebrow")}>{eyebrow}</p>}
+    <Tag data-tina-field={tf(Astro.props, "headline")}>{headline}</Tag>
+    {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     <Buttons buttons={buttons} />
   </div>
 </section>

@@ -1,13 +1,14 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { sized, srcset } from "../../lib/img";
 const { heading, body, image, buttons } = Astro.props;
 ---
-<section class="cta on-dark">
-  {image && <img class="bg" src={sized(image, 2500)} srcset={srcset(image)} sizes="100vw" alt="" loading="lazy" />}
+<section class="cta on-dark" data-tina-field={tf(Astro.props)}>
+  {image && <img class="bg" data-tina-field={tf(Astro.props, "image")} src={sized(image, 2500)} srcset={srcset(image)} sizes="100vw" alt="" loading="lazy" />}
   <div class="wrap inner">
-    {heading && <h2>{heading}</h2>}
-    {body && <p class="lede">{body}</p>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+    {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     <Buttons buttons={buttons} />
   </div>
 </section>

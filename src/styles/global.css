@@ -132,3 +132,6 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 
 /* Comfortable line length for running text, whatever the section width. */
 .prose p, .prose ul, .prose ol { max-width: 70ch; }
+
+/* TinaCMS editable-region wrapper: no box of its own, so layout is unchanged. */
+.tina-island { display: contents; }

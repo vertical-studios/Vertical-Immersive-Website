@@ -4,7 +4,6 @@
   "description": "",
   "scripts": {
     "dev": "tinacms dev -c \"astro dev\"",
-    "dev:site": "astro dev",
     "build": "node scripts/build.mjs",
     "preview": "astro preview"
   },
@@ -13,6 +12,9 @@
   "license": "ISC",
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.7",
+    "@astrojs/node": "^11.1.12",
+    "@astrojs/vercel": "^11.0.21",
+    "@tinacms/astro": "^0.8.0",
     "@tinacms/cli": "^4.0.5",
     "astro": "^7.4.8",
     "marked": "^18.1.3",

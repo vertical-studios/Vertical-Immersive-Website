@@ -1,17 +1,18 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { richText } from "../../lib/richtext";
-const { heading, body, items = [], buttons, anchor } = Astro.props;
+const { heading, body, items = [], buttons, anchor, faqField } = Astro.props;
 ---
-<section class="section faq bg-white" id={anchor || undefined}>
+<section class="section faq bg-white" id={anchor || undefined} data-tina-field={tf(Astro.props) || faqField}>
   <div class="wrap inner">
-    {heading && <h2>{heading}</h2>}
-    {body && <p class="lede">{body}</p>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+    {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     <div class="list">
       {items?.map((it: any) => (
-        <details>
-          <summary><span>{it.question}</span></summary>
-          <div class="answer prose" set:html={richText(it.answer)} />
+        <details data-tina-field={tf(it)}>
+          <summary><span data-tina-field={tf(it, "question")}>{it.question}</span></summary>
+          <div class="answer prose" data-tina-field={tf(it, "answer")} set:html={richText(it.answer)} />
         </details>
       ))}
     </div>

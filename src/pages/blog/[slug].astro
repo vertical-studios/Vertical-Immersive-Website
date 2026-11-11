@@ -2,9 +2,11 @@
 import { getEntry, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import PostCard from "../../components/PostCard.astro";
-import Faq from "../../components/blocks/Faq.astro";
-import { getPosts, postUrl, readingTime, formatDate, type Post } from "../../lib/posts";
-import { sized, srcset } from "../../lib/img";
+import TinaIsland from "@tinacms/astro/TinaIsland.astro";
+import PostArticle from "../../components/islands/PostArticle.astro";
+import { islands } from "../../lib/islands";
+import { getPosts, postUrl, type Post } from "../../lib/posts";
+import { sized } from "../../lib/img";
 import { plainText } from "../../lib/richtext";
 
 export async function getStaticPaths() {
@@ -83,28 +85,11 @@ if (d.faqs?.length) {
   ogType="article"
 >
   <article>
-    <header class="post-head on-dark">
-      <div class="wrap narrow">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog">Blog</a> <span aria-hidden="true">/</span> {d.category}</nav>
-        <h1>{d.title}</h1>
-        <p class="dek">{d.description}</p>
-        <p class="meta">
-          <time datetime={d.date.toISOString()}>{formatDate(d.date)}</time>, {readingTime(post.body)} min read, by {d.author}
-        </p>
-      </div>
-    </header>
-
-    {d.image && (
-      <figure class="cover wrap">
-        <img src={sized(d.image, 1500)} srcset={srcset(d.image)} sizes="(max-width: 1180px) 100vw, 1180px" alt={d.imageAlt || ""} width="1500" height="844" fetchpriority="high" />
-      </figure>
-    )}
-
-    <div class="wrap narrow section-sm">
-      <div class="article prose"><Content /></div>
-    </div>
-
-    {d.faqs?.length ? <Faq heading="Common questions" items={d.faqs} /> : null}
+    <TinaIsland name="post" wrapper={islands.post.wrapper} params={{ slug: post.id }} primary>
+      <PostArticle post={d} body={post.body}>
+        <Content slot="body" />
+      </PostArticle>
+    </TinaIsland>
 
     <aside class="next on-dark">
       <div class="wrap narrow">
@@ -130,25 +115,6 @@ if (d.faqs?.length) {
 
 <style>
   .narrow { max-width: 760px; }
-  .post-head { background: var(--ink); color: var(--paper); padding-block: clamp(64px, 9vw, 112px) clamp(40px, 5vw, 64px); }
-  .post-head h1 { font-size: clamp(2.6rem, 6vw, 4.5rem); }
-  .crumbs { font-size: 0.85rem; color: var(--muted-on-dark); margin-bottom: 18px; }
-  .crumbs a { color: var(--green); text-decoration: none; font-weight: 700; }
-  .dek { font-size: 1.2rem; color: var(--white); }
-  .meta { color: var(--muted-on-dark); font-size: 0.9rem; margin: 0; }
-  .cover { margin: -24px auto 0; }
-  .cover img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius); }
-  .section-sm { padding-block: clamp(40px, 6vw, 72px); }
-  .article { font-size: 1.12rem; line-height: 1.75; }
-  .article :global(h2) { font-size: clamp(2rem, 4vw, 2.7rem); margin-top: 1.6em; }
-  .article :global(h3) { font-size: 1.7rem; margin-top: 1.4em; }
-  .article :global(a) { color: var(--ink); text-decoration-color: var(--green-medium); text-decoration-thickness: 2px; text-underline-offset: 3px; }
-  .article :global(blockquote) { margin: 1.6em 0; padding: 4px 0 4px 22px; border-left: 4px solid var(--green); font-size: 1.25rem; font-style: italic; }
-  .article { overflow-wrap: break-word; }
-  .article :global(table) { width: 100%; border-collapse: collapse; margin: 1.5em 0; font-size: 0.98rem; }
-  .article :global(th), .article :global(td) { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  .article :global(th) { background: var(--black); color: var(--white); }
-  .article :global(li) { margin-bottom: 0.45em; }
   .next { background: var(--ink); color: var(--paper); padding-block: clamp(56px, 8vw, 96px); }
   .next .lede { color: var(--white); }
   .related { background: var(--paper); border-top: 1px solid var(--line); }

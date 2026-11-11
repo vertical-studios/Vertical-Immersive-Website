@@ -1,17 +1,18 @@
 ---
+import { tf } from "../../lib/tina";
 const { heading, leftTitle, leftNote, leftItems = [], rightTitle, rightNote, rightItems = [] } = Astro.props;
 ---
-<section class="section cmp bg-white">
+<section class="section cmp bg-white" data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    {heading && <h2 class="title">{heading}</h2>}
+    {heading && <h2 class="title" data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
     <div class="cols">
       <div class="col old">
-        <h3>{leftTitle} {leftNote && <span>({leftNote})</span>}</h3>
-        <ol>{leftItems?.map((t: string) => <li>{t}</li>)}</ol>
+        <h3><span data-tina-field={tf(Astro.props, "leftTitle")}>{leftTitle}</span> {leftNote && <span data-tina-field={tf(Astro.props, "leftNote")}>({leftNote})</span>}</h3>
+        <ol>{leftItems?.map((t: string, i: number) => <li data-tina-field={tf(Astro.props, "leftItems", i)}>{t}</li>)}</ol>
       </div>
       <div class="col new">
-        <h3>{rightTitle} {rightNote && <span>({rightNote})</span>}</h3>
-        <ol>{rightItems?.map((t: string) => <li>{t}</li>)}</ol>
+        <h3><span data-tina-field={tf(Astro.props, "rightTitle")}>{rightTitle}</span> {rightNote && <span data-tina-field={tf(Astro.props, "rightNote")}>({rightNote})</span>}</h3>
+        <ol>{rightItems?.map((t: string, i: number) => <li data-tina-field={tf(Astro.props, "rightItems", i)}>{t}</li>)}</ol>
       </div>
     </div>
   </div>

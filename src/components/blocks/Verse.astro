@@ -1,10 +1,11 @@
 ---
+import { tf } from "../../lib/tina";
 const { text, reference } = Astro.props;
 ---
-<section class="section verse bg-white">
+<section class="section verse bg-white" data-tina-field={tf(Astro.props)}>
   <figure class="wrap">
-    <blockquote>{text}</blockquote>
-    {reference && <figcaption>{reference}</figcaption>}
+    <blockquote data-tina-field={tf(Astro.props, "text")}>{text}</blockquote>
+    {reference && <figcaption data-tina-field={tf(Astro.props, "reference")}>{reference}</figcaption>}
   </figure>
 </section>
 

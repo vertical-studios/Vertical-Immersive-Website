@@ -1,20 +1,21 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { richText } from "../../lib/richtext";
 const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.props;
 ---
-<section class:list={["section cards", tone, { "on-dark": tone === "dark", "bg-white": tone === "light" }]} id={anchor || undefined}>
+<section class:list={["section cards", tone, { "on-dark": tone === "dark", "bg-white": tone === "light" }]} id={anchor || undefined} data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    {heading && <h2>{heading}</h2>}
-    {body && <p class="lede">{body}</p>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+    {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     <ul class:list={["grid", `n${Math.min(items?.length || 0, 4)}`]}>
       {items?.map((c: any) => (
-        <li class="card">
-          {c.eyebrow && <p class="kicker">{c.eyebrow}</p>}
-          <h3>{c.title}</h3>
-          {c.body && <div class="text prose" set:html={richText(c.body)} />}
+        <li class="card" data-tina-field={tf(c)}>
+          {c.eyebrow && <p class="kicker" data-tina-field={tf(c, "eyebrow")}>{c.eyebrow}</p>}
+          <h3 data-tina-field={tf(c, "title")}>{c.title}</h3>
+          {c.body && <div class="text prose" data-tina-field={tf(c, "body")} set:html={richText(c.body)} />}
           {c.linkHref && (
-            <a class="more" href={c.linkHref} {...(/^https?:/.test(c.linkHref) ? { target: "_blank", rel: "noopener" } : {})}>
+            <a class="more" data-tina-field={tf(c, "linkLabel")} href={c.linkHref} {...(/^https?:/.test(c.linkHref) ? { target: "_blank", rel: "noopener" } : {})}>
               {c.linkLabel || "Learn more"}
             </a>
           )}

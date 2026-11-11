@@ -369,7 +369,8 @@ export default defineConfig({
     process.env.VERCEL_GIT_COMMIT_REF ||
     process.env.HEAD ||
     "main",
-  clientId: process.env.TINA_CLIENT_ID || null,
+  // Public project ID from app.tina.io (safe to commit). TINA_TOKEN stays in Vercel env vars.
+  clientId: process.env.TINA_CLIENT_ID || "59c8c56a-38aa-4af2-b09d-559d316474a7",
   token: process.env.TINA_TOKEN || null,
   build: { outputFolder: "admin", publicFolder: "public" },
   media: { tina: { mediaRoot: "uploads", publicFolder: "public" } },

@@ -1,14 +1,15 @@
 ---
+import { tf } from "../../lib/tina";
 import PostCard from "../PostCard.astro";
 import { getPosts } from "../../lib/posts";
 const { heading, category, limit } = Astro.props;
 const posts = (await getPosts()).filter((p) => !category || p.data.category === category).slice(0, limit || 3);
 ---
 {posts.length > 0 && (
-  <section class="section posts bg-white">
+  <section class="section posts bg-white" data-tina-field={tf(Astro.props)}>
     <div class="wrap">
       <div class="head">
-        {heading && <h2>{heading}</h2>}
+        {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
         <a class="all" href="/blog">All articles</a>
       </div>
       <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>

@@ -1,14 +1,15 @@
 ---
+import { tf } from "../../lib/tina";
 const { heading, items = [] } = Astro.props;
 ---
-<section class="section tst">
+<section class="section tst" data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    {heading && <h2>{heading}</h2>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
     <div class="grid">
       {items?.map((t: any) => (
-        <figure>
-          <blockquote>{t.quote}</blockquote>
-          <figcaption>{t.name}</figcaption>
+        <figure data-tina-field={tf(t)}>
+          <blockquote data-tina-field={tf(t, "quote")}>{t.quote}</blockquote>
+          <figcaption data-tina-field={tf(t, "name")}>{t.name}</figcaption>
         </figure>
       ))}
     </div>

@@ -1,4 +1,5 @@
 ---
+import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 const { heading, body, rows = [], buttons } = Astro.props;
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"];
@@ -13,10 +14,10 @@ const kind = (t = "") =>
   : "free";
 const uid = Math.random().toString(36).slice(2, 8);
 ---
-<section class="section week bg-white" data-week>
+<section class="section week bg-white" data-week data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    {heading && <h2>{heading}</h2>}
-    {body && <p class="lede">{body}</p>}
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+    {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
     <div class="grid">
       <div class="row head" aria-hidden="true">
         <span></span>
@@ -24,18 +25,18 @@ const uid = Math.random().toString(36).slice(2, 8);
       </div>
       {rows.map((r: any, ri: number) => (
         <div class="row">
-          <span class="who">{r.label}</span>
+          <span class="who" data-tina-field={tf(r, "label")}>{r.label}</span>
           {KEYS.map((k, ci) => {
             const text = r[k];
             const info = r[k + "Info"];
             const id = `wk-${uid}-${ri}-${ci}`;
             return info ? (
-              <button type="button" class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`} aria-describedby={id} aria-label={`${r.label}, ${DAYS[ci]}: ${text}`}>
+              <button type="button" class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`} data-tina-field={tf(r, k)} aria-describedby={id} aria-label={`${r.label}, ${DAYS[ci]}: ${text}`}>
                 <span class="txt">{text}</span>
                 <span class="tip" role="tooltip" id={id}><strong>{DAYS[ci]}: {text}</strong>{info}</span>
               </button>
             ) : (
-              <span class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`}>{text}</span>
+              <span class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`} data-tina-field={tf(r, k)}>{text}</span>
             );
           })}
         </div>
