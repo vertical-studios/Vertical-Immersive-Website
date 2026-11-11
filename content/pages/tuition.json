@@ -46,29 +46,23 @@
       "_template": "costCompare",
       "tone": "light",
       "heading": "What it costs to finish",
-      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn. The credentials differ too: a bachelor's degree, or our Foundations Certificate plus two years of real work.",
+      "body": "Tuition to complete each path, side by side. Vertical Immersive takes half the time, and students earn while they learn. The credentials differ too: a bachelor's degree, or our Foundations Certificate plus two years of real work. College figures are four years of 2026 to 2027 tuition: the average of Taylor, Indiana Wesleyan and Anderson, and College Board's national in-state average for public schools.",
       "items": [
         {
           "label": "Vertical Immersive",
-          "sublabel": "Two years of tuition, before earnings and aid",
           "value": 24000,
           "display": "$24,000",
-          "accent": true,
-          "note": "$12,000 a year. Students can offset it with part-time work in year one and a paid apprenticeship in year two, which they earn with coaching from our team. Housing and meals not included."
+          "accent": true
         },
         {
           "label": "Public college",
-          "sublabel": "Four years, in-state tuition and fees",
           "value": 49160,
-          "display": "$49,160",
-          "note": "Four years of the national average in-state tuition and fees ($12,290 for 2026 to 2027), from College Board, Trends in College Pricing 2026. Grant aid lowers what many families pay."
+          "display": "$49,160"
         },
         {
           "label": "Private Christian college",
-          "sublabel": "Four years, average of Taylor, Indiana Wesleyan and Anderson tuition",
           "value": 150600,
-          "display": "$150,600",
-          "note": "Average of four years of 2026 to 2027 tuition at Taylor University ($41,300 a year), Indiana Wesleyan University, Marion ($34,058) and Anderson University ($37,600), from each school's published rates. Scholarships and institutional aid lower what many families pay. Housing, meals and fees not included."
+          "display": "$150,600"
         }
       ],
       "buttons": [
@@ -88,7 +82,7 @@
       "_template": "costCompare",
       "tone": "dark",
       "heading": "How students offset tuition",
-      "body": "First-year schedules leave room for up to 25 hours a week of outside work. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship.",
+      "body": "First-year schedules leave room for up to 25 hours a week of outside work. In year two, students have the opportunity to secure a 32-hour-a-week paid apprenticeship. Earnings are estimates, not guarantees.",
       "items": [
         {
           "label": "Year 1 tuition",
@@ -97,12 +91,10 @@
         },
         {
           "label": "Year 1 part-time work",
-          "sublabel": "Typical earnings",
           "value": 5000,
           "valueMax": 11000,
           "display": "$5K to $11K",
-          "accent": true,
-          "note": "Most first-year students work nights and weekends. Estimates, not guarantees."
+          "accent": true
         },
         {
           "label": "Year 2 tuition",
@@ -111,12 +103,10 @@
         },
         {
           "label": "Year 2 apprenticeship",
-          "sublabel": "Estimated take-home pay",
           "value": 12000,
           "valueMax": 19000,
           "display": "$12K to $19K",
-          "accent": true,
-          "note": "Estimates, not guarantees; pay depends on the placement."
+          "accent": true
         }
       ],
       "buttons": [

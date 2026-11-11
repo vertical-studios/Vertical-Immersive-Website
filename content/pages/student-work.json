@@ -136,11 +136,6 @@
           "label": "Schedule a tour",
           "href": "/tour",
           "style": "primary"
-        },
-        {
-          "label": "Read Lydia's story",
-          "href": "/lydias-story",
-          "style": "secondary"
         }
       ]
     }

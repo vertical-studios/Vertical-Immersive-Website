@@ -109,12 +109,6 @@
           "body": "Kids design, make and sell their own products at a real market, with a prep clinic and workbook to guide them.",
           "linkLabel": "See Makers Market",
           "linkHref": "/makers-market"
-        },
-        {
-          "title": "Lydia's story",
-          "body": "A former homeschooler, now in operations leadership, on what two years of real work built.",
-          "linkLabel": "Read Lydia's story",
-          "linkHref": "/lydias-story"
         }
       ]
     },
@@ -122,10 +116,6 @@
       "_template": "testimonials",
       "heading": "What our alumni say",
       "items": [
-        {
-          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work.",
-          "name": "Montana Paul"
-        },
         {
           "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
           "name": "Michael"

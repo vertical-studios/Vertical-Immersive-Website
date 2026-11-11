@@ -44,7 +44,7 @@
       "body": "Year one mixes life skills, time in the community and classes. Year two centers on your apprenticeship, with classes on Fridays. Hover or tap any day to see what happens.",
       "rows": [
         {
-          "label": "Year 1 · Climbers",
+          "label": "Year 1: Climbers",
           "mon": "Open",
           "tue": "Life skills",
           "wed": "Field trips",
@@ -57,7 +57,7 @@
           "friInfo": "Content creation, visual communications, business and marketing, Bible study methods and a design lab. Every semester ends with a capstone for your portfolio."
         },
         {
-          "label": "Year 2 · Scalers",
+          "label": "Year 2: Scalers",
           "mon": "Paid work",
           "tue": "Paid work",
           "wed": "Paid work",
@@ -149,10 +149,6 @@
       "_template": "testimonials",
       "heading": "What graduates say",
       "items": [
-        {
-          "quote": "I am thankful for the hard work I've been put through, because it's grown me into a better professional. I consider this my dream role, but it doesn't mean I don't have bad days. But once you discover where you excel, you can have fun and enjoy the hard work.",
-          "name": "Montana Paul"
-        },
         {
           "quote": "This on-the-job experience was very influential in the professional success I have found today. I matured in my professional life almost as much as in my personal life. The skills I learned were priceless!",
           "name": "Michael"
