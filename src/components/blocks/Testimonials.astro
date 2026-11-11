@@ -17,8 +17,8 @@ const { heading, items = [] } = Astro.props;
 
 <style>
   .tst { background: var(--black); color: var(--white); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px; margin-top: 40px; }
-  figure { margin: 0; padding-top: 22px; border-top: 3px solid var(--green); display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
-  blockquote { margin: 0; font-size: 1.1rem; line-height: 1.6; }
-  figcaption { font: 600 1.7rem/1 var(--font-display); color: var(--yellow-light); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 40px; }
+  figure { margin: 0; background: var(--paper); color: var(--ink); padding: 32px 30px; border-top: 4px solid var(--green); border-radius: var(--radius); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+  blockquote { margin: 0; font-size: 1.05rem; line-height: 1.6; }
+  figcaption { font: 600 1.8rem/1 var(--font-display); }
 </style>

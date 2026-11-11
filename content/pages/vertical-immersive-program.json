@@ -5,8 +5,8 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Two immersive years. Real work from semester one.",
-      "body": "Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, Indiana. Go beyond a degree: 99% of students graduate debt free, with real work on their resume.",
+      "headline": "Go beyond a degree. Get the experience employers want.",
+      "body": "The core Vertical Immersive program is completed over two years in Carmel, Indiana. Graduate with a resume of real-world work experience and a portfolio to prove it.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
@@ -23,18 +23,18 @@
     },
     {
       "_template": "cards",
-      "heading": "Two years, year by year",
+      "heading": "Climbers and Scalers",
       "tone": "sand",
       "items": [
         {
+          "eyebrow": "Year 1",
           "title": "Climbers",
-          "body": "Immersive classes **Tuesday through Friday**, fall and spring semesters, averaging about 25 hours a week.\n\n* Real projects for real clients from your first semester\n* Discipleship, life skills and Financial Peace University\n* Field trips to businesses, churches and nonprofits\n* Coaching to land your year-two apprenticeship\n* Room for a part-time job on nights and weekends",
-          "eyebrow": "Year 1"
+          "body": "First-year students take immersive classes **Tuesday through Friday** during the fall and spring semesters. They **work with real clients**, **explore career interests** and prepare for their second-year apprenticeships.\n\n* About 25 hours a week, with room for a part-time job\n* Discipleship, life skills and Financial Peace University\n* Field trips to businesses, churches and nonprofits"
         },
         {
+          "eyebrow": "Year 2",
           "title": "Scalers",
-          "body": "You'll have the opportunity to secure a **32-hour-a-week paid apprenticeship**, with classes on Fridays.\n\n* Work in the field you've chosen\n* Estimated take-home pay of $12,000 to $19,000\n* Goals set with your supervisor, reviewed at the midpoint and year end\n* Coaching from our team all year",
-          "eyebrow": "Year 2"
+          "body": "Second-year students work to secure **32-hour-per-week paid apprenticeships**, with immersive classes on Fridays during the fall and spring semesters.\n\n* Work in the field you've chosen\n* Estimated take-home pay of $12,000 to $19,000\n* Coaching and support from our team all year"
         }
       ]
     },
@@ -100,27 +100,27 @@
     },
     {
       "_template": "cards",
-      "heading": "Formation over information",
+      "heading": "Four critical areas of development",
       "tone": "light",
       "items": [
         {
           "title": "Faith and life skills",
-          "body": "Know who you are and your role in God's Kingdom.\n\n* Know What You Believe\n* Discipleship Training\n* Financial Peace University\n* Life Applications: Community and Global\n* You Were Born for This"
+          "body": "Students develop an understanding of who they are, their role in the work of building God's Kingdom, and gain the tools they'll need for a life of ongoing transformation and joy through Christ.\n\n**Year 1: Climbers**\n\n* Know What You Believe\n* Life Applications: Community\n* Discipleship Training\n* Financial Peace University\n\n**Year 2: Scalers**\n\n* You Were Born for This\n* Life Applications: Global"
         },
         {
           "title": "Workforce skills",
-          "body": "The foundations every career needs.\n\n* Content Creation and Storytelling\n* Visual Communications\n* Fundamentals of Business and Marketing\n* Business Communications\n* A/V Media Production\n* Sales and Business Development\n* Tech Tools and UX Design"
+          "body": "Students learn the foundational skills they will need to succeed in their work at Vertical Immersive and in their future career.\n\n**Year 1: Climbers**\n\n* Content Creation: Storytelling in the Digital Age\n* Visual Communications\n* Fundamentals of Business & Marketing\n* Creative Design Lab\n* LinkedIn Learning: Microsoft and Adobe\n* Business Communications\n* A/V Media Production\n* Personal Brand\n\n**Year 2: Scalers**\n\n* Intro to Entrepreneurship\n* Tech Tools & User Experience Design\n* Positive Intelligence for Success\n* Creative Design Lab\n* Sales & Business Development\n* Innovation: Business & Product\n* Career Management"
         },
         {
           "title": "Business application",
-          "body": "Put it to work on real projects.\n\n* Project Management\n* Business Exploration and Networking\n* Career Exploration\n* Vertical Studio Experience\n* AI Integration\n* Applied Business Ethics"
+          "body": "Students apply what they are learning through a variety of real-world projects and personal development.\n\n**Year 1: Climbers**\n\n* Leadership Development\n* Business Exploration & Networking\n* Career Exploration\n* Project Management\n* Personal Development Plans\n\n**Year 2: Scalers**\n\n* Vertical Studio Experience\n* External Work Exploration\n* AI Integration\n* Applied Business Ethics"
         },
         {
-          "title": "Leadership",
-          "body": "The people skills that make you easy to hire and promote.\n\n* Self-awareness\n* Problem solving\n* Communication\n* Conflict management\n* Perseverance\n* Organizational agility"
+          "title": "Leadership competencies",
+          "body": "Students learn and practice the soft skills that will set them apart in the job market, and prepare them for life's challenges and opportunities.\n\n**Year 1: Climbers**\n\n* Self Awareness\n* Interpersonal Savvy\n* Customer Focus\n* Problem Solving\n* Perseverance\n* Communication Skills\n* Conflict Management\n\n**Year 2: Scalers**\n\n* Leadership Courage\n* Boss Relationship\n* Project Planning and Accuracy\n* Perspective & Worldview\n* Comfort Around Stakeholders\n* Organizational Agility\n* Written Communication"
         }
       ],
-      "body": "You'll grow in four areas, woven through every class and reinforced with one-on-one coaching. When staff see you living out a competency, they say so, in writing."
+      "body": "These areas of focus are intentionally woven throughout all classes and events, and reinforced through individual coaching and development."
     },
     {
       "_template": "richText",

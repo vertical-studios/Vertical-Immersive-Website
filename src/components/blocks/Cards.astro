@@ -27,28 +27,42 @@ const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.pro
 
 <style>
   .light { background: var(--paper); }
-  .sand { background: var(--green); }
+  /* Green band: white type on medium green, cards stay white so body copy sits on white. */
+  .sand { background: var(--green-medium); color: var(--white); }
+  .sand h2 { color: var(--white); }
+  /* The intro is bold at 19px+ so it counts as large text (3:1) on medium green. */
+  .sand .lede { color: var(--white); font-weight: 700; font-size: clamp(1.2rem, 1.6vw, 1.3rem); }
   .dark { background: var(--ink); color: var(--paper); }
   .yellow { background: var(--yellow); }
-  .grid { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 40px 48px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .grid { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
   .n2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
-  .card { position: relative; display: flex; flex-direction: column; padding-top: 20px; border-top: 3px solid var(--black); color: inherit; }
-  .sand .more { text-decoration-color: var(--black); }
-  .dark .card { border-top-color: var(--green); }
+  /* Four cards with long lists (like the course lists) read better two by two. */
+  .n4:has(.text li:nth-child(7)) { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+  .card { position: relative; display: flex; flex-direction: column; padding: 28px 26px; border-radius: var(--radius); background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--green); color: var(--ink); transition: border-color 0.15s ease; }
+  .sand .card { border-color: transparent; border-top-color: var(--black); }
+  .dark .card { background: var(--ink); border-color: var(--line-on-dark); border-top-color: var(--green); color: var(--paper); }
+  .yellow .card { border-color: transparent; border-top-color: var(--ink); }
+  .card:has(.more):hover { border-color: var(--green-medium); border-top-color: var(--green-medium); }
+  .sand .card:has(.more):hover { border-color: var(--black); }
   .kicker { font-size: 1rem; font-weight: 600; margin-bottom: 6px; }
   .dark .kicker { color: var(--green); }
   h3 { font-size: clamp(1.7rem, 2.6vw, 2.1rem); font-weight: 600; margin-bottom: 12px; }
   .text { flex: 1; }
   .text :global(ul) { padding-left: 1.1em; margin: 0 0 1em; }
   .text :global(p:last-child), .text :global(ul:last-child) { margin-bottom: 0; }
-  .more { margin-top: 14px; padding: 10px 0; font-weight: 700; color: inherit; text-decoration: underline; text-decoration-color: var(--green-medium); text-decoration-thickness: 2px; text-underline-offset: 5px; align-self: flex-start; }
+  .more { margin-top: 14px; padding: 10px 0 4px; font-weight: 700; color: inherit; text-decoration: underline; text-decoration-color: var(--green-medium); text-decoration-thickness: 2px; text-underline-offset: 5px; align-self: flex-start; }
   .more:hover { text-decoration-color: currentColor; }
   /* The whole card is the tap target; links inside the body text stay clickable above it. */
   .more::after { content: ""; position: absolute; inset: 0; }
   .text :global(a) { position: relative; z-index: 1; }
   .card:has(.more:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .sand .card:has(.more:focus-visible) { outline-color: var(--white); }
   .dark .card:has(.more:focus-visible) { outline-color: var(--green); }
   .more:focus-visible { outline: none; }
   .dark .more { text-decoration-color: var(--green); }
   .lede { max-width: 62ch; }
+  /* Buttons on the green band: white primary, white outline secondary. */
+  .sand :global(.btn-primary) { background: var(--white); color: var(--black); border-color: var(--white); }
+  .sand :global(.btn-primary:hover) { background: var(--black); color: var(--white); border-color: var(--black); }
+  .sand :global(.btn-secondary) { color: var(--white); }
 </style>
