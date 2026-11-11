@@ -41,5 +41,7 @@ export function plainText(md?: string | null): string {
       return ENTITIES[e.toLowerCase()] ?? m;
     })
     .replace(/\s+/g, " ")
+    // Tags become spaces above, so "<a>call</a>." would read "call ." here.
+    .replace(/ ([.,;:!?)])/g, "$1")
     .trim();
 }
