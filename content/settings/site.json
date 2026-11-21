@@ -1,8 +1,6 @@
 {
   "address": "10330 N Meridian St, Suite 300, Carmel, Indiana",
   "locationNote": "Our campus is in Carmel, just off I-465 and Meridian St.",
-  "applyUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
-  "newsletterUrl": "https://api.leadconnectorhq.com/widget/form/v8XGWLWlQ08sNrgX4sIn",
   "nav": [
     {
       "label": "Program",
@@ -175,7 +173,8 @@
   ],
   "navCta": {
     "label": "Schedule a tour",
-    "href": "/tour"
+    "href": "/tour",
+    "short": "Tour"
   },
   "footerLinks": [
     {
@@ -299,22 +298,40 @@
       "section": "About"
     }
   ],
-  "familyNote": "Vertical Immersive is part of <a href=\"https://www.thevertical.life/\" target=\"_blank\" rel=\"noopener\">Vertical Life</a>. Our students work alongside its Kingdom-minded businesses and nonprofits at Vertical Life at the Atrium in Carmel.",
   "family": [
     {
       "label": "Vertical Life",
       "href": "https://www.thevertical.life/",
-      "logo": "/uploads/logos/vertical-life.webp"
+      "logo": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/375f3854-3eb0-4eea-9c20-f84e2037de9e/VL+white+bold+yellow+horizontal.png?format=750w"
     },
     {
       "label": "Vertical Studios",
       "href": "https://www.verticalstudios.life/",
-      "logo": "/uploads/logos/vertical-studios.webp"
+      "logo": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/3d25ed0c-15fb-421e-9725-f759edebcb04/VS+white+bold+yellow+horizontal.png?format=750w"
     },
     {
       "label": "Vertical Wealth",
       "href": "https://www.verticalwealth.life/",
-      "logo": "/uploads/logos/vertical-wealth.webp"
+      "logo": "https://images.squarespace-cdn.com/content/v1/6628083a88405b4d0f29bf6f/c61507fa-ebab-4c81-9ddf-7d704fdd3902/VW+white+bold+yellow+horizontal.png?format=750w"
     }
-  ]
+  ],
+  "siteName": "Vertical Immersive",
+  "logo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w",
+  "tagline": "Prepare for Immeasurably More",
+  "contactHeading": "Visit campus",
+  "footerActions": [
+    {
+      "label": "Book a 15-minute call",
+      "href": "/call"
+    },
+    {
+      "label": "Apply now",
+      "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u"
+    },
+    {
+      "label": "Sign up for our newsletter",
+      "href": "https://api.leadconnectorhq.com/widget/form/v8XGWLWlQ08sNrgX4sIn"
+    }
+  ],
+  "familyHeading": "Part of Vertical Life"
 }

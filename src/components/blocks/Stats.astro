@@ -46,13 +46,12 @@ const { items = [] } = Astro.props;
   .stats { background: var(--ink); color: var(--paper); padding-block: 56px; }
   ul { list-style: none; margin-inline: auto; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; }
   li { border-left: 3px solid var(--green); padding-left: 20px; }
-  strong { display: block; font-family: var(--font-display); font-weight: 400; font-size: clamp(3rem, 6vw, 4.5rem); line-height: 1; color: var(--yellow-light); }
+  strong { display: block; font-family: var(--font-display); font-weight: 600; font-size: var(--fs-stat); line-height: 1; color: var(--yellow-light); }
   span { color: var(--muted-on-dark); font-size: 0.95rem; display: block; line-height: 1.4; }
   /* Two-up on phones so four stats fit in one screen instead of four. */
   @media (max-width: 600px) {
     .stats { padding-block: 44px; }
     ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
     li { padding-left: 14px; }
-    strong { font-size: clamp(2.1rem, 10.5vw, 2.6rem); }
   }
 </style>

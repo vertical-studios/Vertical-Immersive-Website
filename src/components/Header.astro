@@ -1,4 +1,7 @@
 ---
+// VERTICAL FAMILY SHELL: shared header, identical in every site repo.
+// Layout and sizes are fixed here; each site sets its colors with the --hdr-* tokens in global.css
+// and its names, links and button in Site settings.
 const { settings } = Astro.props;
 const here = Astro.url.pathname.replace(/\.html$/, "");
 const isCurrent = (href: string) => href !== "/" && (here === href || here.startsWith(href + "/"));
@@ -13,23 +16,32 @@ const sectionsOf = (links: any[] = []) => {
   });
   return out;
 };
-const logo =
-  "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w";
+const name = settings.siteName || "Vertical";
+const logins = settings.clientLogins || [];
+const cta = { href: settings.navCta?.href || "/", label: settings.navCta?.label || "Get started", short: settings.navCta?.short || settings.navCta?.label || "Start" };
 ---
 <header class="site-header">
+  {logins.length > 0 && (
+    <div class="util">
+      <div class="wrap util-in">
+        <span class="util-h">{settings.utilityLabel || "Client login"}</span>
+        {logins.map((l: any) => <a href={l.href} target="_blank" rel="noopener">{l.label}</a>)}
+      </div>
+    </div>
+  )}
   <div class="wrap bar">
-    <a href="/" class="logo" aria-label="Vertical Immersive home">
-      <img src={logo} alt="Vertical Immersive" width="220" height="44" />
+    <a href="/" class="logo" aria-label={`${name} home`}>
+      {settings.logo ? <img src={settings.logo} alt={name} width="210" height="48" /> : <span class="logo-text">{name}</span>}
     </a>
-    <a class="btn btn-primary bar-cta" href={settings.navCta?.href || "/tour"}>
-      <span class="long">{settings.navCta?.label || "Schedule a tour"}</span><span class="short">Book a tour</span>
+    <a class="btn btn-primary bar-cta" href={cta.href}>
+      <span class="long">{cta.label}</span><span class="short">{cta.short}</span>
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
       <span class="sr">Menu</span><span class="burger" aria-hidden="true"></span>
     </button>
     <nav id="site-nav" aria-label="Main">
       <ul class="menu">
-        {settings.nav.map((group: any, gi: number) =>
+        {(settings.nav || []).map((group: any, gi: number) =>
           group.links && group.links.length > 0 ? (
             <li class="group">
               <button class="group-btn" aria-expanded="false" aria-controls={`drop-${gi}`}>{group.label}</button>
@@ -57,7 +69,13 @@ const logo =
           )
         )}
       </ul>
-      <a class="btn btn-primary nav-cta" href={settings.navCta?.href || "/tour"}>{settings.navCta?.label || "Schedule a tour"}</a>
+      <a class="btn btn-primary nav-cta" href={cta.href}>{cta.label}</a>
+      {logins.length > 0 && (
+        <div class="m-logins">
+          <p class="sec-h">{settings.utilityLabel || "Client login"}</p>
+          {logins.map((l: any) => <a href={l.href} target="_blank" rel="noopener">{l.label}</a>)}
+        </div>
+      )}
     </nav>
   </div>
 </header>
@@ -102,95 +120,99 @@ const logo =
     if (toggle?.getAttribute("aria-expanded") === "true") { setMenu(false); toggle.focus(); }
   });
   // Leaving mobile width with the menu open should not leave the page locked.
-  matchMedia("(min-width: 1061px)").addEventListener("change", (m) => m.matches && setMenu(false));
+  matchMedia("(min-width: 1361px)").addEventListener("change", (m) => m.matches && setMenu(false));
 </script>
 
 <style>
   .site-header {
     position: sticky; top: 0; z-index: 50;
-    background: var(--ink); color: var(--paper);
-    border-bottom: 3px solid var(--green);
+    background: var(--hdr-bg, #000); color: var(--hdr-fg, #fff);
+    border-bottom: var(--rule) solid var(--hdr-rule, var(--accent));
+    --fg: var(--hdr-fg, #fff); --bg: var(--hdr-bg, #000);
+    --btn-hover-bg: var(--hdr-fg, #fff); --btn-hover-fg: var(--hdr-bg, #000);
+    --focus: var(--hdr-hover, #fcc602);
   }
-  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 88px; gap: 24px; width: min(var(--wrap), 100% - 2 * var(--gutter)); }
-  .logo img { width: 250px; height: auto; }
-  @media (min-width: 1361px) and (max-width: 1500px) { .site-header .group-btn, .site-header .top-link { font-size: 1.38rem; padding-inline: 7px; } .logo img { width: 220px; } }
-  nav { display: flex; align-items: center; gap: 20px; }
-  .menu { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; }
-  .group { position: relative; }
+  .util { border-bottom: 1px solid var(--hdr-fg, #fff); font-size: var(--fs-fine); }
+  .util-in { display: flex; justify-content: flex-end; align-items: center; gap: 4px 18px; min-height: 34px; }
+  .util-h { font-weight: 700; }
+  .util a { color: var(--hdr-fg, #fff); text-underline-offset: 3px; }
+  .util a:hover { color: var(--hdr-hover, #fcc602); }
+  .bar { display: flex; align-items: center; gap: 28px; min-height: var(--header-h); }
+  .logo { display: inline-flex; align-items: center; min-height: 44px; flex: none; text-decoration: none; }
+  .logo img { width: 210px; height: auto; }
+  .logo-text { font: 600 2rem/1 var(--display); letter-spacing: var(--track); }
+  nav { display: flex; align-items: center; gap: 28px; margin-left: auto; min-width: 0; }
+  /* A long menu wraps instead of pushing the page sideways (e.g. while the web font loads) */
+  .menu { list-style: none; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 0 4px; margin: 0; padding: 0; }
+  .menu > li { position: relative; }
   .group-btn, .top-link {
-    background: none; border: 0; color: inherit; cursor: pointer; text-decoration: none;
-    font: 600 1.55rem/1 var(--font-display); letter-spacing: 0.01em; text-transform: capitalize;
-    padding: 12px 8px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px;
+    display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 6px 14px 2px;
+    background: none; border: 0; cursor: pointer; text-decoration: none; color: var(--hdr-fg, #fff);
+    font: 600 var(--fs-nav)/1 var(--display); letter-spacing: var(--track);
   }
-  .group-btn::after { content: ""; width: 6px; height: 6px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); opacity: 0.7; }
-  .group-btn:hover, .group-btn[aria-expanded="true"], .top-link:hover, .top-link[aria-current="page"] { color: var(--green); }
-  .drop a[aria-current="page"] { color: var(--green); }
+  .group-btn::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translate(-2px, -2px); }
+  .group-btn:hover, .top-link:hover, .top-link[aria-current="page"], .group-btn[aria-expanded="true"] { color: var(--hdr-hover, #fcc602); }
   .drop {
-    margin: 0; padding: 10px 0;
-    position: absolute; top: 100%; left: 0; min-width: 250px;
-    background: var(--ink); border: 1px solid var(--line-on-dark); border-top: 3px solid var(--green);
+    position: absolute; top: calc(100% + 10px); left: 0; min-width: 260px; padding: 12px 0;
+    background: var(--hdr-bg, #000); border: 2px solid var(--hdr-fg, #fff); border-top: var(--rule) solid var(--hdr-rule, var(--accent));
     display: none;
   }
+  .drop.mega { display: none; grid-template-columns: repeat(var(--cols), minmax(200px, 1fr)); padding: 16px 0; }
   .group-btn[aria-expanded="true"] + .drop { display: block; }
+  .group-btn[aria-expanded="true"] + .drop.mega { display: grid; }
   @media (hover: hover) and (min-width: 1361px) {
-    .group:hover .drop { display: block; }
-    .group:hover .drop.mega { display: grid; }
-    .group.esc:hover .group-btn[aria-expanded="false"] + .drop { display: none; }
-    .group:last-child .drop, .group:nth-last-child(2) .drop { left: auto; right: 0; }
+    .group:hover:not(.esc) > .drop { display: block; }
+    .group:hover:not(.esc) > .drop.mega { display: grid; }
+    .group:hover::before { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 12px; }
   }
   .drop ul { list-style: none; margin: 0; padding: 0; }
-  .drop.mega { padding: 22px 8px 18px; }
-  .drop.mega.mega { display: none; grid-template-columns: repeat(var(--cols), minmax(230px, 1fr)); }
-  .group-btn[aria-expanded="true"] + .drop.mega { display: grid; }
-  .sec + .sec { border-left: 1px solid var(--line-on-dark); }
-  .sec-h { margin: 0 20px 8px; padding-bottom: 8px; border-bottom: 2px solid var(--green); color: var(--green); font: 600 1.35rem/1 var(--font-display); text-transform: capitalize; }
-  .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 400 1.45rem/1.15 var(--font-display); text-transform: capitalize; }
-  .drop a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
-  /* Buttons stay at 1.5rem: white on medium green only passes contrast as large text. */
-  .nav-cta { padding: 0.5em 0.9em 0.4em; white-space: nowrap; }
-  .bar-cta { display: none; }
-  .menu-toggle { display: none; background: none; border: 0; padding: 12px; cursor: pointer; min-width: 48px; min-height: 48px; place-items: center; }
-  .logo { display: inline-flex; align-items: center; min-height: 44px; }
-  .burger, .burger::before, .burger::after {
-    display: block; width: 26px; height: 2px; background: var(--paper); position: relative; content: "";
+  .sec + .sec { border-left: 2px solid var(--hdr-fg, #fff); }
+  .sec-h { margin: 0 20px 8px; padding-bottom: 8px; border-bottom: 2px solid var(--hdr-hover, #fcc602); color: var(--hdr-hover, #fcc602); font: 600 1.25rem/1 var(--display); letter-spacing: var(--track); }
+  .drop a { display: block; padding: 9px 20px; text-decoration: none; font: 600 1.35rem/1.15 var(--display); letter-spacing: var(--track); color: var(--hdr-fg, #fff); }
+  .drop a:hover, .drop a[aria-current="page"] { color: var(--hdr-hover, #fcc602); }
+  .nav-cta { white-space: nowrap; flex: none; }
+  @media (min-width: 1361px) and (max-width: 1500px) {
+    .bar, nav { gap: 20px; }
+    .group-btn, .top-link { padding-inline: 9px; }
   }
+  .bar-cta { display: none; }
+  .m-logins { display: none; }
+  .menu-toggle { display: none; background: none; border: 0; padding: 12px; cursor: pointer; min-width: 48px; min-height: 48px; place-items: center; }
+  .burger, .burger::before, .burger::after { display: block; width: 26px; height: 2px; background: var(--hdr-fg, #fff); position: relative; content: ""; }
   .burger::before { position: absolute; top: -8px; }
   .burger::after { position: absolute; top: 8px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
   @media (max-width: 1360px) {
-    .bar { gap: 12px; }
+    .util { display: none; }
+    .bar { gap: 12px; min-height: var(--header-h-m); }
     .logo { margin-right: auto; }
+    .logo img { width: 170px; }
     .menu-toggle { display: grid; margin-right: -12px; }
-    /* Header CTA stays one tap away on phones, outside the hamburger. */
     .bar-cta { display: inline-flex; min-height: 44px; padding: 0.4em 0.7em 0.3em; white-space: nowrap; }
     .bar-cta .short { display: none; }
     nav {
-      position: fixed; inset: 91px 0 0 0; background: var(--ink);
+      position: fixed; inset: calc(var(--header-h-m) + var(--rule)) 0 0 0; background: var(--hdr-bg, #000);
       flex-direction: column; align-items: stretch; gap: 0;
-      padding: 16px var(--gutter) 40px; overflow-y: auto; overscroll-behavior: contain;
-      transform: translateX(100%); visibility: hidden;
+      padding: 16px max(var(--gutter), env(safe-area-inset-right, 0px)) 40px max(var(--gutter), env(safe-area-inset-left, 0px));
+      overflow-y: auto; overscroll-behavior: contain; transform: translateX(100%); visibility: hidden;
       transition: transform 0.25s ease, visibility 0s linear 0.25s;
     }
-    /* visibility keeps the closed, off-screen links out of the tab order */
     nav.open { transform: none; visibility: visible; transition: transform 0.25s ease, visibility 0s; }
     :global(html.menu-open) { overflow: hidden; }
-    .drop a { padding-block: 12px; font-size: 1.45rem; }
-    .menu { flex-direction: column; }
-    .group-btn, .top-link { width: 100%; text-align: left; font-size: 1.7rem; padding: 14px 0; border-bottom: 1px solid var(--line-on-dark); justify-content: space-between; }
-    .drop { position: static; box-shadow: none; border: 0; background: transparent; padding: 4px 0 12px 12px; }
-    .drop.mega, .group-btn[aria-expanded="true"] + .drop.mega { grid-template-columns: 1fr; padding: 4px 0 12px 12px; }
+    .menu { flex-direction: column; align-items: stretch; }
+    .group-btn, .top-link { width: 100%; justify-content: space-between; font-size: 1.9rem; padding: 14px 0; border-bottom: 2px solid var(--hdr-fg, #fff); }
+    .drop, .drop.mega, .group-btn[aria-expanded="true"] + .drop.mega { position: static; border: 0; padding: 4px 0 12px 12px; grid-template-columns: 1fr; }
     .sec + .sec { border-left: 0; margin-top: 10px; }
-    .sec-h { margin: 8px 0 4px; padding-bottom: 6px; font-size: 1.05rem; }
-    .nav-cta { margin-top: 24px; justify-content: center; min-height: 48px; }
+    .sec-h { margin: 8px 0 4px; }
+    .drop a { padding: 12px 0; font-size: 1.5rem; }
+    .nav-cta { margin-top: 24px; }
+    .m-logins { display: grid; gap: 4px; margin-top: 28px; }
+    .m-logins a { padding: 10px 0; color: var(--hdr-fg, #fff); font-weight: 500; }
   }
-  @media (max-width: 520px) {
-    .logo img { width: 150px; }
+  @media (max-width: 420px) {
+    .logo img { width: 132px; }
     .bar-cta .long { display: none; }
     .bar-cta .short { display: inline; }
-  }
-  @media (max-width: 375px) {
-    .logo img { width: 118px; }
-    .bar-cta { padding-inline: 0.55em; }
   }
 </style>

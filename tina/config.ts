@@ -1,4 +1,5 @@
 import { defineConfig, type Template } from "tinacms";
+import { settingsFields } from "./family-settings";
 
 // ---------------------------------------------------------------------------
 // BLOCK LIBRARY
@@ -452,89 +453,7 @@ export default defineConfig({
         path: "content/settings",
         format: "json",
         ui: { allowedActions: { create: false, delete: false } },
-        fields: [
-          { type: "string", name: "address", label: "Address" },
-          { type: "string", name: "locationNote", label: "Location note" },
-          { type: "string", name: "applyUrl", label: "Apply link" },
-          { type: "string", name: "newsletterUrl", label: "Newsletter form link" },
-          {
-            type: "object",
-            name: "nav",
-            label: "Main menu",
-            list: true,
-            ui: { itemProps: (i: any) => ({ label: i?.label }) },
-            fields: [
-              { type: "string", name: "label", label: "Menu label" },
-              {
-                type: "string",
-                name: "href",
-                label: "Link (only used when there are no dropdown links)",
-              },
-              {
-                type: "object",
-                name: "links",
-                label: "Dropdown links (leave empty for a plain link)",
-                list: true,
-                ui: { itemProps: (i: any) => ({ label: i?.label }) },
-                fields: [
-                  { type: "string", name: "label", label: "Label" },
-                  { type: "string", name: "href", label: "Link" },
-                  { type: "string", name: "section", label: "Section heading (links with the same heading are grouped into a column)" },
-                ],
-              },
-            ],
-          },
-          {
-            type: "string",
-            name: "familyNote",
-            label: "Footer: Vertical Life note (HTML link allowed)",
-            ui: { component: "textarea" },
-          },
-          {
-            type: "object",
-            name: "family",
-            label: "Footer: Vertical Life family links",
-            list: true,
-            ui: { itemProps: (i: any) => ({ label: i?.label }) },
-            fields: [
-              { type: "string", name: "label", label: "Label" },
-              { type: "string", name: "href", label: "Link" },
-              { type: "image", name: "logo", label: "Logo" },
-            ],
-          },
-          {
-            type: "object",
-            name: "navCta",
-            label: "Menu button",
-            fields: [
-              { type: "string", name: "label", label: "Label" },
-              { type: "string", name: "href", label: "Link" },
-            ],
-          },
-          {
-            type: "object",
-            name: "footerLinks",
-            label: "Footer links",
-            list: true,
-            ui: { itemProps: (i: any) => ({ label: i?.label }) },
-            fields: [
-              { type: "string", name: "label", label: "Label" },
-              { type: "string", name: "href", label: "Link" },
-              { type: "string", name: "section", label: "Column heading (links with the same heading share a column)" },
-            ],
-          },
-          {
-            type: "object",
-            name: "social",
-            label: "Social links",
-            list: true,
-            ui: { itemProps: (i: any) => ({ label: i?.label }) },
-            fields: [
-              { type: "string", name: "label", label: "Network" },
-              { type: "string", name: "href", label: "URL" },
-            ],
-          },
-        ],
+        fields: settingsFields,
       },
     ],
   },
