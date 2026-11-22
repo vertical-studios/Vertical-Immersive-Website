@@ -6,44 +6,44 @@
       "label": "Program",
       "links": [
         {
-          "label": "How it works",
+          "label": "How It Works",
           "href": "/vertical-immersive-program",
-          "section": "The program"
+          "section": "The Program"
         },
         {
-          "label": "Career paths",
+          "label": "Career Paths",
           "href": "/career-paths",
-          "section": "The program"
+          "section": "The Program"
         },
         {
-          "label": "Student work",
+          "label": "Student Work",
           "href": "/student-work",
-          "section": "The program"
+          "section": "The Program"
         },
         {
-          "label": "Student life",
+          "label": "Student Life",
           "href": "/student-life",
-          "section": "Life and faith"
+          "section": "Life and Faith"
         },
         {
-          "label": "Faith and values",
+          "label": "Faith and Values",
           "href": "/values",
-          "section": "Life and faith"
+          "section": "Life and Faith"
         },
         {
           "label": "Housing",
           "href": "/housing",
-          "section": "Life and faith"
+          "section": "Life and Faith"
         },
         {
-          "label": "High school classes",
+          "label": "High School Classes",
           "href": "/high-school",
-          "section": "For younger students"
+          "section": "For Younger Students"
         },
         {
           "label": "Makers Market",
           "href": "/makers-market",
-          "section": "For younger students"
+          "section": "For Younger Students"
         }
       ]
     },
@@ -56,17 +56,17 @@
       "label": "Admissions",
       "links": [
         {
-          "label": "How to apply",
+          "label": "How to Apply",
           "href": "/admissions-process",
           "section": "Apply"
         },
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "section": "Apply"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "section": "Visit"
         },
@@ -86,11 +86,11 @@
       "label": "Parents",
       "links": [
         {
-          "label": "Answers for parents",
+          "label": "Answers for Parents",
           "href": "/parents"
         },
         {
-          "label": "Homeschool families",
+          "label": "Homeschool Families",
           "href": "/homeschool"
         }
       ]
@@ -109,29 +109,29 @@
       "label": "About",
       "links": [
         {
-          "label": "Our team",
+          "label": "Our Team",
           "href": "/staff",
-          "section": "Who we are"
+          "section": "Who We Are"
         },
         {
-          "label": "Join our team",
+          "label": "Join Our Team",
           "href": "/join-our-team",
-          "section": "Who we are"
+          "section": "Who We Are"
         },
         {
-          "label": "Contact us",
+          "label": "Contact Us",
           "href": "/contact-us",
-          "section": "Who we are"
+          "section": "Who We Are"
         },
         {
-          "label": "For employers",
+          "label": "For Employers",
           "href": "/employers",
-          "section": "Partner with us"
+          "section": "Partner With Us"
         },
         {
           "label": "Talent Pipeline",
           "href": "/pipeline",
-          "section": "Partner with us"
+          "section": "Partner With Us"
         }
       ]
     },
@@ -147,7 +147,7 @@
           "href": "/champions"
         },
         {
-          "label": "Greece mission trip",
+          "label": "Greece Mission Trip",
           "href": "/mission"
         }
       ]
@@ -172,33 +172,33 @@
     }
   ],
   "navCta": {
-    "label": "Schedule a tour",
+    "label": "Schedule a Tour",
     "href": "/tour",
     "short": "Tour"
   },
   "footerLinks": [
     {
-      "label": "How it works",
+      "label": "How It Works",
       "href": "/vertical-immersive-program",
       "section": "Program"
     },
     {
-      "label": "Career paths",
+      "label": "Career Paths",
       "href": "/career-paths",
       "section": "Program"
     },
     {
-      "label": "Student work",
+      "label": "Student Work",
       "href": "/student-work",
       "section": "Program"
     },
     {
-      "label": "Student life",
+      "label": "Student Life",
       "href": "/student-life",
       "section": "Program"
     },
     {
-      "label": "Faith and values",
+      "label": "Faith and Values",
       "href": "/values",
       "section": "Program"
     },
@@ -208,42 +208,42 @@
       "section": "Program"
     },
     {
-      "label": "Tuition and cost",
+      "label": "Tuition and Cost",
       "href": "/tuition",
-      "section": "Cost and admissions"
+      "section": "Cost and Admissions"
     },
     {
-      "label": "How to apply",
+      "label": "How to Apply",
       "href": "/admissions-process",
-      "section": "Cost and admissions"
+      "section": "Cost and Admissions"
     },
     {
       "label": "Visit Day",
       "href": "/visitday",
-      "section": "Cost and admissions"
+      "section": "Cost and Admissions"
     },
     {
       "label": "Events",
       "href": "/events",
-      "section": "Cost and admissions"
+      "section": "Cost and Admissions"
     },
     {
       "label": "FAQ",
       "href": "/faq",
-      "section": "Cost and admissions"
+      "section": "Cost and Admissions"
     },
     {
-      "label": "For parents",
+      "label": "For Parents",
       "href": "/parents",
       "section": "Families"
     },
     {
-      "label": "Homeschool families",
+      "label": "Homeschool Families",
       "href": "/homeschool",
       "section": "Families"
     },
     {
-      "label": "High school classes",
+      "label": "High School Classes",
       "href": "/high-school",
       "section": "Families"
     },
@@ -263,17 +263,17 @@
       "section": "Give"
     },
     {
-      "label": "Mission trip",
+      "label": "Mission Trip",
       "href": "/mission",
       "section": "Give"
     },
     {
-      "label": "Our team",
+      "label": "Our Team",
       "href": "/staff",
       "section": "About"
     },
     {
-      "label": "Join our team",
+      "label": "Join Our Team",
       "href": "/join-our-team",
       "section": "About"
     },
@@ -283,7 +283,7 @@
       "section": "About"
     },
     {
-      "label": "For employers",
+      "label": "For Employers",
       "href": "/employers",
       "section": "About"
     },
@@ -293,7 +293,7 @@
       "section": "About"
     },
     {
-      "label": "Contact us",
+      "label": "Contact Us",
       "href": "/contact-us",
       "section": "About"
     }
@@ -318,18 +318,18 @@
   "siteName": "Vertical Immersive",
   "logo": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e824f74-41c8-4889-ba82-b4ec779676ad/VI+white+bold+yellow+horizontal.png?format=750w",
   "tagline": "Prepare for Immeasurably More",
-  "contactHeading": "Visit campus",
+  "contactHeading": "Visit Campus",
   "footerActions": [
     {
-      "label": "Book a 15-minute call",
+      "label": "Book a 15-Minute Call",
       "href": "/call"
     },
     {
-      "label": "Apply now",
+      "label": "Apply Now",
       "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u"
     },
     {
-      "label": "Sign up for our newsletter",
+      "label": "Sign Up for Our Newsletter",
       "href": "https://api.leadconnectorhq.com/widget/form/v8XGWLWlQ08sNrgX4sIn"
     }
   ],
