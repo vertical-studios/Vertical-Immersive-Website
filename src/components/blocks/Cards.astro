@@ -16,7 +16,7 @@ const { heading, body, items = [], tone = "light", buttons, anchor } = Astro.pro
           {c.body && <div class="text prose" data-tina-field={tf(c, "body")} set:html={richText(c.body)} />}
           {c.linkHref && (
             <a class="more" data-tina-field={tf(c, "linkLabel")} href={c.linkHref} {...(/^https?:/.test(c.linkHref) ? { target: "_blank", rel: "noopener" } : {})}>
-              {c.linkLabel || "Learn more"}
+              {c.linkLabel || "Learn More"}
             </a>
           )}
         </li>

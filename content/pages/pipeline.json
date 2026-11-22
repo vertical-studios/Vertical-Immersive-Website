@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8fb52115-9d23-45b8-89ca-f49c360999b4/1W3A0633.jpg",
       "buttons": [
         {
-          "label": "Enroll as a monthly sponsor",
+          "label": "Enroll as a Monthly Sponsor",
           "href": "https://itsverticalimmersive.life/sponsorships",
           "style": "primary"
         },
         {
-          "label": "Compare levels",
+          "label": "Compare Levels",
           "href": "#levels",
           "style": "secondary"
         }
@@ -64,7 +64,7 @@
       ],
       "buttons": [
         {
-          "label": "Enroll as a monthly sponsor",
+          "label": "Enroll as a Monthly Sponsor",
           "href": "https://itsverticalimmersive.life/sponsorships",
           "style": "primary"
         }
@@ -118,7 +118,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Hear from ISI Construction",
+          "label": "Hear From ISI Construction",
           "href": "https://www.youtube.com/watch?v=MAMxse0mGf0",
           "style": "secondary"
         }
@@ -138,12 +138,12 @@
       "body": "Levels run from $300 to $2,500 a month. Pick one and enroll, or request information and we'll help you find the right fit for your business.",
       "buttons": [
         {
-          "label": "Enroll as a monthly sponsor",
+          "label": "Enroll as a Monthly Sponsor",
           "href": "https://itsverticalimmersive.life/sponsorships",
           "style": "primary"
         },
         {
-          "label": "Request information",
+          "label": "Request Information",
           "href": "/contact-us",
           "style": "secondary"
         }

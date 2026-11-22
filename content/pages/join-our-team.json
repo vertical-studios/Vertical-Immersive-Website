@@ -10,7 +10,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/de3296a0-390e-49fa-8b8c-695353b47eeb/v-1.jpg",
       "buttons": [
         {
-          "label": "Email us",
+          "label": "Email Us",
           "href": "mailto:Kaitlyn.Smith@thevertical.life",
           "style": "primary"
         }
@@ -23,7 +23,7 @@
       "body": "We don't have an open role right now. When one opens, it'll be here. Think you'd fit our team? Email Kaitlyn Smith, our COO, at **[Kaitlyn.Smith@thevertical.life](mailto:Kaitlyn.Smith@thevertical.life)** and tell her about yourself.",
       "buttons": [
         {
-          "label": "Meet our staff",
+          "label": "Meet Our Staff",
           "href": "/staff",
           "style": "secondary"
         }
@@ -60,7 +60,7 @@
           "style": "primary"
         },
         {
-          "label": "Request information",
+          "label": "Request Information",
           "href": "/contact-us",
           "style": "secondary"
         }

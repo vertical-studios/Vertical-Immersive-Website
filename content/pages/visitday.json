@@ -10,7 +10,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
       "buttons": [
         {
-          "label": "RSVP now",
+          "label": "RSVP Now",
           "href": "#rsvp",
           "style": "primary"
         }
@@ -67,12 +67,12 @@
       "body": "A 15-minute call answers most questions. Tours run most Thursdays between 10am and 2pm.",
       "buttons": [
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "secondary"
         }

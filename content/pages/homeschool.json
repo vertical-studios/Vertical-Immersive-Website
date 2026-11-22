@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "See Visit Day dates",
+          "label": "See Visit Day Dates",
           "href": "/visitday",
           "style": "secondary"
         }
@@ -53,7 +53,7 @@
         {
           "title": "Lower cost, no long-term debt",
           "body": "99% of our students graduate debt free. Part-time work in year one and the opportunity to earn a paid apprenticeship in year two keep costs low.",
-          "linkLabel": "See tuition",
+          "linkLabel": "See Tuition",
           "linkHref": "/tuition"
         }
       ]
@@ -67,7 +67,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Explore career paths",
+          "label": "Explore Career Paths",
           "href": "/career-paths",
           "style": "secondary"
         }
@@ -82,7 +82,7 @@
       "imageSide": "left",
       "buttons": [
         {
-          "label": "Book a call",
+          "label": "Book a Call",
           "href": "/call",
           "style": "primary"
         },
@@ -150,12 +150,12 @@
       "body": "See student work, meet our staff and ask every question you have. Tours take about 45 minutes.",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Request information",
+          "label": "Request Information",
           "href": "/contact-us",
           "style": "secondary"
         }

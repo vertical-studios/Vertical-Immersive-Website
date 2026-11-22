@@ -10,7 +10,7 @@
       "image": "/uploads/students-laptop.jpg",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         }
@@ -49,7 +49,7 @@
       "body": "Each visit shows you how a business, nonprofit or ministry actually runs. You come back with notes, contacts and a clearer picture of the work.",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         }
@@ -69,7 +69,7 @@
       "body": "Students get clear expectations, an honest look at their current skills and focused ways to improve, then apply it in class, committees and apprenticeships.\n\nWhen staff see a student living out a competency, they say so, in writing. That's how confidence and character get built.",
       "buttons": [
         {
-          "label": "How the program works",
+          "label": "How the Program Works",
           "href": "/vertical-immersive-program",
           "style": "secondary"
         }
@@ -84,7 +84,7 @@
       "body": "Our men's and women's houses sit in Nora, on Indy's north side, less than 15 minutes from campus. Housemates share responsibility for the house and bring what they learn in class home.",
       "buttons": [
         {
-          "label": "Student housing",
+          "label": "Student Housing",
           "href": "/housing",
           "style": "secondary"
         }
@@ -102,7 +102,7 @@
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "secondary"
         }

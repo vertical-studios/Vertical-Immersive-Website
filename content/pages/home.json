@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d6ede76d-0e8e-448e-b5ec-67dda4dbe58d/vihero.png",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "See how it works",
+          "label": "See How It Works",
           "href": "/vertical-immersive-program",
           "style": "secondary"
         }
@@ -50,13 +50,13 @@
         {
           "title": "I'm a student",
           "body": "You're ready for real responsibility now. Here you'll take on client work, test-drive careers and grow in your faith alongside people who push you.",
-          "linkLabel": "How the program works",
+          "linkLabel": "How the Program Works",
           "linkHref": "/vertical-immersive-program"
         },
         {
           "title": "I'm a parent",
           "body": "You've raised someone capable. Here's how we stretch them, with straight answers on cost, faith, outcomes and life after the two years.",
-          "linkLabel": "Answers for parents",
+          "linkLabel": "Answers for Parents",
           "linkHref": "/parents"
         },
         {
@@ -119,12 +119,12 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Explore the program",
+          "label": "Explore the Program",
           "href": "/vertical-immersive-program",
           "style": "secondary"
         }
@@ -145,7 +145,7 @@
       ],
       "buttons": [
         {
-          "label": "Our faith and values",
+          "label": "Our Faith and Values",
           "href": "/values",
           "style": "secondary"
         }
@@ -176,12 +176,12 @@
       ],
       "buttons": [
         {
-          "label": "See the full cost breakdown",
+          "label": "See the Full Cost Breakdown",
           "href": "/tuition",
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "secondary"
         }
@@ -235,7 +235,7 @@
       "body": "Students don't pick a major here. They test-drive careers through real work, then build a personalized five-year plan.",
       "buttons": [
         {
-          "label": "See career paths and graduate outcomes",
+          "label": "See Career Paths and Graduate Outcomes",
           "href": "/career-paths",
           "style": "secondary"
         }
@@ -269,12 +269,12 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
@@ -299,7 +299,7 @@
       ],
       "buttons": [
         {
-          "label": "See all FAQs",
+          "label": "See All FAQs",
           "href": "/faq",
           "style": "secondary"
         }
@@ -317,12 +317,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "style": "secondary"
         }

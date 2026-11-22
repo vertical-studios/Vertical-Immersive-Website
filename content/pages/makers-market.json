@@ -33,7 +33,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Watch a recent market",
+          "label": "Watch a Recent Market",
           "href": "https://www.youtube.com/watch?v=4vJ0hR1YtVk",
           "style": "secondary"
         }
@@ -84,7 +84,7 @@
       "imageSide": "left",
       "buttons": [
         {
-          "label": "More for homeschool families",
+          "label": "More for Homeschool Families",
           "href": "/homeschool",
           "style": "secondary"
         }
@@ -102,7 +102,7 @@
           "style": "primary"
         },
         {
-          "label": "Request information",
+          "label": "Request Information",
           "href": "/contact-us",
           "style": "secondary"
         }

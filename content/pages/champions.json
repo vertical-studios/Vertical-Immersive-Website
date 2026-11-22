@@ -15,7 +15,7 @@
           "style": "primary"
         },
         {
-          "label": "Give now",
+          "label": "Give Now",
           "href": "/donate",
           "style": "secondary"
         }
@@ -35,25 +35,25 @@
         {
           "title": "Hire value-aligned talent",
           "body": "Bring on apprentices who already practice integrity, excellence and generosity. They're taught that work is worship, so they show up with professional skill and a heart for service.",
-          "linkLabel": "See hiring options",
+          "linkLabel": "See Hiring Options",
           "linkHref": "/employers"
         },
         {
           "title": "Mentor and multiply",
           "body": "Guest speak, host a workshop or supervise an apprentice day to day. You'll help students grow into ethical, skilled professionals who influence the marketplace for Christ.",
-          "linkLabel": "Offer to mentor",
+          "linkLabel": "Offer to Mentor",
           "linkHref": "/contact-us"
         },
         {
           "title": "Invest where your community grows",
           "body": "Sponsor scholarships, fund student projects or give monthly, starting at $50. Your gift keeps working as graduates start businesses, serve nonprofits and lead churches.",
-          "linkLabel": "Ways to give",
+          "linkLabel": "Ways to Give",
           "linkHref": "/donate"
         },
         {
           "title": "Join a network of leaders",
           "body": "You'll meet business owners, ministry leaders and entrepreneurs who care about real impact in our communities. Expect new collaborations, and a few good friendships.",
-          "linkLabel": "Join the network",
+          "linkLabel": "Join the Network",
           "linkHref": "/contact-us"
         }
       ]
@@ -67,12 +67,12 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Ask for the next Champion Day date",
+          "label": "Ask for the Next Champion Day Date",
           "href": "/contact-us",
           "style": "primary"
         },
         {
-          "label": "See events",
+          "label": "See Events",
           "href": "/events",
           "style": "secondary"
         }
@@ -85,7 +85,7 @@
       "body": "From their first semester, our students work for real clients. Every fall, first- and second-year students team up on a 10-week nonprofit capstone, delivering videos, logos, websites and social media content.\n\nBy the time they start an apprenticeship, they've run client meetings, worked through team dynamics and grown under mentorship. They arrive ready to contribute.",
       "buttons": [
         {
-          "label": "See student work",
+          "label": "See Student Work",
           "href": "/student-work",
           "style": "secondary"
         }
@@ -103,7 +103,7 @@
           "style": "primary"
         },
         {
-          "label": "Give now",
+          "label": "Give Now",
           "href": "/donate",
           "style": "secondary"
         }

@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
@@ -72,12 +72,12 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "See what it costs",
+          "label": "See What It Costs",
           "href": "/tuition",
           "style": "secondary"
         }
@@ -92,7 +92,7 @@
       "body": "You won't sit and watch. You'll run meetings, work on cross-discipline teams and learn to pivot when plans change.\n\nThe projects are student led, and the clients are real, so the standard is too.\n\nYou'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, with the chance to produce events, lead worship and join a mission trip.",
       "buttons": [
         {
-          "label": "See student work",
+          "label": "See Student Work",
           "href": "/student-work",
           "style": "secondary"
         }
@@ -129,12 +129,12 @@
       "tone": "light",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Career paths and outcomes",
+          "label": "Career Paths and Outcomes",
           "href": "/career-paths",
           "style": "secondary"
         }
@@ -206,12 +206,12 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }

@@ -9,12 +9,12 @@
       "body": "Here are straight answers to what students and parents ask most about our two-year, Christ-centered immersive program in Carmel, Indiana.",
       "buttons": [
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "secondary"
         }
@@ -28,37 +28,37 @@
         {
           "title": "The program",
           "body": "Schedule, majors, class size.",
-          "linkLabel": "Program questions",
+          "linkLabel": "Program Questions",
           "linkHref": "#program"
         },
         {
           "title": "Cost and earning",
           "body": "Tuition, net cost, earning.",
-          "linkLabel": "Cost questions",
+          "linkLabel": "Cost Questions",
           "linkHref": "#cost"
         },
         {
           "title": "Faith",
           "body": "What to expect.",
-          "linkLabel": "Faith questions",
+          "linkLabel": "Faith Questions",
           "linkHref": "#faith"
         },
         {
           "title": "Admissions and visits",
           "body": "Steps, tours, Visit Day.",
-          "linkLabel": "Admissions questions",
+          "linkLabel": "Admissions Questions",
           "linkHref": "#admissions"
         },
         {
           "title": "Housing and life",
           "body": "Where students live.",
-          "linkLabel": "Housing questions",
+          "linkLabel": "Housing Questions",
           "linkHref": "#housing"
         },
         {
           "title": "After graduation",
           "body": "Jobs and further school.",
-          "linkLabel": "After graduation",
+          "linkLabel": "After Graduation",
           "linkHref": "#after"
         }
       ]
@@ -236,12 +236,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Contact us",
+          "label": "Contact Us",
           "href": "/contact-us",
           "style": "secondary"
         }

@@ -10,7 +10,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/28810da5-bf33-478f-ab3f-f10897e67648/FB_IMG_1762531327043.jpg",
       "buttons": [
         {
-          "label": "RSVP for the open house",
+          "label": "RSVP for the Open House",
           "href": "#rsvp",
           "style": "primary"
         }
@@ -47,13 +47,13 @@
         {
           "title": "Visit Day",
           "body": "Spend a day with us. You'll meet our staff and students, sit in on a class, and lunch is on us.",
-          "linkLabel": "See Visit Day dates",
+          "linkLabel": "See Visit Day Dates",
           "linkHref": "/visitday"
         },
         {
           "title": "Campus tour",
           "body": "Can't make an event? We'll give you a 45-minute tour, generally on Thursdays between 10am and 2pm.",
-          "linkLabel": "Schedule a tour",
+          "linkLabel": "Schedule a Tour",
           "linkHref": "/tour"
         },
         {
@@ -76,12 +76,12 @@
       "body": "Tours take about 45 minutes, and every question is fair game.",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Book a call",
+          "label": "Book a Call",
           "href": "/call",
           "style": "secondary"
         }

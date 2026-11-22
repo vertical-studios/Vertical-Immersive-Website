@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
@@ -59,12 +59,12 @@
       ],
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
@@ -78,7 +78,7 @@
         {
           "title": "Campus tour",
           "body": "45 minutes with our staff, usually Thursdays between 10am and 2pm.",
-          "linkLabel": "Book a tour",
+          "linkLabel": "Book a Tour",
           "linkHref": "/tour"
         },
         {
@@ -90,13 +90,13 @@
         {
           "title": "15-minute call",
           "body": "Not ready to visit? Get your questions answered by phone.",
-          "linkLabel": "Book a call",
+          "linkLabel": "Book a Call",
           "linkHref": "/call"
         },
         {
           "title": "Virtual interview",
           "body": "Live far away? We can do the interview online.",
-          "linkLabel": "Contact us",
+          "linkLabel": "Contact Us",
           "linkHref": "/contact-us"
         }
       ]
@@ -141,12 +141,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }

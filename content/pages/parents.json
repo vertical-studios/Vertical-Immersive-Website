@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/6fe2a7f8-95e7-4998-a98b-b45b59816a09/PXL_20250822_172617472.jpg",
       "buttons": [
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "secondary"
         }
@@ -29,25 +29,25 @@
         {
           "title": "Is it legit?",
           "body": "Yes. Working professionals teach small classes (11:1), and students have delivered websites, videos and brand guidelines for clients like Grace House and SoundPointe Music Academy.\n\nIt isn't a degree, and we say so up front.",
-          "linkLabel": "How the program works",
+          "linkLabel": "How the Program Works",
           "linkHref": "/vertical-immersive-program"
         },
         {
           "title": "What does it cost?",
           "body": "$12,000 a year in tuition, or $24,000 for both years. Students earn while they learn, so the average net cost is about $4,500 a year, and 99% graduate debt free.",
-          "linkLabel": "Full cost breakdown",
+          "linkLabel": "Full Cost Breakdown",
           "linkHref": "/tuition"
         },
         {
           "title": "Will they get a job?",
           "body": "Most students start working in their field during year two. For some, like Montana Paul, that becomes a full-time job at graduation, and some have started businesses.",
-          "linkLabel": "Graduate outcomes",
+          "linkLabel": "Graduate Outcomes",
           "linkHref": "/career-paths"
         },
         {
           "title": "How central is faith?",
           "body": "Completely. Discipleship is built into every week, mentors model faith at work, and students learn to treat their work as worship.",
-          "linkLabel": "Faith and values",
+          "linkLabel": "Faith and Values",
           "linkHref": "/values"
         }
       ]
@@ -91,7 +91,7 @@
       ],
       "buttons": [
         {
-          "label": "For homeschool families",
+          "label": "For Homeschool Families",
           "href": "/homeschool",
           "style": "secondary"
         }
@@ -153,12 +153,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Book a 15-minute call",
+          "label": "Book a 15-Minute Call",
           "href": "/call",
           "style": "primary"
         },
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "secondary"
         }

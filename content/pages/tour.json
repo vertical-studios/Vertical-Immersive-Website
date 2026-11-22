@@ -27,12 +27,12 @@
       ],
       "buttons": [
         {
-          "label": "Apply now",
+          "label": "Apply Now",
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "primary"
         },
         {
-          "label": "Book a call",
+          "label": "Book a Call",
           "href": "/call",
           "style": "secondary"
         },

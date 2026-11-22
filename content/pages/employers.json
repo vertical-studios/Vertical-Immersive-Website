@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/292aa44f-7764-4411-bb06-ce642f1fde59/1W3A0457.jpg",
       "buttons": [
         {
-          "label": "Request information",
+          "label": "Request Information",
           "href": "/contact-us",
           "style": "primary"
         },
         {
-          "label": "Compare sponsor levels",
+          "label": "Compare Sponsor Levels",
           "href": "/pipeline",
           "style": "secondary"
         }
@@ -29,13 +29,13 @@
         {
           "title": "Direct Connect",
           "body": "For one hire. A student has reached out and you see the fit, or you have a single opening right now.\n\n* **$300 a month** for the length of the apprenticeship\n* Funds the training, coaching and support behind your apprentice\n* Best for one hire today, or the occasional hire over time\n\nYou get a values-aligned contributor without building an internal pipeline.",
-          "linkLabel": "Request information",
+          "linkLabel": "Request Information",
           "linkHref": "/contact-us"
         },
         {
           "title": "Talent Pipeline",
           "body": "For leaders who know entry-level hiring will keep coming up and want a steady, culture-fit pipeline.\n\n* A role profile built with Working Genius or CliftonStrengths and your requirements\n* An always-on pool of prepared students aligned to your culture\n* A clear path from apprenticeship to post-graduation hire\n* Business Sponsor levels at **$300, $600, $1,200 or $2,500 a month**",
-          "linkLabel": "Compare sponsor levels",
+          "linkLabel": "Compare Sponsor Levels",
           "linkHref": "/pipeline"
         }
       ]
@@ -115,7 +115,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/ac7b5cf5-6341-438e-bc61-844a9f5d06e8/183A9393.jpg",
       "buttons": [
         {
-          "label": "Request information",
+          "label": "Request Information",
           "href": "/contact-us",
           "style": "primary"
         },

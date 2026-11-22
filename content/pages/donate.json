@@ -10,12 +10,12 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8c1d3c99-aee5-4beb-9e06-edc9d271bcbd/teensummitbg.png",
       "buttons": [
         {
-          "label": "Become a monthly supporter",
+          "label": "Become a Monthly Supporter",
           "href": "https://givebutter.com/verticalscholarships",
           "style": "primary"
         },
         {
-          "label": "See ways to give",
+          "label": "See Ways to Give",
           "href": "#ways",
           "style": "secondary"
         }
@@ -74,12 +74,12 @@
       ],
       "buttons": [
         {
-          "label": "Give monthly",
+          "label": "Give Monthly",
           "href": "https://givebutter.com/verticalscholarships",
           "style": "primary"
         },
         {
-          "label": "Download giving level details (PDF)",
+          "label": "Download Giving Level Details (PDF)",
           "href": "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/692dc3653d2e275e727c469a/1764606821221/Champions+Sponsor+Member+Tiers.pdf",
           "style": "secondary"
         }
@@ -94,25 +94,25 @@
         {
           "title": "Student life activities",
           "body": "Cover the fellowship events where students build real community.",
-          "linkLabel": "Fund student life",
+          "linkLabel": "Fund Student Life",
           "linkHref": "https://givebutter.com/UBxHHY"
         },
         {
           "title": "Nonprofit project work",
           "body": "Sponsor real project work for a nonprofit. Students get the experience, and the nonprofit walks away with marketing assets it can use.",
-          "linkLabel": "Fund a project",
+          "linkLabel": "Fund a Project",
           "linkHref": "https://givebutter.com/4t8vzM"
         },
         {
           "title": "Lunch sponsorships",
           "body": "Feed our students on a class day. They'll notice.",
-          "linkLabel": "Sponsor a lunch",
+          "linkLabel": "Sponsor a Lunch",
           "linkHref": "https://givebutter.com/verticallunch"
         },
         {
           "title": "Mission trips",
           "body": "Students who join our mission trip raise funds for it. The next one is Greece in March 2027, at $3,000 per student. Help them get there.",
-          "linkLabel": "Support a student",
+          "linkLabel": "Support a Student",
           "linkHref": "https://givebutter.com/verticalmissions/allmissions"
         }
       ]
@@ -126,7 +126,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Contact us about a legacy gift",
+          "label": "Contact Us About a Legacy Gift",
           "href": "/contact-us",
           "style": "secondary"
         }
@@ -150,7 +150,7 @@
           "style": "primary"
         },
         {
-          "label": "About the mission trip",
+          "label": "About the Mission Trip",
           "href": "/mission",
           "style": "secondary"
         }

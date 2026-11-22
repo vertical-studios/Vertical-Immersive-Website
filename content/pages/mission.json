@@ -10,7 +10,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/7cfe72b3-e5f7-482a-a6a4-c2d8abd1f94c/mountainscreened.png",
       "buttons": [
         {
-          "label": "Donate now",
+          "label": "Donate Now",
           "href": "https://givebutter.com/verticalmissions/allmissions",
           "style": "primary"
         }
@@ -67,7 +67,7 @@
         {
           "title": "Ways to give",
           "body": "* Sponsor 1 student fully: $3,000\n* Half sponsorship: $1,500\n* Partial support: $500, $250 or $100\n* Any custom amount\n\nYou'll receive a tax-deductible statement.",
-          "linkLabel": "Give to the trip",
+          "linkLabel": "Give to the Trip",
           "linkHref": "https://givebutter.com/verticalmissions/allmissions"
         },
         {
@@ -95,7 +95,7 @@
       "body": "Whether you sponsor a whole trip or give $100, you're getting a student closer to Greece. Want to support students all year? Become a Champion.",
       "buttons": [
         {
-          "label": "Donate now",
+          "label": "Donate Now",
           "href": "https://givebutter.com/verticalmissions/allmissions",
           "style": "primary"
         },

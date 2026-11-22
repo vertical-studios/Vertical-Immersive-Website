@@ -9,7 +9,7 @@
       "body": "Ask a question, set up a virtual interview or request a tour outside our regular times, and our team will follow up. Prefer email? Write to explore@thevertical.life.",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },

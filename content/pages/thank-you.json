@@ -9,12 +9,12 @@
       "body": "Your message is in, and someone from our team will follow up. To move faster, book a 45-minute tour of our Carmel campus, usually Thursdays between 10am and 2pm.",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         },
         {
-          "label": "See where graduates work",
+          "label": "See Where Graduates Work",
           "href": "/career-paths",
           "style": "secondary"
         }

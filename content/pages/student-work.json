@@ -10,7 +10,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b60e402a-1583-4944-8b9b-4b254d57e53a/PXL_20241220_183216692.MP.jpg",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         }
@@ -25,7 +25,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Watch the SoundPointe capstone presentation",
+          "label": "Watch the SoundPointe Capstone Presentation",
           "href": "https://www.youtube.com/watch?v=V0f_DPEiNpg",
           "style": "secondary"
         }
@@ -39,13 +39,13 @@
         {
           "title": "Grace House",
           "body": "Grace House serves women 18 and older in Central Indiana. They needed a website and help telling their story. Our student team met with the executive director and delivered:\n\n* A new website\n* 2 videos\n* Audience personas and brand guidelines\n* Recommendations for their social media",
-          "linkLabel": "Watch the Grace House video",
+          "linkLabel": "Watch the Grace House Video",
           "linkHref": "https://www.youtube.com/watch?v=KF-o17gDicQ"
         },
         {
           "title": "SoundPointe Music Academy",
           "body": "SoundPointe is a Christian music academy that helps students grow in skill and spirit. Our students built its new website, designed a new logo and collateral, and produced a short video.",
-          "linkLabel": "Watch the presentation",
+          "linkLabel": "Watch the Presentation",
           "linkHref": "https://www.youtube.com/watch?v=V0f_DPEiNpg"
         },
         {
@@ -67,7 +67,7 @@
       "imageSide": "left",
       "buttons": [
         {
-          "label": "Watch Sophia's story",
+          "label": "Watch Sophia's Story",
           "href": "https://www.youtube.com/watch?v=qaAcL_748uU",
           "style": "secondary"
         }
@@ -90,13 +90,13 @@
         {
           "title": "Toward a full-time job",
           "body": "An apprenticeship can lead to full-time work at graduation. Either way, you'll leave with experience most resumes don't have.",
-          "linkLabel": "Hear from an employer",
+          "linkLabel": "Hear From an Employer",
           "linkHref": "https://www.youtube.com/watch?v=MAMxse0mGf0"
         }
       ],
       "buttons": [
         {
-          "label": "Want to hire an apprentice?",
+          "label": "Want to Hire an Apprentice?",
           "href": "/employers",
           "style": "secondary"
         }
@@ -111,7 +111,7 @@
       "imageSide": "right",
       "buttons": [
         {
-          "label": "Watch the Teen Summit recap",
+          "label": "Watch the Teen Summit Recap",
           "href": "https://www.youtube.com/watch?v=IVwHjkQHMqg",
           "style": "secondary"
         }
@@ -133,7 +133,7 @@
       "body": "Tour our space, see the projects up close and meet the students who made them. You'll know pretty quickly if this is for you.",
       "buttons": [
         {
-          "label": "Schedule a tour",
+          "label": "Schedule a Tour",
           "href": "/tour",
           "style": "primary"
         }
