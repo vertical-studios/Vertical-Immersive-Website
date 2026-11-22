@@ -1,5 +1,5 @@
 import { defineConfig, type Template } from "tinacms";
-import { settingsFields } from "./family-settings";
+import { settingsFields, TITLE_CASE } from "./family-settings";
 
 // ---------------------------------------------------------------------------
 // BLOCK LIBRARY
@@ -21,7 +21,7 @@ const button = {
   list: true,
   ui: { itemProps: (i: any) => ({ label: i?.label || "Button" }) },
   fields: [
-    { type: "string" as const, name: "label", label: "Label", required: true },
+    { type: "string" as const, name: "label", label: "Label", required: true, description: TITLE_CASE },
     { type: "string" as const, name: "href", label: "Link (e.g. /tour)", required: true },
     {
       type: "string" as const,
@@ -37,7 +37,7 @@ const hero: Template = {
   label: "Hero (big top banner)",
   ui: { defaultItem: { headline: "New headline", buttons: [] } },
   fields: [
-    { type: "string", name: "eyebrow", label: "Small line above headline" },
+    { type: "string", name: "eyebrow", label: "Small line above headline", description: TITLE_CASE },
     { type: "string", name: "headline", label: "Headline", required: true },
     { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
     { type: "image", name: "image", label: "Background image" },
@@ -263,7 +263,7 @@ const cards: Template = {
         { type: "string", name: "eyebrow", label: "Small label above title" },
         { type: "string", name: "title", label: "Title", required: true },
         { type: "string", name: "body", label: "Text (markdown allowed)", ui: { component: "textarea" } },
-        { type: "string", name: "linkLabel", label: "Link label" },
+        { type: "string", name: "linkLabel", label: "Link label", description: TITLE_CASE },
         { type: "string", name: "linkHref", label: "Link (e.g. /tuition)" },
       ],
     },
