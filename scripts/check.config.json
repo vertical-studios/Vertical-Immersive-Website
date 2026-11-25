@@ -1,0 +1,15 @@
+{
+  "_note": "Site-only banned phrases and known exceptions for scripts/check.mjs. Family-wide rules live in check.mjs.",
+  "banned": [
+    "not cut out for college",
+    "figure out your life",
+    "if college didn.t work out"
+  ],
+  "allow": [
+    {
+      "page": "blog/gap-year-vs-college-alternative.html",
+      "pattern": "gap year vs college alternative",
+      "why": "Quotes the search phrase people type; does not call Vertical Immersive a college alternative"
+    }
+  ]
+}

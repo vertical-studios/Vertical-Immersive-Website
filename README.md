@@ -12,7 +12,7 @@ Astro static site + TinaCMS editor, deployed on Vercel. Content lives in `/conte
 
 ## Before switching the domain
 
-- [ ] Migrate the remaining ~25 pages (values, beacon, staff, housing, blog, etc.). Each one is just a JSON file in `content/pages/` built from existing blocks.
+- [ ] Migrate the remaining ~25 pages (values, staff, housing, blog, etc.). Each one is just a JSON file in `content/pages/` built from existing blocks.
 - [ ] Move images off Squarespace's CDN into `public/uploads/` (they die when Squarespace is cancelled). Swap the URLs in content.
 - [ ] Point each HighLevel form/calendar's redirect at `/thank-you` so GA4 can count conversions.
 - [ ] Re-submit the sitemap in Google Search Console after launch.
