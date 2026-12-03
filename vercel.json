@@ -4,6 +4,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/blog/vertical-studio-highlight-artist-development-studio",
+      "destination": "/blog/partner-spotlight-artist-development-studio",
+      "permanent": true
+    },
+    {
       "source": "/news-highlights",
       "destination": "/blog",
       "permanent": true

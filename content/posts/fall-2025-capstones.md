@@ -2,7 +2,7 @@
 title: "Fall 2025 capstones: first-year students serve real clients"
 description: "Our first-year students took on fall 2025 capstone projects for Wisdom Builders, Soundpointe and Vertical Life. Here is what each team took on and learned."
 date: 2025-11-25
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "News and Stories"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d55e813c-d6d6-4ea6-9c50-22b69518b9a0/Screenshot+2025-11-25+154054.png"
 imageAlt: "Logos for Vertical Life, Crosspointe Christian Academy and Wisdom Builders"

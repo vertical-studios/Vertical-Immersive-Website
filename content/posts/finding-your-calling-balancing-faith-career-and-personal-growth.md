@@ -2,7 +2,7 @@
 title: "Finding your calling: balancing faith, career and personal growth"
 description: "Brian Wheeler and Dr. Cindy Briggs talk about finding your calling without anxiety, why career and calling differ, and what work as worship really means."
 date: 2024-06-29
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "Faith & Calling"
 image: "/uploads/values-wall.jpg"
 imageAlt: "A wall of signed competency awards recognizing Vertical Immersive students for perseverance, customer focus and self-awareness"

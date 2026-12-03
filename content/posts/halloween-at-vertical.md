@@ -2,7 +2,7 @@
 title: "Halloween at Vertical: costumes, classes and community"
 description: "Our students dressed up for classes on Halloween, and the costumes were as varied as the people wearing them. A small snapshot of community at Vertical."
 date: 2025-04-10
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "News and Stories"
 image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/67f80930d4a4c734e985da4e/1744893589247/Screenshot+2025-04-17+083803.png"
 imageAlt: "Vertical Immersive students posing together in Halloween costumes"

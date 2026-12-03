@@ -2,7 +2,7 @@
 title: "When God's prompting leads to divine encounters"
 description: "Brian Wheeler shares a gas station story about following the Holy Spirit's nudge, and why listening to that still, small voice gets stronger with practice."
 date: 2024-06-29
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "Faith & Calling"
 image: "/uploads/field-trip.jpg"
 imageAlt: "Vertical Immersive students together on a community service field trip"

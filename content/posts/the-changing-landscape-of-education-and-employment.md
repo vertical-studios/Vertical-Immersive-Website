@@ -2,7 +2,7 @@
 title: "The changing landscape of education and employment"
 description: "Employers increasingly value practical skills and real experience alongside degrees. What that shift means for young adults and for families of faith."
 date: 2024-07-31
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "For Parents"
 image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66aa919557c20c7e5911bd8a/1722697213272/pictureyourchild.jpg"
 imageAlt: "A young adult preparing for a job interview"

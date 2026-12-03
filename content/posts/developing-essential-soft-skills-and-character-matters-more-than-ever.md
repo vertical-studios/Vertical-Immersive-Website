@@ -2,7 +2,7 @@
 title: "Why soft skills and character matter more than ever for students"
 description: "Employers want communication, teamwork, adaptability and problem solving. Here is how real projects and faith-based formation build skills and character."
 date: 2024-08-14
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "For Parents"
 image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66bd080653a9e4770bafa683/1723665821497/group.jpg"
 imageAlt: "A group of Vertical Immersive students working together"

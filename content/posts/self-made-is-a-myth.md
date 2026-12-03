@@ -2,7 +2,7 @@
 title: "Self-made is a myth: Brian Wheeler on community and mentorship"
 description: "On the Self-Made is a Myth podcast, Brian Wheeler shares his entrepreneurial story and why no one succeeds alone. Lessons for students and for parents."
 date: 2024-06-29
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "News and Stories"
 image: "/uploads/students-laptop.jpg"
 imageAlt: "Two Vertical Immersive students working together at a laptop"

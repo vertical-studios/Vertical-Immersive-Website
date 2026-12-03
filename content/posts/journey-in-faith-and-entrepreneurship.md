@@ -2,7 +2,7 @@
 title: "Faith and entrepreneurship: Brian Wheeler's story in business"
 description: "On the Bricks and Mortar Leadership Podcast, Brian Wheeler explains how faith guided his businesses and led him to build an immersive learning environment."
 date: 2024-06-29
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "Faith & Calling"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/05e6ccfb-d9fd-46b6-a98f-5c0a7964714f/1W3A0360.jpg"
 imageAlt: "Vertical Immersive students at work in the program space"

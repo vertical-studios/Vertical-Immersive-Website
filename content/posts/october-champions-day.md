@@ -2,7 +2,7 @@
 title: "October Champions Day: thanking the people behind our students"
 description: "At October Champions Day, we welcomed the champions who support Vertical Immersive students for a tour, conversation, lunch and a talk from Brian Wheeler."
 date: 2025-04-10
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "News and Stories"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1744301257152-1BYPJ672TDCRUKWSHTFH/champions-oct25.png"
 imageAlt: "Brian Wheeler speaking to champions about how they can impact Vertical Immersive students"

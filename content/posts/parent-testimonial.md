@@ -2,7 +2,7 @@
 title: "A parent's perspective: how Vertical Immersive shaped her son"
 description: "Parent Jennifer Howard describes her son's growth in confidence and communication, his new passions, and why work as worship resonated with their family."
 date: 2024-06-29
-author: "Vertical Studios"
+author: "Vertical Immersive"
 category: "News and Stories"
 image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/668031514d743030d7c777c2/1719677268323/parent.jpg"
 imageAlt: "Jennifer Howard, parent of a Vertical Immersive student"
