@@ -4,7 +4,7 @@ description: "At October Champions Day, we welcomed the champions who support Ve
 date: 2025-04-10
 author: "Vertical Immersive"
 category: "News and Stories"
-image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1744301257152-1BYPJ672TDCRUKWSHTFH/champions-oct25.png"
+image: "/uploads/champions-oct25.webp"
 imageAlt: "Brian Wheeler speaking to champions about how they can impact Vertical Immersive students"
 ---
 
