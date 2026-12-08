@@ -3,7 +3,7 @@ import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 import { richText } from "../../lib/richtext";
 import { sized, srcset } from "../../lib/img";
-const { heading, body, bullets = [], image, imageAlt, imageSide = "right", buttons } = Astro.props;
+const { heading, body, bullets = [], image, imageAlt, imageFit, imageSide = "right", buttons } = Astro.props;
 ---
 <section class="section it bg-white" data-tina-field={tf(Astro.props)}>
   <div class:list={["wrap grid", { flip: imageSide === "left" }]}>
@@ -17,7 +17,7 @@ const { heading, body, bullets = [], image, imageAlt, imageSide = "right", butto
     </div>
     {image && (
       <figure class="media" data-tina-field={tf(Astro.props, "image")}>
-        <img src={sized(image, 1500)} srcset={srcset(image)} sizes="(max-width: 860px) 100vw, 50vw" alt={imageAlt || ""} loading="lazy" />
+        <img class:list={[imageFit && imageFit !== "fill" && `fit-${imageFit}`]} src={sized(image, 1500)} srcset={srcset(image)} sizes="(max-width: 860px) 100vw, 50vw" alt={imageAlt || ""} loading="lazy" />
       </figure>
     )}
   </div>
@@ -36,4 +36,6 @@ const { heading, body, bullets = [], image, imageAlt, imageSide = "right", butto
     .flip .media { order: 0; }
     .media img { aspect-ratio: 4 / 3; }
   }
+  .media img.fit-whole { aspect-ratio: auto; width: auto; max-width: 100%; height: auto; max-height: 80vh; margin-inline: auto; display: block; object-fit: contain; }
+  .media img.fit-face { object-position: 50% 10%; }
 </style>

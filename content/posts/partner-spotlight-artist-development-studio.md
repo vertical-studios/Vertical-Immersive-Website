@@ -6,6 +6,7 @@ author: "Vertical Immersive"
 category: "News and Stories"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/8873fb9d-83a5-46bb-b352-8aa6e016ec0c/Screenshot+2025-04-10+153101.png"
 imageAlt: "Artist Development Studio logo"
+imageFit: whole
 ---
 
 We're glad to spotlight Artist Development Studio, a partner dedicated to nurturing artists' creative talents.

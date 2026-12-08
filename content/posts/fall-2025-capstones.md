@@ -6,6 +6,7 @@ author: "Vertical Immersive"
 category: "News and Stories"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/d55e813c-d6d6-4ea6-9c50-22b69518b9a0/Screenshot+2025-11-25+154054.png"
 imageAlt: "Logos for Vertical Life, Crosspointe Christian Academy and Wisdom Builders"
+imageFit: whole
 ---
 
 Our first-year students, the Climbers, launched into their fall 2025 capstone projects with real passion and purpose. These are not classroom exercises. They are real-world projects for Kingdom-minded organizations, putting faith into action through creativity, media and design.

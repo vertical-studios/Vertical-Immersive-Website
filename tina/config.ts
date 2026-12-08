@@ -1,6 +1,14 @@
 import { defineConfig, type Template } from "tinacms";
 import { settingsFields, TITLE_CASE } from "./family-settings";
 
+// How an image sits in its frame. Fill crops it to the frame's shape (the default), Whole shows all of it
+// (graphics, logos, flyers, group photos) and Headshot keeps the face in view.
+const FIT_OPTIONS = [
+  { value: "fill", label: "Fill the frame (crops the edges)" },
+  { value: "whole", label: "Show the whole image (graphics, logos, flyers, group photos)" },
+  { value: "face", label: "Headshot (keeps the face in frame)" },
+];
+
 // ---------------------------------------------------------------------------
 // BLOCK LIBRARY
 // Apprentices build pages by stacking these approved sections. They edit the
@@ -68,6 +76,7 @@ const imageText: Template = {
     { type: "string", name: "bullets", label: "Bullet points", list: true },
     { type: "image", name: "image", label: "Image" },
     { type: "string", name: "imageAlt", label: "Image description (for SEO + screen readers)" },
+    { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
     {
       type: "string",
       name: "imageSide",
@@ -432,6 +441,7 @@ export default defineConfig({
           },
           { type: "image", name: "image", label: "Cover image" },
           { type: "string", name: "imageAlt", label: "Cover image description" },
+          { type: "string", name: "imageFit", label: "How the image fits", options: FIT_OPTIONS },
           { type: "boolean", name: "draft", label: "Draft (hidden from the site)" },
           {
             type: "object",

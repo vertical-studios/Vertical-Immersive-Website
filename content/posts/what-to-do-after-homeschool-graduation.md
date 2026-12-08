@@ -6,6 +6,7 @@ author: "Vertical Immersive"
 category: "For Parents"
 image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2e226d6d-5212-443b-aeb6-f53b118af104/Lydia-Emerson.jpg"
 imageAlt: "Portrait of Lydia Emerson, a Vertical Immersive graduate"
+imageFit: whole
 faqs:
   - question: "Can homeschool graduates go to college?"
     answer: "Yes. Colleges admit homeschool graduates every year. Most want a clear transcript, course descriptions, test scores where required, and evidence of activities or work. Check each school's homeschool admissions page, since requirements vary."

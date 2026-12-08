@@ -6,6 +6,7 @@ author: "Vertical Immersive"
 category: "For Parents"
 image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/66aa919557c20c7e5911bd8a/1722697213272/pictureyourchild.jpg"
 imageAlt: "A young adult preparing for a job interview"
+imageFit: whole
 ---
 
 The world of work and education is shifting, and the shift is opening up real opportunities for young adults.
