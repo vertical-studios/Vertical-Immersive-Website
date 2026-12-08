@@ -77,7 +77,7 @@ You don't need a title to start. Volunteer at church, help a neighbor's small bu
 
 ### 5. Try real work
 
-You can't discover whether you love a kind of work until you do some of it. Shadow people, take part-time jobs, try small projects. For practical exercises, read [what to do if you don't know what you want to do](/blog/what-to-do-if-you-dont-know-what-you-want-to-do).
+You can't discover whether you love a kind of work until you do some of it. Shadow people, take part-time jobs, try small projects. For practical exercises, read [how to test-drive careers before you choose](/blog/what-to-do-if-you-dont-know-what-you-want-to-do).
 
 ### 6. Invite wise counsel
 
@@ -117,4 +117,4 @@ Brian Wheeler, our Chief Vision Officer, describes the goal this way: "Everythin
 
 ## Take one faithful step
 
-You don't have to see the whole path today. Pray, serve, try something and ask for counsel. If you'd like to discern your calling alongside other young believers doing real work, we'd love to meet you. Come to a [visit day](/visitday), [book a 15-minute call](/call), or [schedule a tour](/tour).
+You don't have to see the whole path today. Pray, serve, try something and ask for counsel. If you'd like to discern your calling alongside other young believers doing real work, we'd love to meet you. Come to a [visit day](/visitday), [book a 15-minute call](/call) or [schedule a tour](/tour).

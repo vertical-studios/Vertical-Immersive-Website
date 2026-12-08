@@ -77,7 +77,7 @@ To make a work year count:
 - Find a mentor at work or church who will check in regularly
 - Decide in advance when you'll revisit the plan
 
-The risk is drift. A year of work with no goal can turn into three. If you're weighing this option, our comparison of [a gap year vs. a structured program](/blog/gap-year-vs-college-alternative) may help.
+The risk is drift. A year of work with no goal can turn into three. If you're weighing this option, our comparison of [a gap year vs a structured program](/blog/gap-year-vs-college-alternative) may help.
 
 ## What are structured programs, and who are they for?
 

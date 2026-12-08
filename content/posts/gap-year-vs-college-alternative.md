@@ -21,7 +21,7 @@ A gap year is a year you design yourself, usually between high school and whatev
 
 If you have a specific opportunity lined up, like a mission trip or a job offer, a gap year can be great. If you want to build skills, carry real responsibility and have work to show for it in two years, a structured program usually takes you further.
 
-People often search for this as "gap year vs college alternative." Either way, the real question is the same: what's the best use of your next year or two? Here's how the two compare.
+The real question is simple: what's the best use of your next year or two? Here's how the two compare.
 
 ## What is a gap year, really?
 
@@ -82,7 +82,7 @@ Graduates have gone on to roles in marketing, IT support, video production, offi
 
 On a gap year, community depends on where you land. Some students find a wonderful church family or work crew. Others feel isolated as friends leave for school.
 
-In a cohort-based program, community is part of the design. Kaitlyn Smith, COO of Vertical Immersive, puts it this way: "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community."
+In a cohort-based program, community is part of the design. Kaitlyn Smith, our Chief Operating Officer, puts it this way: "If there's one thing I wish everyone knew about Vertical Immersive, it's how these students form a bond and have a strong community."
 
 Students go on field trips, retreats and mission trips together, and each serves on one of two committees: Marketing & Communications or Culture. There are also [houses for men and women](/housing) in Indy's Nora neighborhood. See the [student life page](/student-life) for more.
 
@@ -120,4 +120,4 @@ For a wider look at every path, read our guide to [options after high school in 
 
 ## See one up close
 
-The fastest way to compare is to see a structured program in action, and you'll leave with clear answers whichever path you choose. Come to a [visit day](/visitday), [book a 15-minute call](/call), or [schedule a tour](/tour) of Vertical Immersive.
+The fastest way to compare is to see a structured program in action, and you'll leave with clear answers whichever path you choose. Come to a [visit day](/visitday), [book a 15-minute call](/call) or [schedule a tour](/tour) of Vertical Immersive.

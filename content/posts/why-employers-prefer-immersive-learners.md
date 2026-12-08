@@ -1,5 +1,5 @@
 ---
-title: "Why employers prefer immersive learners: skills and character"
+title: "Skills and character employers want, built through real work"
 description: "Many hiring managers say recent grads aren't ready for work. See the practical skills and character qualities immersive learning builds that employers want."
 date: 2025-04-22
 author: "Vertical Immersive"
@@ -10,7 +10,7 @@ imageAlt: "Title graphic reading Why Employers Prefer Immersive Learners over a 
 
 ## The gap between diplomas and readiness
 
-Here is a truth many colleges would rather not discuss: a lot of employers don't think recent graduates are ready for the workplace. In a [2024 Intelligent.com survey of 966 hiring decision-makers](https://www.intelligent.com/1-in-6-companies-are-hesitant-to-hire-recent-college-graduates/), 53% said recent college graduates are unprepared for the workforce, and 75% said some or all of the recent graduates they hired that year were unsatisfactory.
+Here's a hard truth: a lot of employers don't think recent graduates are ready for the workplace. In a [2024 Intelligent.com survey of 966 hiring decision-makers](https://www.intelligent.com/1-in-6-companies-are-hesitant-to-hire-recent-college-graduates/), 53% said recent college graduates are unprepared for the workforce, and 75% said some or all of the recent graduates they hired that year were unsatisfactory.
 
 The gap is real. Companies end up teaching new graduates basic workplace skills they expected those graduates to have. Meanwhile, positions go unfilled because candidates with the right mix of practical ability and character are hard to find.
 

@@ -19,11 +19,11 @@ Employers are recognizing a simple truth: practical skills and experience often 
 
 They're looking for self-starters who can contribute quickly, problem-solvers who adapt on the fly and people who bring fresh perspectives. That shift lines up well with an immersive, faith-based approach to work and purpose.
 
-Picture your child walking into a job interview with more than a piece of paper. They bring real-world skills, hands-on experience and the confidence to take on new challenges. And they are not carrying thousands of dollars of school debt. That is not a pipe dream. It can be your child's reality.
+Picture your child walking into a job interview with more than a piece of paper. They bring real-world skills, hands-on experience and the confidence to take on new challenges. And they are not carrying thousands of dollars of school debt. With the right first step, that's a realistic goal.
 
 ## Is a degree still important?
 
-For some careers, yes. Nursing and engineering, for example, still require further schooling, and that is a fine path when a student's calling requires it. But a degree is no longer the golden ticket it once was. Employers want to see how young people apply knowledge in real situations and use their God-given talents to make a tangible impact.
+For some careers, yes. Nursing and engineering, for example, still require further schooling, and that is a fine path when a student's calling requires it. But a degree on its own no longer guarantees a good job. Employers want to see how young people apply knowledge in real situations and use their God-given talents to make a tangible impact.
 
 ## Where immersive learning fits
 

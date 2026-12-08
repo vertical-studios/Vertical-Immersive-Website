@@ -40,7 +40,7 @@ Ways to earn while learning:
 - **Part-time jobs** with a predictable schedule, ideally 10 to 20 hours a week during the school year
 - **Summer work** saved almost entirely toward the next year's bill
 - **Paid internships** in the student's field of interest
-- **Paid apprenticeships**, where the work itself is part of the training (we explain the difference in our guide to [paid apprenticeships vs. internships](/blog/paid-apprenticeships-vs-internships))
+- **Paid apprenticeships**, where the work itself is part of the training (we explain the difference in our guide to [paid apprenticeships vs internships](/blog/paid-apprenticeships-vs-internships))
 - **Freelance or small-business work** like video editing, design, tutoring or lawn care
 
 The best arrangements connect the job to the student's future career. Ten hours a week at a marketing agency builds more than ten hours a week at a job with no link to anything your student wants to do, though both pay the bills.
@@ -104,7 +104,7 @@ A few honest caveats belong next to that math:
 - Tuition is not the only cost. Books for some classes, a personal computer, housing, transportation and food are additional.
 - Earnings that go toward tuition are not available for rent and groceries, so plan the whole budget.
 
-Tuition is $12,000 a year. The program also lists an average net cost of about $4,500 a year, and notes that needs-based scholarships, studio work and apprenticeships lower the net cost for every student. According to the same page, 99% of students graduate debt free.
+Tuition is $12,000 a year. The same page lists an average net cost of about $4,500 a year, and need-based scholarships and apprenticeships can lower it further. It also reports that 99% of students graduate debt free.
 
 The trade-off: Vertical Immersive is not a degree program. For careers that require a degree, it isn't a replacement, though some graduates go on to further schooling like nursing or engineering with a clearer plan.
 

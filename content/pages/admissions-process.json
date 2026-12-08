@@ -1,5 +1,5 @@
 {
-  "title": "Admissions: How to Apply | Vertical Immersive",
+  "title": "How to Apply: Admissions in Three Steps | Vertical Immersive",
   "description": "Applying to Vertical Immersive takes three steps: tour and interview, apply, then enroll. Virtual interviews available. Here's exactly what to expect.",
   "noindex": false,
   "blocks": [
@@ -78,12 +78,12 @@
         {
           "title": "Campus tour",
           "body": "45 minutes with our staff, usually Thursdays between 10am and 2pm.",
-          "linkLabel": "Book a Tour",
+          "linkLabel": "Schedule a Tour",
           "linkHref": "/tour"
         },
         {
           "title": "Visit Day",
-          "body": "Spend a day with us. Next dates: December 2, 2026, February 24 and April 28, 2027.",
+          "body": "Spend a day with us. Next dates: February 24 and April 28, 2027.",
           "linkLabel": "RSVP",
           "linkHref": "/visitday"
         },
@@ -118,8 +118,8 @@
           "answer": "Yes. If you can't visit in person, [contact us](/contact-us) to schedule a virtual interview."
         },
         {
-          "question": "When does the semester start?",
-          "answer": "For Fall 2026, orientation was August 17 and the first day of classes was August 19. We'll confirm Fall 2027 dates on your tour or a [15-minute call](/call)."
+          "question": "When does the next school year start?",
+          "answer": "Fall 2026 orientation was August 17, and classes began August 19. We'll confirm Fall 2027 dates on your tour or a [15-minute call](/call). We'll confirm Fall 2027 dates on your tour or a [15-minute call](/call)."
         },
         {
           "question": "Can my parents come to the tour?",

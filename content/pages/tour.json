@@ -1,11 +1,11 @@
 {
-  "title": "Schedule a Campus Tour | Vertical Immersive",
+  "title": "Schedule a Campus Tour in Carmel, IN | Vertical Immersive",
   "description": "Book a 45-minute campus tour in Carmel, usually Thursdays from 10am to 2pm. Meet our team, see the space and get straight answers about the program.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Book a tour",
+      "headline": "Schedule a tour",
       "body": "You'll spend 45 minutes with our staff at 10330 N Meridian St, Suite 300, in Carmel, usually Thursdays between 10am and 2pm. Bring your parents and your hardest questions.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/2993c19e-1767-4887-a99f-aba8c0bdb5a2/1W3A0578.jpg"
     },

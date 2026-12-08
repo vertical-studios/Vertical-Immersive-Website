@@ -13,7 +13,7 @@ faqs:
     answer: "Licensed professions such as registered nursing, engineering, teaching, accounting, medicine and law require specific degrees, and often graduate school. Many roles in business, sales, marketing, operations, media and entrepreneurship care more about skills and experience. Check real job postings and licensing rules in your state for the careers your teen is considering."
   - question: "What if our teen hasn't settled on a field yet?"
     answer: "Test before you commit to four years of tuition. A program that lets students test-drive several fields on real work, or a year of focused work experience, can produce a clear plan and save money. Our guide to [finding your lane](/blog/what-to-do-if-you-dont-know-what-you-want-to-do) walks through practical exercises."
-  - question: "Is Vertical Immersive a substitute for a college degree?"
+  - question: "Is Vertical Immersive a degree program?"
     answer: "No. Vertical Immersive is a two-year, Christ-centered immersive program, not a degree program. Students earn our Foundations Certificate along with real client work, the opportunity to secure a paid apprenticeship and spiritual formation. Some graduates go on to further schooling, like nursing or engineering, when their path requires it."
 ---
 
@@ -87,7 +87,7 @@ Signs your student may do their best work in a different first step:
 - They ask "when will I actually use this?" and mean it
 - They want mentors who expect a lot
 
-For students like this, two years of real work, mentoring and faith formation can turn ambition into a clear plan. If you're weighing a gap year against a structured program, see our comparison of [a gap year vs. a structured program](/blog/gap-year-vs-college-alternative).
+For students like this, two years of real work, mentoring and faith formation can turn ambition into a clear plan. If you're weighing a gap year against a structured program, see our comparison of [a gap year vs a structured program](/blog/gap-year-vs-college-alternative).
 
 ## What does my student actually want?
 

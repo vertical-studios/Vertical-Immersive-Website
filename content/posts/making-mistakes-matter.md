@@ -21,7 +21,7 @@ Let us ask you something. How did you learn to ride a bike? Was it by watching v
 
 The answer is obvious. Some things can only be learned through direct experience, including failure. Yet many schools have become reluctant to let students fail.
 
-In an effort to support students' emotional health, traditional schools often protect them from potential mistakes and give them a lot of leeway. That robs students of learning that only comes from messing up and facing the consequences.
+Many classrooms are built to keep the cost of a mistake low, which is kind, but it also limits the learning that comes from messing up and making it right.
 
 That approach misunderstands how deep learning happens. We tend to remember what we have done with our hands and wrestled through far better than what we have only read or heard, and a mistake we had to fix often teaches more than a success we coasted to.
 

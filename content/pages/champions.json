@@ -1,5 +1,5 @@
 {
-  "title": "Become a Champion | Vertical Immersive",
+  "title": "Become a Champion: Mentor, Hire or Give | Vertical Immersive",
   "description": "Business and ministry leaders: hire, mentor or give to shape the next generation of Kingdom-minded professionals. Join us at a monthly Champion Day.",
   "noindex": false,
   "blocks": [
@@ -33,7 +33,7 @@
       "tone": "sand",
       "items": [
         {
-          "title": "Hire value-aligned talent",
+          "title": "Hire values-aligned talent",
           "body": "Bring on apprentices who already practice integrity, excellence and generosity. They're taught that work is worship, so they show up with professional skill and a heart for service.",
           "linkLabel": "See Hiring Options",
           "linkHref": "/employers"
@@ -94,7 +94,7 @@
     {
       "_template": "ctaBanner",
       "heading": "Become a Champion",
-      "body": "Hire a graduate who shares your values, build a talent pipeline (Business Sponsor levels start at $300 a month), fund scholarships, or speak into tomorrow's leaders. Whichever fits, let's talk.",
+      "body": "Hire a graduate who shares your values, build a talent pipeline (Business Sponsor levels start at $300 a month), fund scholarships or speak into tomorrow's leaders. Whichever fits, let's talk.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
       "buttons": [
         {

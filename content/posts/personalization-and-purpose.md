@@ -45,7 +45,7 @@ That starts with individualized coaching and professional mentorship. From day o
 
 **Students can consider multiple career fields before specializing.** Instead of committing right away to a narrow major, they test-drive different areas through project work, job shadowing and informational interviews. We maintain a network of professionals, our [champions](/champions), who offer apprenticeships, hire graduates, teach classes, open their spaces and sponsor mission work. They support our students because they believe empowering the next generation creates immeasurable impact. Your student will meet these professionals at our events, which introduces them to careers they might not have known about. Our [career paths](/career-paths) page shows the range.
 
-As your child uncovers their talents and passions, they adjust their focus. That flexibility prevents the painful start-over that's so common in traditional education.
+As your child uncovers their talents and passions, they adjust their focus. That flexibility makes a costly start-over far less likely.
 
 ## Faster discovery through real-world exposure
 

@@ -1,6 +1,6 @@
 {
   "title": "Events and Academic Calendar | Vertical Immersive",
-  "description": "Open houses, Visit Days, Champion Days and semester dates at Vertical Immersive in Carmel. RSVP for the Winter Open House on December 2.",
+  "description": "Visit Days, Champion Days and semester dates at Vertical Immersive in Carmel, IN. See what's coming up and RSVP for our next Visit Day on February 24, 2027.",
   "noindex": false,
   "blocks": [
     {
@@ -10,7 +10,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/28810da5-bf33-478f-ab3f-f10897e67648/FB_IMG_1762531327043.jpg",
       "buttons": [
         {
-          "label": "RSVP for the Open House",
+          "label": "RSVP for Visit Day",
           "href": "#rsvp",
           "style": "primary"
         }
@@ -18,15 +18,15 @@
     },
     {
       "_template": "imageText",
-      "heading": "Winter Open House: Wednesday, December 2",
-      "body": "It's a relaxed, drop-in evening for students and families. Tour our space, meet current students and staff, and see how the two-year program works.\n\nStop by anytime between 4pm and 7pm and stay as long as you'd like. Bring your questions. We'd love to hear them.\n\n**Free event. Registration required.**\n\nThis is separate from our December 2 Visit Day, which is a daytime visit. [See Visit Day](/visitday).",
-      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/924d08cf-e545-4060-a0ea-3dbf5dfbf79f/Screenshot+2026-11-09+at+1.11.54%E2%80%AFPM.png",
-      "imageAlt": "Winter Open House announcement graphic",
-      "imageFit": "whole",
+      "heading": "Next Visit Day: Wednesday, February 24",
+      "body": "Spend a day with us. Meet current students and staff, sit in on a class and have lunch on us. Bring your questions. We'd love to hear them.\n\nCan't make it? Another Visit Day is coming up on April 28, 2027. [See Visit Day](/visitday).",
+      "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/86a46f1e-1aaa-476d-b19b-0d27dc903c99/discipleshipclass.jpg",
+      "imageAlt": "Vertical Immersive students in a discipleship class",
+      "imageFit": "fill",
       "imageSide": "right",
       "buttons": [
         {
-          "label": "RSVP for December 2",
+          "label": "RSVP for February 24",
           "href": "#rsvp",
           "style": "primary"
         }
@@ -34,10 +34,10 @@
     },
     {
       "_template": "embed",
-      "heading": "RSVP for the Winter Open House",
-      "kind": "form",
-      "widgetId": "qx2xicp6owA3fXaVpl3V",
-      "height": 800,
+      "heading": "RSVP for Visit Day",
+      "kind": "booking",
+      "widgetId": "35iajGQxu3oIK5mtTenx",
+      "height": 900,
       "anchor": "rsvp"
     },
     {
@@ -47,7 +47,7 @@
       "items": [
         {
           "title": "Visit Day",
-          "body": "Spend a day with us. You'll meet our staff and students, sit in on a class, and lunch is on us.",
+          "body": "Spend a day with us. You'll meet our staff and students and sit in on a class. Lunch is on us.",
           "linkLabel": "See Visit Day Dates",
           "linkHref": "/visitday"
         },

@@ -1,5 +1,5 @@
 ---
-title: "October Champions Day: thanking the people behind our students"
+title: "October Champion Day: thanking the people behind our students"
 description: "At October Champions Day, we welcomed the champions who support Vertical Immersive students for a tour, conversation, lunch and a talk from Brian Wheeler."
 date: 2025-04-10
 author: "Vertical Immersive"
@@ -8,7 +8,7 @@ image: "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1
 imageAlt: "Brian Wheeler speaking to champions about how they can impact Vertical Immersive students"
 ---
 
-On October 30th, we celebrated Champions Day at Vertical Immersive. It was our honor to welcome the people whose dedication and support embody our Vertical Values: intention, service, innovation, transformation and achievement.
+On October 30, we celebrated Champion Day at Vertical Immersive. It was our honor to welcome the people whose dedication and support embody our Vertical Values: Intention, Service, Innovation, Transformation and Achievement.
 
 ## What the day looked like
 

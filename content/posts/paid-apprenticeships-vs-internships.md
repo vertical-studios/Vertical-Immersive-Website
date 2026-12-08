@@ -27,7 +27,7 @@ An apprenticeship is paid, structured, on-the-job training. You work alongside e
 
 Apprenticeships are most often associated with skilled trades like electrical work and plumbing, but they now show up in healthcare, IT, business, marketing and many other fields.
 
-### Registered vs. informal apprenticeships
+### Registered vs informal apprenticeships
 
 Here's an important distinction many families miss, and it's worth knowing before you compare offers. A **registered apprenticeship** is a specific, formal category in the United States. According to [Apprenticeship.gov](https://www.apprenticeship.gov/employers/registered-apprenticeship-program), registered apprenticeships are approved and validated by the U.S. Department of Labor or a State Apprenticeship Agency, and they include:
 

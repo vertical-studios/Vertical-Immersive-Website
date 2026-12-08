@@ -1,6 +1,6 @@
 ---
 title: "Fall 2025 capstones: first-year students serve real clients"
-description: "Our first-year students took on fall 2025 capstone projects for Wisdom Builders, Soundpointe and Vertical Life. Here is what each team took on and learned."
+description: "Our first-year students took on fall 2025 capstone projects for Wisdom Builders, SoundPointe and Vertical Life. Here is what each team took on and learned."
 date: 2025-11-25
 author: "Vertical Immersive"
 category: "News and Stories"
@@ -27,11 +27,11 @@ Wisdom Builders is a school that helps homeschool kids and teens learn and grow,
 >
 > Noah H.
 
-## Soundpointe: a new website, logo and video
+## SoundPointe: a new website, logo and video
 
-Soundpointe is a Christian music academy dedicated to helping students grow in both skill and spirit. It offers lessons in a variety of instruments and vocal training, in a supportive environment where students develop their musical abilities while strengthening their faith. Soundpointe is part of Crosspointe Christian Academy.
+SoundPointe is a Christian music academy dedicated to helping students grow in both skill and spirit. It offers lessons in a variety of instruments and vocal training, in a supportive environment where students develop their musical abilities while strengthening their faith. SoundPointe is part of Crosspointe Christian Academy.
 
-To extend Soundpointe's reach, the student team took on a new professional website that highlights the academy's values, programs and registration options. The team also took on a new logo, other design collateral and a short video showing Soundpointe's mission and community. (Reflection from Alea F.)
+To extend SoundPointe's reach, the student team took on a new professional website that highlights the academy's values, programs and registration options. The team also took on a new logo, other design collateral and a short video showing SoundPointe's mission and community. (Reflection from Alea F.)
 
 ## Vertical Life: explaining the ecosystem
 

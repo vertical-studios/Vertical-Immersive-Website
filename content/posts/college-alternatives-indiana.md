@@ -114,4 +114,4 @@ Then talk to people who have taken each path. A 20-minute coffee with someone tw
 
 ## See it before you decide
 
-If Vertical Immersive sounds like your kind of challenge, judge it in person. Come to a [visit day](/visitday), [book a 15-minute call](/call) with our team, or [schedule a tour](/tour).
+If Vertical Immersive sounds like your kind of challenge, judge it in person. Come to a [visit day](/visitday), [book a 15-minute call](/call) with our team or [schedule a tour](/tour).

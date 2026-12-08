@@ -1,12 +1,12 @@
 {
-  "title": "Tuition and Net Cost | Vertical Immersive",
+  "title": "Tuition and Net Cost: $12,000 a Year | Vertical Immersive",
   "description": "Tuition is $12,000 a year, $24,000 for two years before earnings and aid, with an average net cost near $4,500 a year. See the full breakdown.",
   "noindex": false,
   "blocks": [
     {
       "_template": "hero",
       "headline": "What it costs, and what it pays",
-      "body": "Direction before debt. Here you'll also earn, and a paid year-two apprenticeship, if you secure one, can offset most or all of tuition.",
+      "body": "Direction before debt. You earn while you're here, and a paid year-two apprenticeship, if you secure one, can offset most or all of tuition.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/1719420175128-0QVPSUEOD8FJMKF2QD5H/White+Mountain.png",
       "buttons": [
         {
@@ -125,7 +125,7 @@
     {
       "_template": "richText",
       "heading": "What's not included",
-      "body": "Plan for these on top of tuition:\n\n* Books for some classes\n* Your own computer\n* Housing, $500 a month if you live in our [student houses](/housing)\n* Getting to and from campus each day\n* Food\n* An optional mission trip: students who go fundraise $3,000 for the [Greece trip](/mission)\n\nWe know that list adds up. Needs-based scholarships, studio work and apprenticeships lower the net cost for every student, so ask us what yours could look like.",
+      "body": "Plan for these on top of tuition:\n\n* Books for some classes\n* Your own computer\n* Housing, $500 a month if you live in our [student houses](/housing)\n* Getting to and from campus each day\n* Food\n* An optional mission trip: students who go fundraise $3,000 for the [Greece trip](/mission)\n\nWe know that list adds up. Need-based scholarships, part-time work and paid apprenticeships can lower your net cost, so ask us what yours could look like.",
       "tone": "light"
     },
     {
@@ -138,7 +138,7 @@
         },
         {
           "question": "How do you figure the average net cost?",
-          "answer": "It's the typical yearly cost for a student completing our two-year Foundations Certificate, after the income students earn from studio work and apprenticeships. It doesn't include housing and meals."
+          "answer": "It's the typical yearly cost for a student completing our two-year Foundations Certificate, after the income students earn from part-time work and apprenticeships. It doesn't include housing and meals."
         },
         {
           "question": "Can I work while I'm in the program?",
@@ -150,11 +150,11 @@
         },
         {
           "question": "Are there scholarships or financial aid?",
-          "answer": "Yes. Needs-based scholarships, studio work and apprenticeships lower the net cost for every student. Ask about scholarships and payment details on a [15-minute call](/call)."
+          "answer": "Yes. Need-based scholarships are available, and part-time work and paid apprenticeships can lower your net cost further. Ask about scholarships and payment details on a [15-minute call](/call)."
         },
         {
           "question": "Can I use federal student loans or FAFSA?",
-          "answer": "No. Federal aid like FAFSA requires an accredited school, and we aren't one. Families usually combine savings, student earnings and needs-based scholarships. Talk through your numbers on a [15-minute call](/call)."
+          "answer": "No. Federal aid like FAFSA requires an accredited school, and we aren't one. Families usually combine savings, student earnings and need-based scholarships. Talk through your numbers on a [15-minute call](/call)."
         },
         {
           "question": "How much is housing?",

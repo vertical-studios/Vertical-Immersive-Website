@@ -8,9 +8,9 @@ image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8
 imageAlt: "A group of Vertical Immersive students working together"
 ---
 
-Let's be honest for a moment. In the job market, employers want something even more than technical know-how. They want soft skills: communication that connects, teamwork that works, adaptability and problem solving that produces results.
+Let's be honest for a moment. In the job market, employers want something even more than technical know-how. They want soft skills: clear communication, real teamwork, adaptability and problem solving.
 
-These are not nice-to-haves anymore. They are must-haves. And many candidates whose preparation is classroom-only fall short here. This is where immersive learning shines.
+These are not nice-to-haves anymore. They are must-haves. And many candidates whose preparation is classroom-only fall short here. Real projects are where those skills get built.
 
 ## Soft skills grow through real projects
 
@@ -20,7 +20,7 @@ In immersive environments, students also face new challenges constantly. They le
 
 ## Character is the other half
 
-Now for something close to our hearts, and probably yours too: character. In a faith-based program, we are not only developing skills. We are shaping hearts. We cultivate integrity that stands firm, empathy that reaches out and servant leadership that lifts others up.
+Now for something close to our hearts, and probably yours too: character. In a faith-based program, we are not only developing skills. We are shaping hearts. We work on integrity, empathy and servant leadership, and students practice them on teams where the stakes are real.
 
 Imagine your child stepping into their first job with a set of skills and a strong moral compass. Picture them handling workplace challenges with grace and wisdom, and treating colleagues and clients with genuine care and respect. That kind of preparation sets them apart in a world hungry for principled leadership.
 
