@@ -54,7 +54,11 @@ const GTM_ID = import.meta.env.PUBLIC_GTM_ID || "GTM-WZ9MGJW9";
     <!-- Bebas Neue Pro (Adobe Fonts kit "Vertical Immersive Website"). The kit is
          licensed for verticalimmersive.life, *.vercel.app and localhost; add any
          new domain at fonts.adobe.com or headings fall back to Arial Narrow. -->
-    <link rel="stylesheet" href="https://use.typekit.net/sfx1sww.css" />
+    <!-- Loaded without blocking first paint: until it arrives, headings use the size-matched
+         stand-ins in global.css, so nothing moves when Bebas swaps in. -->
+    <link rel="preload" as="style" href="https://use.typekit.net/sfx1sww.css" />
+    <link rel="stylesheet" href="https://use.typekit.net/sfx1sww.css" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://use.typekit.net/sfx1sww.css" /></noscript>
     <!-- Roboto loads without blocking first paint; the system body font shows
          until it arrives (display=swap). -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" media="print" onload="this.media='all'" />

@@ -6,6 +6,23 @@
    it to Vertical Life. Flat fills only: no gradients or drop shadows on brand colors.
    Black and white at reduced opacity are used only for hairlines and secondary text.
    Layout, type sizes and buttons come from family.css; this file sets colors and texture only. */
+/* Size-matched stand-ins for Bebas Neue Pro while the Adobe Fonts kit loads, so headings and the nav
+   keep the same width and line height before and after it arrives (no layout shift, no nav wrapping).
+   Measured: Bebas Neue Pro is 64% as wide as Arial and 68% as wide as Roboto; ascent 0.92em, descent 0.20em.
+   The overrides are divided by size-adjust, because browsers scale them by it. */
+@font-face {
+  font-family: "bebas-fallback-arial";
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("LiberationSans-Bold"), local("Helvetica Bold"), local("Helvetica-Bold");
+  font-weight: 100 900;
+  size-adjust: 64%; ascent-override: 143.75%; descent-override: 31.25%; line-gap-override: 0%;
+}
+@font-face {
+  font-family: "bebas-fallback-roboto";
+  src: local("Roboto Bold"), local("Roboto-Bold");
+  font-weight: 100 900;
+  size-adjust: 68.2%; ascent-override: 134.9%; descent-override: 29.33%; line-gap-override: 0%;
+}
+
 :root {
   --black: #000000;
   --white: #ffffff;
@@ -24,7 +41,7 @@
   --line-on-dark: rgb(255 255 255 / 0.18);
   --radius: 3px;
 
-  --font-display: "bebas-neue-pro", "Bebas Neue", "Arial Narrow", Impact, sans-serif;
+  --font-display: "bebas-neue-pro", "bebas-fallback-arial", "bebas-fallback-roboto", "Bebas Neue", "Arial Narrow", Impact, sans-serif;
   --font-body: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
   --display: var(--font-display);
   --body: var(--font-body);
