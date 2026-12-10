@@ -52,7 +52,7 @@ const schema: Record<string, unknown>[] = [
     url,
     articleSection: d.category,
     inLanguage: "en-US",
-    ...(d.image ? { image: sized(d.image, 1500) } : {}),
+    ...(d.image ? { image: new URL(sized(d.image, 1500), Astro.site).href } : {}),
   },
   {
     "@context": "https://schema.org",

@@ -18,9 +18,12 @@ const { title, description, noindex, settings, schema, image, ogType = "website"
 const cleanPath =
   Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "").replace(/\/$/, "") || "/";
 const canonical = new URL(cleanPath, Astro.site);
-const ogImage =
+// og:image must be an absolute URL for link previews; uploads in public/ are site-relative.
+const ogImage = new URL(
   image ||
-  "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6a1a04993eedf44cc48d9386/1780090009717/Vertical+Immersive+FB+Cover.png?format=1500w";
+  "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/6a1a04993eedf44cc48d9386/1780090009717/Vertical+Immersive+FB+Cover.png?format=1500w",
+  Astro.site,
+).href;
 const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 // Existing Vertical Immersive tag manager container (it fires GA4 G-V82JG2ZTW4).
 const GTM_ID = import.meta.env.PUBLIC_GTM_ID || "GTM-WZ9MGJW9";

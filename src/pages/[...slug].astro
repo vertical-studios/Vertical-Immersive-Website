@@ -40,7 +40,7 @@ const orgSchema = isHome
       url: `${SITE}/`,
       description: page.description,
       logo: LOGO,
-      ...(heroImage ? { image: sized(heroImage, 1500) } : {}),
+      ...(heroImage ? { image: new URL(sized(heroImage, 1500), Astro.site).href } : {}),
       email: "explore@thevertical.life",
       address: {
         "@type": "PostalAddress",
