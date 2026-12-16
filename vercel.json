@@ -271,8 +271,8 @@
     },
     {
       "source": "/s/Champions-Sponsor-Member-Tiers.pdf",
-      "destination": "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/t/692dc3653d2e275e727c469a/1764606821221/Champions+Sponsor+Member+Tiers.pdf",
-      "permanent": false
+      "destination": "/uploads/champions-sponsor-member-tiers.pdf",
+      "permanent": true
     }
   ],
   "headers": [
