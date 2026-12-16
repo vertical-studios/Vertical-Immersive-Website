@@ -10,7 +10,18 @@
     },
     {
       "source": "/news-highlights",
+      "has": [{ "type": "query", "key": "format", "value": "rss" }],
+      "destination": "/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights",
       "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/vertical-studio-highlight-artist-development-studio",
+      "destination": "/blog/partner-spotlight-artist-development-studio",
       "permanent": true
     },
     {
@@ -36,6 +47,11 @@
     {
       "source": "/news-highlights/:slug",
       "destination": "/blog/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/news-highlights/:path*",
+      "destination": "/blog",
       "permanent": true
     },
     {
@@ -211,6 +227,36 @@
     {
       "source": "/store",
       "destination": "/donate",
+      "permanent": true
+    },
+    {
+      "source": "/store/events",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/store/makers-market",
+      "destination": "/makers-market",
+      "permanent": true
+    },
+    {
+      "source": "/store/p/makers-market-booth-space",
+      "destination": "/makers-market",
+      "permanent": true
+    },
+    {
+      "source": "/store/p/champions1024",
+      "destination": "/champions",
+      "permanent": true
+    },
+    {
+      "source": "/store/p/teensummit(.*)",
+      "destination": "/student-work",
+      "permanent": true
+    },
+    {
+      "source": "/store/:path*",
+      "destination": "/events",
       "permanent": true
     },
     {
