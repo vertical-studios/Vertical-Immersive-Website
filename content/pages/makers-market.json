@@ -6,12 +6,12 @@
     {
       "_template": "hero",
       "headline": "Makers Market",
-      "body": "Your kids don't have to wait until they're grown to start a business. At Makers Market they'll build a product, set up a booth and sell it to real customers.",
+      "body": "Your kids don't have to wait until they're grown to start a business. At Makers Market they'll build a product, set up a booth and sell it to real customers. Registration is closed for now and opens again in the fall.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/e77069b6-59f1-4327-ab4b-783ff9bbaffe/makersmarket.jpg",
       "buttons": [
         {
-          "label": "Register for Makers Market",
-          "href": "https://itsverticalimmersive.life/makers-market-registration",
+          "label": "Request Information",
+          "href": "/contact-us",
           "style": "primary"
         }
       ]
@@ -92,19 +92,14 @@
     },
     {
       "_template": "ctaBanner",
-      "heading": "Ready to sell what your kids make?",
-      "body": "Save your booth for $20, or ask us a question first. We'll get back to you.",
+      "heading": "Planning ahead for the fall?",
+      "body": "Registration is closed for now and opens again in the fall. Have a question before then? Ask us, and we'll get back to you.",
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/51743d41-b0d2-4a6e-b828-4fab90d4ab65/IMG_1712-scaled.jpg",
       "buttons": [
         {
-          "label": "Register for Makers Market",
-          "href": "https://itsverticalimmersive.life/makers-market-registration",
-          "style": "primary"
-        },
-        {
           "label": "Request Information",
           "href": "/contact-us",
-          "style": "secondary"
+          "style": "primary"
         }
       ]
     }
