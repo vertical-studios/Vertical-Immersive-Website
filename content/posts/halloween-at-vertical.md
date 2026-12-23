@@ -4,7 +4,7 @@ description: "Our students dressed up for classes on Halloween, and the costumes
 date: 2025-04-10
 author: "Vertical Immersive"
 category: "News and Stories"
-image: "https://static1.squarespace.com/static/667c450ccef1c76b7cebfd4c/667d7fa8f65ec14f7c6779c9/67f80930d4a4c734e985da4e/1744893589247/Screenshot+2025-04-17+083803.png"
+image: "/uploads/halloween-at-vertical.webp"
 imageAlt: "Vertical Immersive students posing together in Halloween costumes"
 imageFit: whole
 ---

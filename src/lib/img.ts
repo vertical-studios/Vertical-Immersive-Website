@@ -12,7 +12,14 @@ export function sized(src?: string, width = 1500): string {
   return src;
 }
 
+// Local hero photos that also ship a phone-size copy: full width, then the smaller file.
+const LOCAL: Record<string, string> = {
+  "/uploads/home-hero.webp": "/uploads/home-hero-900.webp 900w, /uploads/home-hero.webp 2500w",
+  "/uploads/group-photo.webp": "/uploads/group-photo-750.webp 750w, /uploads/group-photo.webp 1500w",
+};
+
 export function srcset(src?: string): string | undefined {
+  if (src && LOCAL[src]) return LOCAL[src];
   if (!src || !SQUARESPACE.test(src)) return undefined;
   return [500, 750, 1000, 1500, 2500].map((w) => `${sized(src, w)} ${w}w`).join(", ");
 }
