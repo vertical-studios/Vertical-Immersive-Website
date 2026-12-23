@@ -4,14 +4,15 @@ import Buttons from "../Buttons.astro";
 const { heading, body, rows = [], buttons } = Astro.props;
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"];
 const KEYS = ["mon", "tue", "wed", "thu", "fri"];
-// Colors follow the program overview flyer: yellow for life-skills days,
-// black for community days, green for classes.
-const kind = (t = "") =>
-  /class/i.test(t) ? "class"
-  : /life skill|discipleship/i.test(t) ? "life"
-  : /field|trip|speaker|community/i.test(t) ? "field"
-  : /apprentice|paid work/i.test(t) ? "work"
-  : "free";
+// Neighboring days with the same text and popup join into one wide cell, so
+// year two reads as a single apprenticeship bar instead of four copies.
+const cells = (r: any) =>
+  KEYS.reduce((out: any[], k, i) => {
+    const last = out.at(-1);
+    if (last && r[k] && last.text === r[k] && last.info === r[k + "Info"]) { last.span++; last.day = `${last.from} to ${DAYS[i]}`; }
+    else out.push({ k, text: r[k], info: r[k + "Info"], span: 1, from: DAYS[i], day: DAYS[i] });
+    return out;
+  }, []);
 const uid = Math.random().toString(36).slice(2, 8);
 ---
 <section class="section week bg-white" data-week data-tina-field={tf(Astro.props)}>
@@ -26,28 +27,22 @@ const uid = Math.random().toString(36).slice(2, 8);
       {rows.map((r: any, ri: number) => (
         <div class="row">
           <span class="who" data-tina-field={tf(r, "label")}>{r.label}</span>
-          {KEYS.map((k, ci) => {
-            const text = r[k];
-            const info = r[k + "Info"];
+          {cells(r).map(({ k, text, info, span, day }: any, ci: number) => {
             const id = `wk-${uid}-${ri}-${ci}`;
+            const style = `--d:${ri * 350 + ci * 110}ms;--span:${span}`;
             return info ? (
-              <button type="button" class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`} data-tina-field={tf(r, k)} aria-describedby={id} aria-label={`${r.label}, ${DAYS[ci]}: ${text}`}>
+              <button type="button" class="cell" style={style} data-tina-field={tf(r, k)} aria-describedby={id} aria-label={`${r.label}, ${day}: ${text}`}>
+                <span class="day" aria-hidden="true">{day}</span>
                 <span class="txt">{text}</span>
-                <span class="tip" role="tooltip" id={id}><strong>{DAYS[ci]}: {text}</strong>{info}</span>
+                <span class="tip" role="tooltip" id={id}><strong>{day}: {text}</strong>{info}</span>
               </button>
             ) : (
-              <span class:list={["cell", kind(text)]} style={`--d:${ri * 350 + ci * 110}ms`} data-tina-field={tf(r, k)}>{text}</span>
+              <span class="cell" style={style} data-tina-field={tf(r, k)}><span class="day">{day}</span><span class="txt">{text}</span></span>
             );
           })}
         </div>
       ))}
     </div>
-    <ul class="key" aria-hidden="true">
-      <li><i class="life"></i>Life skills and discipleship</li>
-      <li><i class="field"></i>Field trips and guest speakers</li>
-      <li><i class="class"></i>Classes</li>
-      <li><i class="work"></i>Paid apprenticeship</li>
-    </ul>
     <Buttons buttons={buttons} />
   </div>
 </section>
@@ -76,7 +71,7 @@ const uid = Math.random().toString(36).slice(2, 8);
   .head span { font: 600 1.3rem/1 var(--font-display); text-align: center; padding-bottom: 4px; }
   .who { font: 600 1.5rem/1.05 var(--font-display); display: flex; align-items: center; }
   .cell {
-    position: relative; min-width: 0; min-height: 76px; display: grid; place-items: center; text-align: center;
+    position: relative; grid-column: span var(--span, 1); min-width: 0; min-height: 76px; display: grid; place-items: center; text-align: center;
     padding: 10px 8px; border-radius: var(--radius); border: 0; font: 700 0.92rem/1.25 var(--font-body);
     hyphens: auto; overflow-wrap: anywhere;
   }
@@ -84,12 +79,10 @@ const uid = Math.random().toString(36).slice(2, 8);
   button.cell:focus-visible, button.cell.is-open { transform: translateY(-3px); z-index: 5; }
   @media (hover: hover) { button.cell:hover { transform: translateY(-3px); z-index: 5; } }
   button.cell .txt::after { content: "+"; display: inline-block; margin-left: 6px; font-weight: 700; opacity: 0.7; }
-  /* Green codes these two without putting text on green. */
-  .class { background: var(--white); color: var(--black); box-shadow: inset 0 0 0 3px var(--green); }
-  .work { background: var(--black); color: var(--green); box-shadow: inset 0 0 0 3px var(--green); }
-  .life { background: var(--yellow); color: var(--black); }
-  .field { background: var(--black); color: var(--white); }
-  .free { background: var(--white); color: var(--black); border: 2px solid var(--black); font-weight: 500; }
+  /* One look per year, no color code: year one outlined, year two solid. */
+  .cell { background: var(--white); color: var(--black); box-shadow: inset 0 0 0 2px var(--black); }
+  .day { display: none; }
+  .row:nth-child(3) .cell { background: var(--black); color: var(--white); }
 
   /* Popups open above the cell; the script flips them below (.tip-below) when
      the sticky header would cover them and nudges them sideways (--tip-x) so
@@ -120,15 +113,16 @@ const uid = Math.random().toString(36).slice(2, 8);
   /* Escape hides the popup until the pointer or focus moves on. */
   button.cell.tip-off .tip { opacity: 0; visibility: hidden; pointer-events: none; }
 
-  .key { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 24px; padding: 0; margin: 20px 0 0; font-size: 0.92rem; }
-  .key i { display: inline-block; width: 16px; height: 16px; margin-right: 8px; vertical-align: -3px; }
   .armed .cell { opacity: 0; translate: 0 14px; }
   .armed.play .cell { opacity: 1; translate: 0 0; transition: opacity 0.45s ease var(--d), translate 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d), transform 0.15s ease; }
+  /* Phones: a day-by-day list per year, so the text stays full size. */
   @media (max-width: 720px) {
-    .row { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; }
-    .who { grid-column: 1 / -1; margin-top: 10px; }
-    .head span:first-child { display: none; }
-    .cell { min-height: 64px; font-size: 0.72rem; padding: 6px 3px; }
-    button.cell .txt::after { display: none; }
+    .grid { gap: 28px; }
+    .row { grid-template-columns: 1fr; gap: 6px; }
+    .row.head { display: none; }
+    .who { margin-bottom: 4px; }
+    .cell { grid-column: 1; min-height: 52px; grid-template-columns: 6.2em 1fr; place-items: center start; text-align: left; padding: 10px 16px; font-size: 1rem; }
+    .day { display: block; font: 600 1.25rem/1 var(--font-display); }
+    button.cell .txt { display: flex; justify-content: space-between; width: 100%; }
   }
 </style>
