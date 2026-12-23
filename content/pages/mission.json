@@ -14,7 +14,8 @@
           "href": "https://givebutter.com/verticalmissions/allmissions",
           "style": "primary"
         }
-      ]
+      ],
+      "layout": "mountain"
     },
     {
       "_template": "richText",

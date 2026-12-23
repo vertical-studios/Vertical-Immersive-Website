@@ -19,7 +19,8 @@
           "href": "/pipeline",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "cards",

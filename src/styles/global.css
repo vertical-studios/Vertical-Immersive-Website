@@ -40,7 +40,9 @@
   --muted: rgb(0 0 0 / 0.68);
   --muted-on-dark: rgb(255 255 255 / 0.78);
   --line-on-dark: rgb(255 255 255 / 0.18);
-  --radius: 3px;
+  --radius: 0;
+  /* Home page headline only. Every other headline uses the shared --fs-h1. */
+  --fs-display: clamp(3.9rem, 1rem + 10vw, 10rem);
 
   --font-display: "bebas-neue-pro", "bebas-fallback-arial", "bebas-fallback-roboto", "Bebas Neue", "Arial Narrow", Impact, sans-serif;
   --font-body: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -48,9 +50,9 @@
   --body: var(--font-body);
 
   /* Default surface: white */
-  --bg: var(--white); --fg: var(--black); --accent: var(--green-medium); --accent-ink: var(--white); --line: rgb(0 0 0 / 0.14);
-  --tag-bg: var(--green-medium); --tag-fg: var(--white);
-  --btn-bg: var(--green-medium); --btn-fg: var(--white); --btn-hover-bg: var(--black); --btn-hover-fg: var(--white);
+  --bg: var(--white); --fg: var(--black); --accent: var(--green); --accent-ink: var(--black); --line: rgb(0 0 0 / 0.14);
+  --tag-bg: var(--green); --tag-fg: var(--black);
+  --btn-bg: var(--green); --btn-fg: var(--black); --btn-hover-bg: var(--black); --btn-hover-fg: var(--white);
   --focus: var(--black);
   /* Shell */
   --hdr-bg: var(--black); --hdr-fg: var(--white); --hdr-hover: var(--green); --hdr-rule: var(--green);
@@ -60,10 +62,10 @@
 .on-dark { --bg: var(--black); --fg: var(--white); --accent: var(--green); --line: var(--line-on-dark); --btn-hover-bg: var(--white); --btn-hover-fg: var(--black); --focus: var(--yellow); }
 /* Keep anchor targets clear of the sticky header. */
 [id] { scroll-margin-top: 96px; }
-::selection { background: var(--green-medium); color: var(--white); }
+::selection { background: var(--green); color: var(--black); }
 
-/* Headings render in Title Case via text-transform, so editors can type them naturally. */
-h1, h2, h3, h4 { text-transform: capitalize; }
+/* Bright Green is too light for a thin underline on white, so links underline in their own color. */
+.prose a { text-decoration-color: currentColor; }
 p { text-wrap: pretty; }
 
 /* Two white sections in a row share one gap instead of stacking two. */

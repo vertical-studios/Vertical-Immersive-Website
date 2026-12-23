@@ -9,9 +9,9 @@ Only these six colors. Never introduce another, not even "close enough".
 | --- | --- | --- |
 | `--black` | #000000 | Text, hero and high-impact sections |
 | `--white` | #FFFFFF | Default background |
-| `--green` | #8AC34A | Immersive Bright Green: primary buttons, accents, one full-bleed band per page |
-| `--green-medium` | #549C52 | Immersive Medium Green: hovers, underlines, checkmarks |
-| `--yellow` | #FCC602 | Bold Yellow: Vertical Life anchor (logo, steps band) |
+| `--green` | #8AC34A | Immersive Bright Green, the lead color: primary buttons with black text, slabs, question bands, rules |
+| `--green-medium` | #549C52 | Immersive Medium Green: depth only, never beside Bright Green |
+| `--yellow` | #FCC602 | Bold Yellow: Vertical Life anchor (logo, closing mountain, one highlight a section) |
 | `--yellow-light` | #F4D75F | Light Yellow: big numbers on black (AAA) |
 
 - Flat fills only. No gradients or drop shadows on brand colors.
@@ -28,7 +28,7 @@ Only these six colors. Never introduce another, not even "close enough".
 - Voice: direct, grounded, confident, clear, thoughtful, unhyped. "We" for the brand, "you" for the reader.
 - Students: direct and coaching. Parents: warm, story led, backed by evidence.
 - Every piece ends with a CTA: Schedule a tour, Book a call, Request information, Apply now, Become a Champion.
-- No em dashes. Headings render in Title Case (CSS); type them in sentence case.
+- No em dashes. Headings are sentence case and render exactly as typed.
 - Use eyebrows sparingly (only Year, Step, price or credit labels). Blog plugs only on the home page.
 
 ## Location

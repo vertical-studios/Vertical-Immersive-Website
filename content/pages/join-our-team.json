@@ -14,7 +14,8 @@
           "href": "mailto:Kaitlyn.Smith@thevertical.life",
           "style": "primary"
         }
-      ]
+      ],
+      "layout": "mountain"
     },
     {
       "_template": "richText",

@@ -19,7 +19,8 @@
           "href": "/call",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "mountain"
     },
     {
       "_template": "stats",

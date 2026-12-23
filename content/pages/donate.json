@@ -19,7 +19,8 @@
           "href": "#ways",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "mountain"
     },
     {
       "_template": "richText",

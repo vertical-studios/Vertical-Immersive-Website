@@ -14,7 +14,8 @@
           "href": "/call",
           "style": "primary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "imageText",

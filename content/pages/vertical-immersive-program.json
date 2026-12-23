@@ -19,7 +19,8 @@
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "cards",
@@ -52,7 +53,7 @@
           "fri": "Classes",
           "monInfo": "No program on Mondays. Many first-year students use the time for a part-time job, serving and rest.",
           "tueInfo": "Sessions with Brian Wheeler on habits and growth, Dave Ramsey's Financial Peace University, leadership development, Microsoft 365, ClickUp and basic AI tools.",
-          "wedInfo": "Visits to businesses, churches and nonprofits like Traders Point Church, Cabin Coffee and Hope Center, where you ask leaders direct questions. Some weeks, guest speakers come to us.",
+          "wedInfo": "Visits to businesses, churches and nonprofits, including Salesforce, FOX59 and Indiana Family Institute, where you ask leaders direct questions. Some weeks, guest speakers come to us.",
           "thuInfo": "More life skills, your committee (Marketing & Communications or Culture) and Rooted, a small group built around seven rhythms of discipleship.",
           "friInfo": "Content creation, visual communications, business and marketing, Bible study methods and a design lab. Every semester ends with a capstone for your portfolio."
         },
@@ -89,7 +90,7 @@
       "image": "https://images.squarespace-cdn.com/content/v1/667c450ccef1c76b7cebfd4c/b9356834-8bbe-4c4c-b1ab-815e445cd828/studentsworkingav.jpg",
       "imageAlt": "Vertical Immersive students collaborating on a client project",
       "imageSide": "right",
-      "body": "You won't sit and watch. You'll run meetings, work on cross-discipline teams and learn to pivot when plans change.\n\nThe projects are student led, and the clients are real, so the standard is too.\n\nYou'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, with the chance to produce events, lead worship and join a mission trip.",
+      "body": "You won't sit and watch. You'll run meetings, work on cross-discipline teams and learn to pivot when plans change.\n\nThe projects are student led, and the clients are real, so the standard is too.\n\nYou'll work inside Vertical Life at the Atrium in Carmel, alongside Kingdom-minded businesses and nonprofits, with the chance to produce events and join the March 2027 mission trip to Greece.",
       "buttons": [
         {
           "label": "See Student Work",

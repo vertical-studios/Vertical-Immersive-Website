@@ -14,7 +14,8 @@
           "href": "#info",
           "style": "primary"
         }
-      ]
+      ],
+      "layout": "mountain"
     },
     {
       "_template": "cards",

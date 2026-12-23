@@ -19,7 +19,8 @@
           "href": "/tour",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "cards",
@@ -50,7 +51,8 @@
           "linkLabel": "Faith and Values",
           "linkHref": "/values"
         }
-      ]
+      ],
+      "layout": "questions"
     },
     {
       "_template": "richText",

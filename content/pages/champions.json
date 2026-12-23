@@ -19,7 +19,8 @@
           "href": "/donate",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "richText",

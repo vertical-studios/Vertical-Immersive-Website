@@ -14,7 +14,9 @@
           "href": "/tour",
           "style": "primary"
         }
-      ]
+      ],
+      "layout": "photo",
+      "focus": "bottom"
     },
     {
       "_template": "richText",

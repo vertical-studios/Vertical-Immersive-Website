@@ -14,7 +14,8 @@
           "href": "/tour",
           "style": "primary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "people",

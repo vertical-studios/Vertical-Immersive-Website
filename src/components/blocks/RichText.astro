@@ -16,6 +16,11 @@ const { heading, body, tone = "light", buttons } = Astro.props;
   .light { background: var(--paper); }
   .dark { background: var(--ink); color: var(--paper); }
   .dark :global(strong) { color: var(--green); }
-  .yellow { background: var(--yellow); }
+  /* A yellow block running off the left edge, not a full-width band. */
+  .yellow { background: var(--white); color: var(--black); overflow-x: clip; }
+  .yellow .inner { position: relative; isolation: isolate; padding-block: clamp(40px, 5vw, 64px); }
+  .yellow .inner::before { content: ""; position: absolute; z-index: -1; inset: 0 26% 0 -50vw; background: var(--yellow); }
+  .yellow h2, .yellow .prose { max-width: min(62ch, 68%); }
+  @media (max-width: 860px) { .yellow .inner::before { right: 0; } .yellow h2, .yellow .prose { max-width: none; } }
   .yellow :global(.btn-primary) { background: var(--ink); color: var(--yellow); border-color: var(--ink); }
 </style>

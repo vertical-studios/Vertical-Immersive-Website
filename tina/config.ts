@@ -48,7 +48,26 @@ const hero: Template = {
     { type: "string", name: "eyebrow", label: "Small line above headline", description: TITLE_CASE },
     { type: "string", name: "headline", label: "Headline", required: true },
     { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
-    { type: "image", name: "image", label: "Background image" },
+    { type: "image", name: "image", label: "Photo" },
+    {
+      type: "string",
+      name: "layout",
+      label: "Layout",
+      description: "Without a photo, the hero always uses Mountain.",
+      options: [
+        { value: "split", label: "Split (text beside the photo)" },
+        { value: "photo", label: "Photo on top (wide photo, text below)" },
+        { value: "mountain", label: "Mountain (black, no photo)" },
+        { value: "cutout", label: "Cutouts (home page artwork on white)" },
+      ],
+    },
+    {
+      type: "string",
+      name: "focus",
+      label: "Keep in view",
+      description: "Which part of the photo to keep when it is cropped. Check that no faces are cut off.",
+      options: ["top", "center", "bottom"],
+    },
     button,
   ],
 };
@@ -178,7 +197,16 @@ const ctaBanner: Template = {
   fields: [
     { type: "string", name: "heading", label: "Heading" },
     { type: "string", name: "body", label: "Text", ui: { component: "textarea" } },
-    { type: "image", name: "image", label: "Background image" },
+    { type: "image", name: "image", label: "Photo", description: "Only shown when Layout is Photo." },
+    {
+      type: "string",
+      name: "layout",
+      label: "Layout",
+      options: [
+        { value: "mountain", label: "Yellow mountain (default)" },
+        { value: "photo", label: "Photo" },
+      ],
+    },
     button,
   ],
 };
@@ -276,7 +304,26 @@ const cards: Template = {
         { type: "string", name: "linkHref", label: "Link (e.g. /tuition)" },
       ],
     },
-    { type: "string", name: "tone", label: "Background", options: ["light", "sand", "dark", "yellow"] },
+    {
+      type: "string",
+      name: "tone",
+      label: "Style",
+      options: [
+        { value: "light", label: "Columns on white" },
+        { value: "sand", label: "Green slab with rows" },
+        { value: "dark", label: "Columns on black" },
+        { value: "yellow", label: "Columns on yellow" },
+      ],
+    },
+    {
+      type: "string",
+      name: "layout",
+      label: "Layout",
+      options: [
+        { value: "standard", label: "Standard" },
+        { value: "questions", label: "Numbered questions (titles are questions)" },
+      ],
+    },
     { type: "string", name: "anchor", label: "Jump link name (optional)" },
     button,
   ],

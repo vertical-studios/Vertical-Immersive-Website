@@ -19,7 +19,8 @@
           "href": "/vertical-immersive-program",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "cutout"
     },
     {
       "_template": "stats",
@@ -99,7 +100,7 @@
           "fri": "Classes",
           "monInfo": "No program on Mondays. Many first-year students use the time for a part-time job, serving and rest.",
           "tueInfo": "Sessions with Brian Wheeler on habits and growth, Dave Ramsey's Financial Peace University, leadership development, Microsoft 365, ClickUp and basic AI tools.",
-          "wedInfo": "Visits to businesses, churches and nonprofits like Traders Point Church, Cabin Coffee and Hope Center, where you ask leaders direct questions. Some weeks, guest speakers come to us.",
+          "wedInfo": "Visits to businesses, churches and nonprofits, including Salesforce, FOX59 and Indiana Family Institute, where you ask leaders direct questions. Some weeks, guest speakers come to us.",
           "thuInfo": "More life skills, your committee (Marketing & Communications or Culture) and Rooted, a small group built around seven rhythms of discipleship.",
           "friInfo": "Content creation, visual communications, business and marketing, Bible study methods and a design lab. Every semester ends with a capstone for your portfolio."
         },
@@ -139,8 +140,7 @@
       "body": "Every class, project and conversation is built on Christian discipleship. You'll study what you believe and why.\n\nWe teach work as worship, so your faith shapes how you lead, whether you end up in a church, a startup or a hospital.",
       "bullets": [
         "Discipleship training and Rooted small groups",
-        "Opportunities to lead worship",
-        "Mission trip opportunities",
+        "A mission trip to Greece in March 2027",
         "Mentors who model faith at work"
       ],
       "buttons": [

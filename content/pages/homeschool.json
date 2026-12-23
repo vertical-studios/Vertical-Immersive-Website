@@ -19,7 +19,8 @@
           "href": "/visitday",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "mountain"
     },
     {
       "_template": "cards",

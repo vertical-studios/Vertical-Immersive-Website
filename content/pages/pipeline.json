@@ -19,7 +19,8 @@
           "href": "#levels",
           "style": "secondary"
         }
-      ]
+      ],
+      "layout": "split"
     },
     {
       "_template": "richText",
