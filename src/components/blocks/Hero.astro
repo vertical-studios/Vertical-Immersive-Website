@@ -49,6 +49,8 @@ const sizes = { cutout: "(max-width: 700px) 250vw, 100vw", split: "(max-width: 8
   .cutout h1, .cutout h2 { font-size: var(--fs-display); line-height: 0.9; margin-bottom: 0.2em; }
   .cutout .say { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 48px; }
   .cutout .lede { flex: 1 1 420px; }
+  /* Green text on white is off brand, so the label goes black here. */
+  .cutout .eyebrow { color: var(--fg); }
   .cutout .say :global(.btn-row) { margin-top: 0; }
   /* The artwork's top 40% is blank white; the crop drops it and keeps everyone on the bottom edge. */
   .cutout .pic { order: 1; margin-top: 12px; height: max(230px, 25.8vw); position: relative; overflow: hidden; }

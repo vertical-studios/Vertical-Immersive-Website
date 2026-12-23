@@ -5,8 +5,9 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "Don't wait four years to lead",
-      "body": "Vertical Immersive is a two-year, Christ-centered program in Carmel, Indiana. You'll serve real clients from your first semester, with mentors who expect a lot and a faith that shapes how you lead.",
+      "eyebrow": "Two-Year Program in Carmel, Indiana",
+      "headline": "The hands-on path from high school to a career",
+      "body": "Vertical Immersive isn't college. It's two years of real client work, coaching and Christian discipleship, with the chance to earn a paid apprenticeship as you work toward the career God has called you to.",
       "image": "/uploads/home-hero.webp",
       "buttons": [
         {
