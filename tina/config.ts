@@ -133,7 +133,7 @@ const steps: Template = {
   label: "Numbered steps",
   fields: [
     { type: "string", name: "heading", label: "Heading" },
-    { type: "string", name: "stepItems", nameOverride: "items", label: "Steps (in order)", list: true },
+    { type: "string", name: "stepItems", nameOverride: "items", label: "Steps (in order)", description: "Write each one as a short title, a period, then the detail. Example: Tour. Spend 45 minutes with our staff.", list: true },
     button,
   ],
 };

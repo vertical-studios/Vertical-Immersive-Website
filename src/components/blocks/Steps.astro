@@ -2,55 +2,45 @@
 import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
 const { heading, items = [], buttons } = Astro.props;
-const n = items?.length || 0;
+// "Tour. What happens there." The first sentence is the step's title, the rest is its detail.
+const steps = (items || []).filter(Boolean).map((t: string) => {
+  const at = t.indexOf(". ");
+  return at < 0 ? { title: t, detail: "" } : { title: t.slice(0, at), detail: t.slice(at + 2) };
+});
 ---
 <section class="section steps" data-tina-field={tf(Astro.props)}>
   <div class="wrap">
-    <div class="top">
-      {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
-      <Buttons buttons={buttons} />
-    </div>
-    {/* A trail up a ridge: each step stands higher than the last and the final one is the summit. */}
-    <ol style={`--n:${n}`}>
-      {items?.map((t: string, i: number) => (
-        <li style={`--i:${i}`}>
-          <p data-tina-field={tf(Astro.props, "stepItems", i)}>{t}</p>
+    {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
+    {/* Step one is the only thing to do today, so it gets the green block. */}
+    <ol style={`--rest:${Math.max(steps.length - 1, 1)}`}>
+      {steps.map((s, i) => (
+        <li data-tina-field={tf(Astro.props, "stepItems", i)}>
           <span class="n" aria-hidden="true">{i + 1}</span>
-          <span class="trail" aria-hidden="true"></span>
-          <span class="rock" aria-hidden="true"></span>
+          <h3>{s.title}</h3>
+          {s.detail && <p>{s.detail}</p>}
         </li>
       ))}
     </ol>
+    <Buttons buttons={buttons} />
   </div>
 </section>
 
 <style>
-  .steps { background: var(--white); color: var(--black); padding-bottom: 0; overflow: clip; }
-  .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0 48px; }
-  .top h2 { margin-bottom: 0; }
-  ol {
-    --mark: 64px; --base: 56px; --rise: 84px; --edge: max(var(--gutter), (100vw - var(--wrap)) / 2);
-    list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr));
-  }
-  li { --h: calc(var(--base) + var(--i) * var(--rise)); position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: calc(var(--h) + var(--mark) + 20px); padding-top: 24px; }
-  p { font-weight: 700; font-size: 1.2rem; line-height: 1.4; max-width: 24ch; padding-right: 20px; }
-  .n { position: absolute; z-index: 1; left: 0; bottom: var(--h); width: var(--mark); height: var(--mark); display: grid; place-items: center; padding-top: 0.1em; background: var(--black); color: var(--green); font: 600 var(--fs-h2)/1 var(--display); }
-  /* The summit is the section's one yellow highlight. */
-  li:last-child .n { background: var(--yellow); color: var(--black); }
-  .rock, .trail { position: absolute; left: 0; right: -1px; bottom: 0; height: calc(var(--h) + var(--rise)); background: var(--black); clip-path: polygon(0 var(--rise), 100% 0, 100% 100%, 0 100%); }
-  .trail { bottom: 8px; background: var(--green); }
-  li:first-child .rock, li:first-child .trail { left: calc(-1 * var(--edge)); clip-path: polygon(0 100%, var(--edge) var(--rise), 100% 0, 100% 100%); }
-  li:last-child .rock, li:last-child .trail { right: calc(-1 * var(--edge)); height: var(--h); clip-path: polygon(0 0, var(--mark) 0, 34% 34%, 46% 26%, 100% 82%, 100% 100%, 0 100%); }
+  .steps { background: var(--white); color: var(--black); }
+  ol { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(var(--rest), minmax(0, 1fr)); gap: 0 32px; }
+  li { border-top: 6px solid var(--black); padding: 24px 0; }
+  li:first-child { background: var(--green); border-color: var(--green); padding: 24px 32px 32px; }
+  .n { display: block; font: 600 var(--fs-h1)/0.95 var(--display); margin-bottom: 28px; }
+  h3 { font-size: var(--fs-h3); margin: 0 0 12px; }
+  li:first-child h3 { font-size: var(--fs-h2); }
+  p { margin: 0; max-width: 40ch; }
+  ol + :global(*) { margin-top: 40px; }
 
   @media (max-width: 860px) {
-    .steps { padding-bottom: var(--section); }
-    ol { --mark: 56px; margin-top: 36px; grid-template-columns: 1fr; }
-    li { padding: 14px 0 36px calc(var(--mark) + 20px); min-height: calc(var(--mark) + 36px); justify-content: flex-start; }
-    li:last-child { padding-bottom: 0; min-height: var(--mark); }
-    p { max-width: 40ch; }
-    .n { top: 0; bottom: auto; font-size: var(--fs-h2); }
-    .rock { display: none; }
-    .trail, li:first-child .trail { left: calc(var(--mark) / 2 - 4px); right: auto; width: 8px; top: var(--mark); bottom: 0; height: auto; clip-path: none; }
-    li:last-child .trail { display: none; }
+    ol { grid-template-columns: 1fr; margin-top: 28px; }
+    li { display: grid; grid-template-columns: 56px minmax(0, 1fr); border-top-width: 2px; }
+    li:first-child { padding: 24px 20px 28px; margin-bottom: 24px; }
+    li:nth-child(2) { border-top: 0; padding-top: 0; }
+    .n { grid-row: 1 / 3; font-size: var(--fs-h2); margin: 0; }
   }
 </style>

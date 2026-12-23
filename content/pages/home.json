@@ -5,8 +5,8 @@
   "blocks": [
     {
       "_template": "hero",
-      "headline": "A two-year path for young adults ready to lead now",
-      "body": "Vertical Immersive is a two-year immersive program in Carmel, Indiana. Real client work, mentors who expect a lot and a faith that shapes how you lead.",
+      "headline": "Don't wait four years to lead",
+      "body": "Vertical Immersive is a two-year, Christ-centered program in Carmel, Indiana. You'll serve real clients from your first semester, with mentors who expect a lot and a faith that shapes how you lead.",
       "image": "/uploads/home-hero.webp",
       "buttons": [
         {
@@ -261,11 +261,11 @@
     },
     {
       "_template": "steps",
-      "heading": "Getting started takes three steps",
+      "heading": "Your first step is a tour",
       "items": [
-        "Tour and interview (in person or virtual)",
-        "Fill out an application",
-        "Enroll for classes"
+        "Tour. Spend 45 minutes with our staff. Your admissions interview usually happens then. Can't visit? We'll interview you virtually.",
+        "Apply. Fill out the application after your interview. Acceptance letters go out by email.",
+        "Enroll. Once you're accepted, we'll send everything you need: how to enroll, when the semester starts and what to bring on day one."
       ],
       "buttons": [
         {

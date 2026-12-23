@@ -23,7 +23,7 @@ Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, I
 | `--white` | #FFFFFF | Default background |
 | `--green` | #8AC34A | Immersive Bright Green, the lead color: buttons (black text), slabs and question bands (black text), rules, accents on dark |
 | `--green-medium` | #549C52 | Immersive Medium Green: depth only, and never in the same section as Bright Green. Not used by any component today |
-| `--yellow` | #FCC602 | Bold Yellow: the Vertical Life anchor (logo, the summit step, the closing mountain, life-skills days). A highlight, never a full-width band |
+| `--yellow` | #FCC602 | Bold Yellow: the Vertical Life anchor (logo, the closing mountain, life-skills days). A highlight, never a full-width band |
 | `--yellow-light` | #F4D75F | Light Yellow: big numbers on black |
 
 - Only these six colors. No purple or red (those belong to Wealth and Studios). Flat fills, no gradients or drop shadows.
@@ -33,7 +33,7 @@ Vertical Immersive is a two-year, Christ-centered immersive program in Carmel, I
 - The home headline uses `--fs-display` (up to 160px, set in `global.css`). It is the one exception to the shared type scale; every other headline uses `--fs-h1`.
 - Hero layouts (`layout` field): `cutout` (home only: outlined cutouts on white), `split` (text beside a photo), `photo` (wide photo with the headline panel below), `mountain` (faded white mountain on black). Photos stay in natural color with no dark overlay, and type never covers a face. Use `focus` to choose the crop.
 - The mountain (`src/components/Mountain.astro`) always stands on a section's bottom edge: Bold Yellow on black in the closing banner, white at 14% behind hero text.
-- No boxed cards. Use open columns under a green rule, the green slab with rows (`tone: "sand"`), or numbered question bands (`layout: "questions"`). Steps climb a ridge; the first testimonial is the large one.
+- No boxed cards. Use open columns under a green rule, the green slab with rows (`tone: "sand"`), or numbered question bands (`layout: "questions"`). Numbered steps put step one in a Bright Green block and write each item as "Title. Detail."; the first testimonial is the large one.
 - Logo: white wordmark with Bold Yellow mark, horizontal, on the black header.
 - Fonts: Bebas Neue Pro from Adobe Fonts kit `sfx1sww` (licensed for verticalimmersive.life, *.vercel.app and localhost), Roboto from Google Fonts.
 
