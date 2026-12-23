@@ -1,23 +1,37 @@
 ---
 import { tf } from "../../lib/tina";
 import Buttons from "../Buttons.astro";
-const { heading, items = [], buttons } = Astro.props;
+import Mountain from "../Mountain.astro";
+const { heading, items = [], badges = [], buttons } = Astro.props;
 // "Tour. What happens there." The first sentence is the step's title, the rest is its detail.
-const steps = (items || []).filter(Boolean).map((t: string) => {
-  const at = t.indexOf(". ");
+const steps = (items || []).map((t: string) => {
+  const at = (t || "").indexOf(". ");
   return at < 0 ? { title: t, detail: "" } : { title: t.slice(0, at), detail: t.slice(at + 2) };
 });
+// With a badge name for every step, the steps hang on a rail as name badges.
+const hang = badges?.length > 0 && badges.length === steps.length;
 ---
-<section class="section steps" data-tina-field={tf(Astro.props)}>
+<section class:list={["section steps", { hang }]} data-tina-field={tf(Astro.props)}>
   <div class="wrap">
     {heading && <h2 data-tina-field={tf(Astro.props, "heading")}>{heading}</h2>}
-    {/* Step one is the only thing to do today, so it gets the green block. */}
-    <ol style={`--rest:${Math.max(steps.length - 1, 1)}`}>
-      {steps.map((s, i) => (
-        <li data-tina-field={tf(Astro.props, "stepItems", i)}>
-          <span class="n" aria-hidden="true">{i + 1}</span>
-          <h3>{s.title}</h3>
-          {s.detail && <p>{s.detail}</p>}
+    <ol style={`--n:${steps.length};--rest:${Math.max(steps.length - 1, 1)}`}>
+      {steps.map((s: { title: string; detail: string }, i: number) => (
+        <li>
+          {hang ? (
+            <div class="badge" style={`--i:${i}`}>
+              <svg class="strap" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M14 0H30L54 100H46ZM86 0H70L46 100H54Z" /></svg>
+              <div class="card">
+                <span class="slot" aria-hidden="true"></span>
+                <span class="step">Step {i + 1}</span>
+                <span class="name" data-tina-field={tf(Astro.props, "badges", i)}>{badges[i]}</span>
+                <span class="peak"><Mountain /></span>
+              </div>
+            </div>
+          ) : <span class="n" aria-hidden="true">{i + 1}</span>}
+          <div class="text" data-tina-field={tf(Astro.props, "stepItems", i)}>
+            <h3>{s.title}</h3>
+            {s.detail && <p>{s.detail}</p>}
+          </div>
         </li>
       ))}
     </ol>
@@ -26,21 +40,67 @@ const steps = (items || []).filter(Boolean).map((t: string) => {
 </section>
 
 <style>
-  .steps { background: var(--white); color: var(--black); }
-  ol { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(var(--rest), minmax(0, 1fr)); gap: 0 32px; }
-  li { border-top: 6px solid var(--black); padding: 24px 0; }
-  li:first-child { background: var(--green); border-color: var(--green); padding: 24px 32px 32px; }
-  .n { display: block; font: 600 var(--fs-h1)/0.95 var(--display); margin-bottom: 28px; }
+  .steps { background: var(--white); color: var(--black); overflow-x: clip; }
+  ol { list-style: none; margin: 40px 0 0; padding: 0; display: grid; }
   h3 { font-size: var(--fs-h3); margin: 0 0 12px; }
-  li:first-child h3 { font-size: var(--fs-h2); }
   p { margin: 0; max-width: 40ch; }
   ol + :global(*) { margin-top: 40px; }
 
+  /* Plain steps: step one gets the green block. */
+  .steps:not(.hang) ol { grid-template-columns: minmax(0, 1.5fr) repeat(var(--rest), minmax(0, 1fr)); gap: 0 32px; }
+  .steps:not(.hang) li { border-top: 6px solid var(--black); padding: 24px 0; }
+  .steps:not(.hang) li:first-child { background: var(--green); border-color: var(--green); padding: 24px 32px 32px; }
+  .steps:not(.hang) li:first-child h3 { font-size: var(--fs-h2); }
+  .n { display: block; font: 600 var(--fs-h1)/0.95 var(--display); margin-bottom: 28px; }
+
+  /* Badges: three lanyards on one rail that runs off both edges of the page. */
+  .hang ol { position: relative; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0 48px; }
+  .hang ol::before { content: ""; position: absolute; z-index: 1; top: 0; left: -50vw; right: -50vw; height: 10px; background: var(--black); }
+  .badge { max-width: 340px; transform-origin: 50% 0; transform: rotate(var(--tilt, -1.6deg)); }
+  li:nth-child(2) .badge { --tilt: 1.2deg; }
+  li:nth-child(3n) .badge { --tilt: -0.8deg; }
+  .strap { display: block; position: relative; z-index: 1; width: 58%; height: 124px; margin: 0 auto; top: 6px; fill: var(--strap, var(--green)); }
+  .card { --paper: var(--white); --ink: var(--black); --peak: var(--green); position: relative; margin-top: -26px; aspect-ratio: 4 / 4.7; display: flex; flex-direction: column; padding: 60px 24px 0; overflow: hidden; background: var(--paper); color: var(--ink); border: 4px solid var(--black); }
+  li:nth-child(2) .card { --paper: var(--green); --peak: var(--black); }
+  li:nth-child(2) .badge { --strap: var(--black); }
+  li:last-child .card { --paper: var(--black); --ink: var(--white); --peak: var(--yellow); }
+  .slot { position: absolute; top: 18px; left: 50%; width: 64px; height: 14px; margin-left: -32px; background: var(--white); border: 3px solid var(--black); }
+  .step { font: 600 var(--fs-h4, 1.5rem)/1 var(--display); }
+  .name { font: 600 var(--fs-h1)/0.95 var(--display); letter-spacing: -0.02em; margin-top: 6px; }
+  /* Same mountain every time. It gets closer as you go. */
+  .peak { position: absolute; left: 0; right: 0; bottom: 0; color: var(--peak); }
+  .peak :global(svg) { display: block; position: static; width: 34%; height: auto; margin: 0 0 0 24px; }
+  li:nth-child(2) .peak :global(svg) { width: 56%; }
+  li:last-child .peak :global(svg) { width: 86%; margin: 0 auto; }
+  .hang .text { margin-top: 36px; }
+  @media (max-width: 1100px) {
+    .name { font-size: var(--fs-h2); }
+    li:last-child .peak :global(svg) { width: 76%; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    li:hover .badge { animation: swing 1.5s ease-in-out; }
+    @keyframes swing { 20% { transform: rotate(4deg); } 45% { transform: rotate(-3deg); } 70% { transform: rotate(1.6deg); } 100% { transform: rotate(var(--tilt, -1.6deg)); } }
+  }
+
   @media (max-width: 860px) {
-    ol { grid-template-columns: 1fr; margin-top: 28px; }
-    li { display: grid; grid-template-columns: 56px minmax(0, 1fr); border-top-width: 2px; }
-    li:first-child { padding: 24px 20px 28px; margin-bottom: 24px; }
-    li:nth-child(2) { border-top: 0; padding-top: 0; }
-    .n { grid-row: 1 / 3; font-size: var(--fs-h2); margin: 0; }
+    .steps:not(.hang) ol { grid-template-columns: 1fr; margin-top: 28px; }
+    .steps:not(.hang) li { display: grid; grid-template-columns: 56px minmax(0, 1fr); border-top-width: 2px; }
+    .steps:not(.hang) li:first-child { padding: 24px 20px 28px; margin-bottom: 24px; }
+    .steps:not(.hang) li:nth-child(2) { border-top: 0; padding-top: 0; }
+    .n { font-size: var(--fs-h2); margin: 0; }
+    .hang ol { grid-template-columns: 1fr; gap: 36px; }
+    .hang li { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 20px; align-items: end; }
+    .hang li + li .strap { display: none; }
+    .strap { height: 64px; }
+    .card { padding: 34px 12px 0; border-width: 3px; margin-top: 0; }
+    .hang li:first-child .card { margin-top: -16px; }
+    .slot { top: 12px; width: 40px; height: 11px; margin-left: -20px; }
+    .step { font-size: var(--fs-small, 0.95rem); }
+    .name { font-size: var(--fs-h3); }
+    .peak :global(svg) { margin-left: 12px; }
+    .hang .text { margin: 0; align-self: center; }
+    .hang li:first-child .text { padding-top: 32px; }
+    li:last-child .peak :global(svg) { width: 70%; }
   }
 </style>

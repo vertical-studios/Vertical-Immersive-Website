@@ -134,6 +134,7 @@ const steps: Template = {
   fields: [
     { type: "string", name: "heading", label: "Heading" },
     { type: "string", name: "stepItems", nameOverride: "items", label: "Steps (in order)", description: "Write each one as a short title, a period, then the detail. Example: Tour. Spend 45 minutes with our staff.", list: true },
+    { type: "string", name: "badges", label: "Badge names (optional)", description: "One short word per step, in the same order, to show the steps as hanging name badges. Example: Visitor, Applicant, Climber.", list: true },
     button,
   ],
 };

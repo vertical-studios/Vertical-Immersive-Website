@@ -261,11 +261,11 @@
     },
     {
       "_template": "steps",
-      "heading": "Your first step is a tour",
+      "heading": "Visitor to Climber in three steps",
       "items": [
         "Tour. Spend 45 minutes with our staff. Your admissions interview usually happens then. Can't visit? We'll interview you virtually.",
         "Apply. Fill out the application after your interview. Acceptance letters go out by email.",
-        "Enroll. Once you're accepted, we'll send everything you need: how to enroll, when the semester starts and what to bring on day one."
+        "Enroll. You're in, and you're a Climber. That's what we call first-year students. We'll send everything you need for day one."
       ],
       "buttons": [
         {
@@ -278,6 +278,11 @@
           "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=2_UXeh-hI0CKyotFHk6I5Wvg4qu5gh5PhKUUw1IKq2VUMTE5SUk4RElJN0I4T1lRU1VYSjRWMVVIUC4u",
           "style": "secondary"
         }
+      ],
+      "badges": [
+        "Visitor",
+        "Applicant",
+        "Climber"
       ]
     },
     {
