@@ -95,6 +95,7 @@ export const POST: APIRoute = async ({ request, url }) => {
 
   const smartlead = await stopSmartlead(email);
   const [first_name, ...rest] = name.split(" ");
+  const canText = b.sms_consent === true && !!phone;
   try {
     await call(hook, {
       method: "POST",
@@ -104,8 +105,14 @@ export const POST: APIRoute = async ({ request, url }) => {
         first_name,
         last_name: rest.join(" "),
         email,
-        phone,
-        sms_consent: b.sms_consent === true && !!phone,
+        // The follow-up drip texts any contact that has a phone number, so the
+        // number only fills the contact's phone field when they agreed to texts.
+        // phone_given goes in the contact's note either way.
+        phone: canText ? phone : "",
+        phone_given: phone,
+        sms_consent: canText ? "yes" : "no",
+        // Matches the options in HighLevel's "I'm a.." field, which the drip branches on.
+        contact_type: lead.role === "Parent or guardian" ? "Parent" : lead.role === "Student" ? "Student" : "",
         ...lead,
         form: "Parent Guide",
         source: "CIY 2026",
