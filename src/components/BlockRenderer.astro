@@ -15,6 +15,7 @@ import Cards from "./blocks/Cards.astro";
 import CostCompare from "./blocks/CostCompare.astro";
 import WeekSchedule from "./blocks/WeekSchedule.astro";
 import PostList from "./blocks/PostList.astro";
+import GuideForm from "./blocks/GuideForm.astro";
 
 // Must match the template names in tina/config.ts
 const registry: Record<string, any> = {
@@ -34,6 +35,7 @@ const registry: Record<string, any> = {
   costCompare: CostCompare,
   weekSchedule: WeekSchedule,
   postList: PostList,
+  guideForm: GuideForm,
 };
 
 const { blocks = [] } = Astro.props;

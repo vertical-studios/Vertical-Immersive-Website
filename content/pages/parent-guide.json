@@ -1,0 +1,41 @@
+{
+  "title": "Parent Guide: Life After High School | Vertical Immersive",
+  "description": "A free guide for Christian parents that compares six paths after high school, including college, with questions to ask any program. Tell us what matters most.",
+  "blocks": [
+    {
+      "_template": "guideForm",
+      "heading": "Your guide to life after high school",
+      "body": "You know how college works. This guide shows you the other serious paths too, side by side, so your family can weigh them with clear eyes and prayer.",
+      "points": [
+        "Six paths compared, including college and Vertical Immersive",
+        "What each path costs and when your student starts earning",
+        "Questions to ask any program, including ours",
+        "Seven conversation starters for you and your student"
+      ],
+      "formHeading": "Make it yours",
+      "formNote": "Tell us a little about your student. We will use your answers to point you to the pages that matter most to your family.",
+      "pdf": "/uploads/life-after-high-school-parent-guide.pdf"
+    },
+    {
+      "_template": "steps",
+      "heading": "What is Vertical Immersive?",
+      "items": [
+        "Year one. Students take immersive classes Tuesday through Friday and work on projects for real clients from the first semester.",
+        "Year two. Students work to secure a paid apprenticeship, 32 hours a week, with classes on Fridays.",
+        "Graduation. Students leave with a Foundations Certificate, a portfolio, and real work experience. It is not an accredited degree."
+      ]
+    },
+    {
+      "_template": "ctaBanner",
+      "heading": "Rather talk it through?",
+      "body": "Take 15 minutes with our team and ask anything.",
+      "buttons": [
+        {
+          "label": "Book a Call",
+          "href": "/call",
+          "style": "primary"
+        }
+      ]
+    }
+  ]
+}

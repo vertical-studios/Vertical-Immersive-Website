@@ -242,6 +242,19 @@ const embed: Template = {
   ],
 };
 
+const guideForm: Template = {
+  name: "guideForm",
+  label: "Parent guide form",
+  fields: [
+    { type: "string", name: "heading", label: "Page headline" },
+    { type: "string", name: "body", label: "Intro text", ui: { component: "textarea" } },
+    { type: "string", name: "points", label: "What is inside", list: true },
+    { type: "string", name: "formHeading", label: "Form heading", required: true },
+    { type: "string", name: "formNote", label: "Text above the form", ui: { component: "textarea" } },
+    { type: "string", name: "pdf", label: "Guide PDF path", required: true },
+  ],
+};
+
 const verse: Template = {
   name: "verse",
   label: "Scripture / pull quote",
@@ -419,6 +432,7 @@ const blockTemplates = [
   costCompare,
   weekSchedule,
   postList,
+  guideForm,
 ];
 
 export default defineConfig({

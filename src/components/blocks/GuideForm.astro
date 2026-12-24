@@ -1,0 +1,182 @@
+---
+import { tf } from "../../lib/tina";
+// The parent guide request form. It posts to /api/guide, then swaps itself for
+// a reading path built from the visitor's own answers. Page numbers in `paths`
+// match public/uploads/life-after-high-school-parent-guide.pdf.
+const { heading, body, points = [], formHeading, formNote, pdf } = Astro.props;
+const year = new Date().getFullYear();
+const years = Array.from({ length: 6 }, (_, i) => String(year + i));
+---
+<section class="section guide bg-white" id="guide" data-tina-field={tf(Astro.props)}>
+  <div class="wrap grid">
+    <div class="intro">
+      <h1 data-tina-field={tf(Astro.props, "heading")}>{heading}</h1>
+      {body && <p class="lede" data-tina-field={tf(Astro.props, "body")}>{body}</p>}
+      {points?.length > 0 && (
+        <ul>{points.map((p: string, i: number) => <li data-tina-field={tf(Astro.props, "points", i)}>{p}</li>)}</ul>
+      )}
+    </div>
+
+    <div class="panel">
+      <form id="guide-form" novalidate>
+        <h2 data-tina-field={tf(Astro.props, "formHeading")}>{formHeading}</h2>
+        {formNote && <p class="note" data-tina-field={tf(Astro.props, "formNote")}>{formNote}</p>}
+        <p class="status" role="alert" tabindex="-1" hidden></p>
+        <div class="fields">
+          <label class="full">Your name<input name="name" autocomplete="name" maxlength="80" required /></label>
+          <label>Email<input name="email" type="email" autocomplete="email" maxlength="160" required /></label>
+          <label>Phone (optional)<input name="phone" type="tel" autocomplete="tel" maxlength="30" /></label>
+          <label>I am a
+            <select name="role" required>
+              <option value="">Choose one</option>
+              <option>Parent or guardian</option><option>Student</option><option>Youth leader or pastor</option><option>Other</option>
+            </select>
+          </label>
+          <label>Graduation year
+            <select name="grad_year" required><option value="">Choose one</option>{years.map((y) => <option>{y}</option>)}</select>
+          </label>
+          <label>School type
+            <select name="school_type" required>
+              <option value="">Choose one</option>
+              <option>Public</option><option>Private or Christian</option><option>Homeschool</option><option>Charter or online</option><option>Other</option>
+            </select>
+          </label>
+          <label>School name<input name="school_name" autocomplete="off" maxlength="120" required /></label>
+          <label class="full">What do you want to understand first?
+            <select name="priority" required>
+              <option value="">Choose one</option>
+              <option value="program">How Vertical Immersive works</option>
+              <option value="career">Work experience and careers</option>
+              <option value="cost">What each path costs</option>
+              <option value="faith">Faith and mentorship</option>
+            </select>
+          </label>
+          <label class="full check"><input name="sms_consent" type="checkbox" /><span>You may text me about Vertical Immersive. Message and data rates may apply. Reply STOP to opt out. This is optional.</span></label>
+          <label class="trap" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Build My Guide</button>
+        <p class="fine">We will email you about Vertical Immersive. You can unsubscribe at any time.</p>
+        <noscript><p>This form needs JavaScript. Email <a href="mailto:explore@thevertical.life">explore@thevertical.life</a> and we will send you the guide.</p></noscript>
+      </form>
+
+      <div id="guide-result" hidden>
+        <h2 tabindex="-1">Your guide is ready</h2>
+        <p class="note" data-greeting></p>
+        <ol></ol>
+        <div class="btn-row">
+          <a class="btn btn-primary" href={pdf} target="_blank" rel="noopener">Open the Guide</a>
+          <a class="btn btn-secondary" href="/call">Book a Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>("#guide-form");
+  const result = document.querySelector<HTMLElement>("#guide-result");
+  if (form && result) {
+    const status = form.querySelector<HTMLElement>(".status")!;
+    const button = form.querySelector<HTMLButtonElement>("button")!;
+    const q = new URLSearchParams(location.search);
+
+    type Step = [string, string, string?];
+    const paths: Record<string, Step[]> = {
+      program: [["Page 11", "Where Vertical Immersive fits, including what we do not offer."], ["Page 7", "How a two-year immersive program compares with an apprenticeship."]],
+      career: [["Page 7", "Two paths that pair learning with paid work."], ["Page 9", "The outcomes questions to ask any program."]],
+      cost: [["Page 8", "Compare the whole path, not one year."], ["Page 9", "The total cost questions to ask in writing."]],
+      faith: [["Page 3", "Four habits of discernment to practice as a family."], ["Page 9", "The faith and mentorship questions to ask any program."]],
+    };
+    const forRole: Record<string, Step> = {
+      "Parent or guardian": ["Page 10", "Seven questions to talk through with your student."],
+      Student: ["Page 10", "Seven questions to answer, then talk through with your parents."],
+      "Youth leader or pastor": ["Page 10", "Seven questions to share with the families you serve."],
+      Other: ["Page 4", "All six paths at a glance."],
+    };
+
+    const say = (msg: string) => { status.textContent = msg; status.hidden = false; status.focus(); };
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      status.hidden = true;
+      const fields = [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input, select")];
+      const invalid = fields.filter((f) => {
+        const ok = f.checkValidity() && !(f.required && !f.value.trim()) && !(f.name === "phone" && f.value.trim() && f.value.replace(/\D/g, "").length < 10);
+        f.toggleAttribute("aria-invalid", false);
+        if (!ok) f.setAttribute("aria-invalid", "true");
+        return !ok;
+      });
+      if (invalid.length) {
+        say(invalid.length === 1 ? "One answer needs another look. It is outlined below." : `${invalid.length} answers need another look. They are outlined below.`);
+        invalid[0].focus();
+        return;
+      }
+      const d: Record<string, unknown> = Object.fromEntries(new FormData(form));
+      d.sms_consent = form.querySelector<HTMLInputElement>("[name=sms_consent]")!.checked;
+      for (const k of ["utm_source", "utm_medium", "utm_campaign", "utm_content"]) d[k] = q.get(k) || "";
+
+      button.disabled = true;
+      button.textContent = "Building Your Guide";
+      try {
+        const res = await fetch("/api/guide", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) });
+        if (!res.ok) throw new Error(String(res.status));
+      } catch {
+        button.disabled = false;
+        button.textContent = "Build My Guide";
+        say("That did not go through. Please try again, or email explore@thevertical.life and we will send the guide to you.");
+        return;
+      }
+
+      const steps: Step[] = [...paths[String(d.priority)], forRole[String(d.role)]];
+      if (d.school_type === "Homeschool") steps.push(["On our site", "How Vertical Immersive works for homeschool families.", "/homeschool"]);
+      else if (d.role === "Student") steps.push(["On our site", "What student life looks like.", "/student-life"]);
+      else steps.push(["On our site", "Answers to the questions parents ask us most.", "/parents"]);
+
+      result.querySelector("[data-greeting]")!.textContent = `${String(d.name).trim().split(/\s+/)[0]}, here is where to start, based on your answers.`;
+      result.querySelector("ol")!.replaceChildren(...steps.map(([where, what, href]) => {
+        const li = document.createElement("li");
+        const strong = document.createElement("strong");
+        strong.textContent = where;
+        const span = document.createElement(href ? "a" : "span");
+        span.textContent = what;
+        if (href) (span as HTMLAnchorElement).href = href;
+        li.append(strong, span);
+        return li;
+      }));
+      form.hidden = true;
+      result.hidden = false;
+      result.querySelector<HTMLElement>("h2")!.focus();
+      const w = window as any;
+      (w.dataLayer = w.dataLayer || []).push({ event: "guide_request", guide_priority: d.priority, lead_role: d.role, email_variant: d.utm_content });
+    });
+  }
+</script>
+
+<style>
+  .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+  h1 { font-size: var(--fs-h1); margin: 0 0 24px; }
+  .intro ul { list-style: none; margin: 32px 0 0; padding: 0; }
+  .intro li { border-top: 2px solid var(--black); padding: 16px 0; font-weight: 500; }
+  .panel { border-top: 16px solid var(--green); padding-top: 32px; }
+  .panel h2 { font-size: var(--fs-h2); margin: 0 0 12px; }
+  .panel h2:focus { outline: none; }
+  .note { margin: 0 0 24px; }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; margin-bottom: 24px; }
+  label { display: block; font-weight: 500; line-height: 1.35; }
+  .full { grid-column: 1 / -1; }
+  input:not([type="checkbox"]), select { display: block; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border: 2px solid var(--black); border-radius: 0; background: var(--white); color: var(--black); font: 400 var(--fs-body)/1.2 var(--body); }
+  input:focus-visible, select:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+  [aria-invalid="true"] { border-width: 4px; background: var(--white); }
+  .check { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; font-size: var(--fs-small); }
+  .check input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--black); }
+  .trap { position: absolute; left: -9999px; }
+  .status { margin: 0 0 20px; padding: 14px 16px; background: var(--black); color: var(--white); }
+  form button { width: 100%; justify-content: center; cursor: pointer; }
+  form button:disabled { opacity: 0.6; cursor: wait; }
+  .fine { font-size: var(--fs-small); color: var(--muted); margin: 14px 0 0; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  ol :global(li) { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 16px; border-top: 2px solid var(--black); padding: 14px 0; }
+  ol :global(a) { color: inherit; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .fields { grid-template-columns: 1fr; } }
+</style>
