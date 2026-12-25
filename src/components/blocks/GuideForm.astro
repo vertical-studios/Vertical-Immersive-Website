@@ -4,8 +4,9 @@ import { tf } from "../../lib/tina";
 // a reading path built from the visitor's own answers. Page numbers in `paths`
 // match public/uploads/life-after-high-school-parent-guide.pdf.
 const { heading, body, points = [], formHeading, formNote, pdf } = Astro.props;
-const year = new Date().getFullYear();
-const years = Array.from({ length: 6 }, (_, i) => String(year + i));
+// Starts a year back so recent graduates can still find their class after New Year.
+const year = new Date().getFullYear() - 1;
+const years = Array.from({ length: 7 }, (_, i) => String(year + i));
 ---
 <section class="section guide bg-white" id="guide" data-tina-field={tf(Astro.props)}>
   <div class="wrap grid">
