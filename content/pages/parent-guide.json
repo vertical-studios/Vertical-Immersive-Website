@@ -26,6 +26,32 @@
       ]
     },
     {
+      "_template": "cards",
+      "heading": "Never heard of us? Fair questions",
+      "tone": "sand",
+      "layout": "questions",
+      "items": [
+        {
+          "title": "Is it legit?",
+          "body": "Come and see. Our campus is at 10330 N Meridian St, Suite 300, in Carmel. Working professionals teach small classes (11:1), and students have delivered websites and videos for clients like Grace House and SoundPointe Music Academy.",
+          "linkLabel": "See Student Work",
+          "linkHref": "/student-work"
+        },
+        {
+          "title": "Is it a degree?",
+          "body": "No, and it is not accredited. Graduates earn our Foundations Certificate, a portfolio and real work experience. If a career requires a degree, college is the right choice.",
+          "linkLabel": "How the Program Works",
+          "linkHref": "/vertical-immersive-program"
+        },
+        {
+          "title": "What does it cost?",
+          "body": "Tuition is $12,000 a year. A spot in our student housing is $500 a month, and food and transportation are extra. 99% of our students graduate debt free.",
+          "linkLabel": "Full Cost Breakdown",
+          "linkHref": "/tuition"
+        }
+      ]
+    },
+    {
       "_template": "ctaBanner",
       "heading": "Rather talk it through?",
       "body": "Take 15 minutes with our team and ask anything.",
